@@ -102,7 +102,13 @@
   "feedback": "Precies zoals bedoeld: 45 min op de Tacx met een gemiddelde hartslag van 126 en nooit boven de 135. Je HRV (24 ms, normaal 34–48) en je Body Battery (nu 16) laten wel zien dat je lichaam nog niet hersteld is, dus gun jezelf morgen rust."
  },
  "2026-11-29": {
-  "oordeel": "advies",
-  "feedback": "Je HRV zit al vier nachten onder je normale bereik en zakte vannacht naar 24 ms, je Readiness daalde van 50 naar 25 en je sliep maar 5,5–6,5 uur. Neem morgen rust in plaats van de duurloop; een rustige wandeling mag."
+  "gedaan": [
+   {
+    "sport": "lopen",
+    "tekst": "8,4 km · 60 min · 7:08/km · hartslag gem. 139 (max 151)"
+   }
+  ],
+  "oordeel": "aandacht",
+  "feedback": "Je hebt toch gelopen: 8,4 km in 60 min op 7:08/km met een gemiddelde hartslag van 139, en dat heb je netjes rustig gehouden. Vandaag stond wel rust gepland, want je Readiness staat op 17 en je HRV (29 ms) zit al vijf nachten onder je normale bereik (34–47). Houd de komende dagen de trainingen echt rustig, dan krijgt je lichaam de kans om te herstellen."
  }
 }
