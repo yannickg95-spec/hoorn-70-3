@@ -1,114 +1,128 @@
 {
- "2026-11-16": {
-  "gedaan": [
-   {
-    "sport": "zwemmen",
-    "tekst": "1600 m · 47 min zwemmen (1 uur totaal) · ±2:57/100 m · hartslag gem. 116"
-   }
-  ],
-  "oordeel": "goed",
-  "feedback": "Precies goed: rustig en gelijkmatig, en een fijne afstand. Over een paar weken komt er meer techniek in (drills)."
- },
- "2026-11-18": {
-  "gedaan": [
-   {
-    "sport": "kracht",
-    "tekst": "Back-to-Basics · 24 min actief"
-   }
-  ],
-  "oordeel": "goed",
-  "feedback": "Lichte krachttraining, prima als onderhoud in een zware week."
- },
- "2026-11-19": {
-  "gedaan": [
-   {
-    "sport": "fietsen",
-    "tekst": "Blok 1: 31 min · 19,2 km/u · hartslag gem. 139"
-   },
-   {
-    "sport": "fietsen",
-    "tekst": "Blok 2: 31 min · 19,2 km/u · hartslag gem. 154"
-   }
-  ],
-  "oordeel": "aandacht",
-  "feedback": "Het eerste half uur was mooi rustig (hartslag 139, Z2). In het tweede half uur ging de hartslag naar 154, en dat is op de fiets al zwaar (Z4). Op een dag met Readiness 7/100 en nog ruim 2 dagen hersteltijd had dat rustig moeten blijven. De rest van vandaag: rust."
- },
- "2026-11-20": {
-  "gedaan": [
-   {
-    "sport": "zwemmen",
-    "tekst": "1300 m · 34 min zwemmen (38 min totaal) · ±2:36/100 m · hartslag gem. 125"
-   }
-  ],
-  "oordeel": "goed",
-  "feedback": "Mooi gedaan: 1300 m bij een rustige hartslag van 125, net iets meer dan de geplande 1200 m. Je Readiness staat vandaag op 17/100 met nog 44 uur hersteltijd, dus geniet van je rustige weekend; maandag beginnen we fris aan week 1."
- },
- "2026-11-23": {
-  "gedaan": [
-   {
-    "sport": "kracht",
-    "tekst": "Kracht A · 26 min · hartslag gem. 89"
-   },
-   {
-    "sport": "zwemmen",
-    "tekst": "1850 m · 42 min zwemmen (1 uur 2 min totaal) · ±2:15/100 m · hartslag gem. 108"
-   }
-  ],
-  "oordeel": "goed",
-  "feedback": "Mooie start van week 1: 's ochtends kracht A (26 min) en 's avonds 1850 m zwemmen, iets meer dan de geplande 1500 m. Met een gemiddelde hartslag van 108 bleef het echt rustig, precies de bedoeling. Let er wel op dat je de 8×50 drills erin houdt; die zijn belangrijker dan de extra meters."
- },
- "2026-11-24": {
-  "gedaan": [
-   {
-    "sport": "fietsen",
-    "tekst": "Tacx · 13,6 km · 45 min · 18,1 km/u · hartslag gem. 130"
-   }
-  ],
-  "oordeel": "goed",
-  "feedback": "Netjes volgens plan: 45 min op de Tacx met een gemiddelde hartslag van 130, mooi in Z2. Je piekte even naar 155; probeer ook die korte uitschieters onder de 140 te houden."
- },
- "2026-11-25": {
-  "gedaan": [
-   {
-    "sport": "lopen",
-    "tekst": "4,8 km · 35 min · 7:15/km · hartslag gem. 148"
-   }
-  ],
-  "oordeel": "goed",
-  "feedback": "Goed gedaan: 35 min op 7:15/km met een gemiddelde hartslag van 148, net onder de grens van 150. In de laatste kilometer liep je hartslag naar 151 terwijl je tempo zakte naar 7:38/km; daar mag je gerust even wandelen om onder de 150 te blijven."
- },
- "2026-11-26": {
-  "gedaan": [
-   {
-    "sport": "kracht",
-    "tekst": "Kracht B · 25 min · hartslag gem. 90"
-   },
-   {
-    "sport": "zwemmen",
-    "tekst": "1550 m · 49 min zwemmen (53 min totaal) · ±3:11/100 m · hartslag gem. 136"
-   }
-  ],
-  "oordeel": "goed",
-  "feedback": "Knap dat je de training naar donderdag hebt verschoven en gewoon gedaan hebt: kracht B (25 min) en 1550 m zwemmen op ±3:11/100 m. In het blok van 500 m liep je hartslag op naar gemiddeld 151, terwijl je andere stukken rond de 130 zaten; zwem lange stukken net zo ontspannen als de korte."
- },
- "2026-11-28": {
-  "gedaan": [
-   {
-    "sport": "fietsen",
-    "tekst": "Tacx · 45 min · hartslag gem. 126 (max 135)"
-   }
-  ],
-  "oordeel": "goed",
-  "feedback": "Precies zoals bedoeld: 45 min op de Tacx met een gemiddelde hartslag van 126 en nooit boven de 135. Je HRV (24 ms, normaal 34–48) en je Body Battery (nu 16) laten wel zien dat je lichaam nog niet hersteld is, dus gun jezelf morgen rust."
- },
- "2026-11-29": {
-  "gedaan": [
-   {
-    "sport": "lopen",
-    "tekst": "8,4 km · 60 min · 7:08/km · hartslag gem. 139 (max 151)"
-   }
-  ],
-  "oordeel": "aandacht",
-  "feedback": "Je hebt toch gelopen: 8,4 km in 60 min op 7:08/km met een gemiddelde hartslag van 139, en dat heb je netjes rustig gehouden. Vandaag stond wel rust gepland, want je Readiness staat op 17 en je HRV (29 ms) zit al vijf nachten onder je normale bereik (34–47). Houd de komende dagen de trainingen echt rustig, dan krijgt je lichaam de kans om te herstellen."
- }
+  "2026-11-16": {
+    "gedaan": [
+      {
+        "sport": "zwemmen",
+        "tekst": "1600 m · 47 min zwemmen (1 uur totaal) · ±2:57/100 m · hartslag gem. 116"
+      }
+    ],
+    "oordeel": "goed",
+    "feedback": "Precies goed: rustig en gelijkmatig, en een fijne afstand. Over een paar weken komt er meer techniek in (drills)."
+  },
+  "2026-11-18": {
+    "gedaan": [
+      {
+        "sport": "kracht",
+        "tekst": "Back-to-Basics · 24 min actief"
+      }
+    ],
+    "oordeel": "goed",
+    "feedback": "Lichte krachttraining, prima als onderhoud in een zware week."
+  },
+  "2026-11-19": {
+    "gedaan": [
+      {
+        "sport": "fietsen",
+        "tekst": "Blok 1: 31 min · 19,2 km/u · hartslag gem. 139"
+      },
+      {
+        "sport": "fietsen",
+        "tekst": "Blok 2: 31 min · 19,2 km/u · hartslag gem. 154"
+      }
+    ],
+    "oordeel": "aandacht",
+    "feedback": "Het eerste half uur was mooi rustig (hartslag 139, Z2). In het tweede half uur ging de hartslag naar 154, en dat is op de fiets al zwaar (Z4). Op een dag met Readiness 7/100 en nog ruim 2 dagen hersteltijd had dat rustig moeten blijven. De rest van vandaag: rust."
+  },
+  "2026-11-20": {
+    "gedaan": [
+      {
+        "sport": "zwemmen",
+        "tekst": "1300 m · 34 min zwemmen (38 min totaal) · ±2:36/100 m · hartslag gem. 125"
+      }
+    ],
+    "oordeel": "goed",
+    "feedback": "Mooi gedaan: 1300 m bij een rustige hartslag van 125, net iets meer dan de geplande 1200 m. Je Readiness staat vandaag op 17/100 met nog 44 uur hersteltijd, dus geniet van je rustige weekend; maandag beginnen we fris aan week 1."
+  },
+  "2026-11-23": {
+    "gedaan": [
+      {
+        "sport": "kracht",
+        "tekst": "Kracht A · 26 min · hartslag gem. 89"
+      },
+      {
+        "sport": "zwemmen",
+        "tekst": "1850 m · 42 min zwemmen (1 uur 2 min totaal) · ±2:15/100 m · hartslag gem. 108"
+      }
+    ],
+    "oordeel": "goed",
+    "feedback": "Mooie start van week 1: 's ochtends kracht A (26 min) en 's avonds 1850 m zwemmen, iets meer dan de geplande 1500 m. Met een gemiddelde hartslag van 108 bleef het echt rustig, precies de bedoeling. Let er wel op dat je de 8×50 drills erin houdt; die zijn belangrijker dan de extra meters."
+  },
+  "2026-11-24": {
+    "gedaan": [
+      {
+        "sport": "fietsen",
+        "tekst": "Tacx · 13,6 km · 45 min · 18,1 km/u · hartslag gem. 130"
+      }
+    ],
+    "oordeel": "goed",
+    "feedback": "Netjes volgens plan: 45 min op de Tacx met een gemiddelde hartslag van 130, mooi in Z2. Je piekte even naar 155; probeer ook die korte uitschieters onder de 140 te houden."
+  },
+  "2026-11-25": {
+    "gedaan": [
+      {
+        "sport": "lopen",
+        "tekst": "4,8 km · 35 min · 7:15/km · hartslag gem. 148"
+      }
+    ],
+    "oordeel": "goed",
+    "feedback": "Goed gedaan: 35 min op 7:15/km met een gemiddelde hartslag van 148, net onder de grens van 150. In de laatste kilometer liep je hartslag naar 151 terwijl je tempo zakte naar 7:38/km; daar mag je gerust even wandelen om onder de 150 te blijven."
+  },
+  "2026-11-26": {
+    "gedaan": [
+      {
+        "sport": "kracht",
+        "tekst": "Kracht B · 25 min · hartslag gem. 90"
+      },
+      {
+        "sport": "zwemmen",
+        "tekst": "1550 m · 49 min zwemmen (53 min totaal) · ±3:11/100 m · hartslag gem. 136"
+      }
+    ],
+    "oordeel": "goed",
+    "feedback": "Knap dat je de training naar donderdag hebt verschoven en gewoon gedaan hebt: kracht B (25 min) en 1550 m zwemmen op ±3:11/100 m. In het blok van 500 m liep je hartslag op naar gemiddeld 151, terwijl je andere stukken rond de 130 zaten; zwem lange stukken net zo ontspannen als de korte."
+  },
+  "2026-11-28": {
+    "gedaan": [
+      {
+        "sport": "fietsen",
+        "tekst": "Tacx · 45 min · hartslag gem. 126 (max 135)"
+      }
+    ],
+    "oordeel": "goed",
+    "feedback": "Precies zoals bedoeld: 45 min op de Tacx met een gemiddelde hartslag van 126 en nooit boven de 135. Je HRV (24 ms, normaal 34–48) en je Body Battery (nu 16) laten wel zien dat je lichaam nog niet hersteld is, dus gun jezelf morgen rust."
+  },
+  "2026-11-29": {
+    "gedaan": [
+      {
+        "sport": "lopen",
+        "tekst": "8,4 km · 60 min · 7:08/km · hartslag gem. 139 (max 151)"
+      }
+    ],
+    "oordeel": "aandacht",
+    "feedback": "Je hebt toch gelopen: 8,4 km in 60 min op 7:08/km met een gemiddelde hartslag van 139, en dat heb je netjes rustig gehouden. Vandaag stond wel rust gepland, want je Readiness staat op 17 en je HRV (29 ms) zit al vijf nachten onder je normale bereik (34–47). Houd de komende dagen de trainingen echt rustig, dan krijgt je lichaam de kans om te herstellen."
+  },
+  "2026-11-30": {
+    "gedaan": [
+      {
+        "sport": "zwemmen",
+        "tekst": "1200 m · 41 min zwemmen (51 min totaal) · ±3:26/100 m · hartslag gem. 126"
+      },
+      {
+        "sport": "kracht",
+        "tekst": "Kracht A · 25 min · hartslag gem. 93"
+      }
+    ],
+    "oordeel": "goed",
+    "feedback": "Precies volgens het aangepaste plan: 1200 m rustig zwemmen met een gemiddelde hartslag van 126 en daarna kracht A (25 min). Je hartslag piekte even naar 163, dus houd ook de drills ontspannen. Je HRV (31 ms) en Readiness (37) kruipen langzaam omhoog; morgen gewoon rustig 40 min op de Tacx."
+  }
 }

@@ -111,6 +111,20 @@ window.PLAN = {
    ],
    "oordeel": "aandacht",
    "feedback": "Je hebt toch gelopen: 8,4 km in 60 min op 7:08/km met een gemiddelde hartslag van 139, en dat heb je netjes rustig gehouden. Vandaag stond wel rust gepland, want je Readiness staat op 17 en je HRV (29 ms) zit al vijf nachten onder je normale bereik (34–47). Houd de komende dagen de trainingen echt rustig, dan krijgt je lichaam de kans om te herstellen."
+  },
+  "2026-11-30": {
+   "gedaan": [
+    {
+     "sport": "zwemmen",
+     "tekst": "1200 m · 41 min zwemmen (51 min totaal) · ±3:26/100 m · hartslag gem. 126"
+    },
+    {
+     "sport": "kracht",
+     "tekst": "Kracht A · 25 min · hartslag gem. 93"
+    }
+   ],
+   "oordeel": "goed",
+   "feedback": "Precies volgens het aangepaste plan: 1200 m rustig zwemmen met een gemiddelde hartslag van 126 en daarna kracht A (25 min). Je hartslag piekte even naar 163, dus houd ook de drills ontspannen. Je HRV (31 ms) en Readiness (37) kruipen langzaam omhoog; morgen gewoon rustig 40 min op de Tacx."
   }
  },
  "race": {
@@ -5198,5 +5212,5 @@ window.PLAN = {
    ]
   }
  ],
- "bijgewerkt": "2026-11-29"
+ "bijgewerkt": "2026-11-30"
 };
