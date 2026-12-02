@@ -134,5 +134,15 @@
     ],
     "oordeel": "goed",
     "feedback": "Precies volgens plan: 40 min rustig op de Tacx met een gemiddelde hartslag van 124, alleen even een piekje naar 137. Je herstel komt terug: je HRV zat vannacht met 37 ms weer binnen je normale bereik (34–47) en je Readiness steeg naar 54. Morgen dus gewoon rustig 35 min lopen, hartslag onder 145."
+  },
+  "2026-12-02": {
+    "gedaan": [
+      {
+        "sport": "lopen",
+        "tekst": "4,3 km · 35 min · 8:09/km (eerste 3 km 6:44–7:10/km, daarna wandelen) · hartslag gem. 117 (max 137)"
+      }
+    ],
+    "oordeel": "goed",
+    "feedback": "Mooi rustig: 35 min met een gemiddelde hartslag van 117 en nooit boven de 137, ruim onder de grens van 145. De eerste 3 km liep je op 6:44–7:10/km en daarna wandelde je verder; prima keuze nu je HRV vannacht weer zakte naar 31 ms (normaal 34–47). Morgen rust."
   }
 }

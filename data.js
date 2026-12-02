@@ -135,6 +135,16 @@ window.PLAN = {
    ],
    "oordeel": "goed",
    "feedback": "Precies volgens plan: 40 min rustig op de Tacx met een gemiddelde hartslag van 124, alleen even een piekje naar 137. Je herstel komt terug: je HRV zat vannacht met 37 ms weer binnen je normale bereik (34–47) en je Readiness steeg naar 54. Morgen dus gewoon rustig 35 min lopen, hartslag onder 145."
+  },
+  "2026-12-02": {
+   "gedaan": [
+    {
+     "sport": "lopen",
+     "tekst": "4,3 km · 35 min · 8:09/km (eerste 3 km 6:44–7:10/km, daarna wandelen) · hartslag gem. 117 (max 137)"
+    }
+   ],
+   "oordeel": "goed",
+   "feedback": "Mooi rustig: 35 min met een gemiddelde hartslag van 117 en nooit boven de 137, ruim onder de grens van 145. De eerste 3 km liep je op 6:44–7:10/km en daarna wandelde je verder; prima keuze nu je HRV vannacht weer zakte naar 31 ms (normaal 34–47). Morgen rust."
   }
  },
  "race": {
@@ -411,7 +421,7 @@ window.PLAN = {
    "fase": "basis1",
    "label": "Opbouwweek",
    "focus": "Aerobe basis. Vrijdag een zwemtest: daarmee bepalen we je zwemtempo's.",
-   "totaal": 370,
+   "totaal": 325,
    "dagen": [
     [
      {
@@ -502,17 +512,17 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemtest",
-      "min": 50,
-      "detail": "Inzwemmen · 400 m zo snel als gelijkmatig kan · 5 min rust · 200 m zo snel mogelijk. Druk na elk stuk op de rondeknop van je horloge; de tijden worden daarna automatisch uit je Garmin gehaald.",
-      "zone": "Test",
-      "key": true
+      "title": "Zwemmen rustig",
+      "min": 45,
+      "detail": "1300 m: 300 inzwemmen · 6×50 drills · rest rustig doorzwemmen. De zwemtest schuift naar vrijdag 11 december.",
+      "zone": "Z1–Z2",
+      "key": false
      },
      {
       "sport": "kracht",
       "title": "Kracht B: Rug, schouders, armen & romp",
-      "min": 35,
-      "detail": "Gewicht zo kiezen dat de laatste 2 herhalingen zwaar zijn, maar de techniek goed blijft. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
+      "min": 25,
+      "detail": "Herstelweek: 2 sets per oefening, licht gewicht. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
       "zone": "",
       "key": false,
       "lichaam": "Rug, schouders, armen & romp",
@@ -558,28 +568,31 @@ window.PLAN = {
     [
      {
       "sport": "fietsen",
-      "title": "Duurrit",
-      "min": 75,
-      "detail": "1u15 rustig en gelijkmatig. Tacx of buiten. Na 45 min elke 20 min eten/drinken.",
-      "zone": "Z2",
-      "key": true
+      "title": "Duurrit rustig (korter)",
+      "min": 60,
+      "detail": "60 min rustig en gelijkmatig, Tacx of buiten. Hartslag onder 135. Na 45 min iets eten/drinken.",
+      "zone": "Z1–Z2",
+      "key": false
      }
     ],
     [
      {
       "sport": "lopen",
-      "title": "Duurloop",
-      "min": 70,
-      "detail": "1u10 rustig: hartslag 135–150, ongeveer 6:45–7:15/km. Liever te langzaam dan te snel.",
-      "zone": "Z2",
-      "key": true
+      "title": "Duurloop rustig (korter)",
+      "min": 55,
+      "detail": "55 min rustig: hartslag onder 145, ongeveer 7:00–7:30/km. Wandelen mag als je erboven komt.",
+      "zone": "Z1–Z2",
+      "key": false
      }
     ]
    ],
    "aangepast": {
     "0": "Je HRV zit al vier nachten onder je normale bereik (vannacht 24 ms, normaal 34–48) en je Readiness zakte naar 25. Daarom begin je deze week rustig; als je herstel terug is, pakken we vanaf vrijdag het gewone schema weer op.",
     "1": "Je HRV zit al vier nachten onder je normale bereik (vannacht 24 ms, normaal 34–48) en je Readiness zakte naar 25. Daarom begin je deze week rustig; als je herstel terug is, pakken we vanaf vrijdag het gewone schema weer op.",
-    "2": "Je HRV zit al vier nachten onder je normale bereik (vannacht 24 ms, normaal 34–48) en je Readiness zakte naar 25. Daarom begin je deze week rustig; als je herstel terug is, pakken we vanaf vrijdag het gewone schema weer op."
+    "2": "Je HRV zit al vier nachten onder je normale bereik (vannacht 24 ms, normaal 34–48) en je Readiness zakte naar 25. Daarom begin je deze week rustig; als je herstel terug is, pakken we vanaf vrijdag het gewone schema weer op.",
+    "4": "Je HRV zakte vannacht weer naar 31 ms (normaal 34–47) en zat de afgelopen week bijna elke nacht onder je normale bereik. Daarom stellen we de zwemtest een week uit en is dit weekend iets korter en rustig.",
+    "5": "Je HRV zakte vannacht weer naar 31 ms (normaal 34–47) en zat de afgelopen week bijna elke nacht onder je normale bereik. Daarom stellen we de zwemtest een week uit en is dit weekend iets korter en rustig.",
+    "6": "Je HRV zakte vannacht weer naar 31 ms (normaal 34–47) en zat de afgelopen week bijna elke nacht onder je normale bereik. Daarom stellen we de zwemtest een week uit en is dit weekend iets korter en rustig."
    }
   },
   {
@@ -588,7 +601,7 @@ window.PLAN = {
    "fase": "basis1",
    "label": "Opbouwweek",
    "focus": "",
-   "totaal": 445,
+   "totaal": 440,
    "dagen": [
     [
      {
@@ -679,11 +692,11 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen duur",
-      "min": 55,
-      "detail": "1700 m: 300 in · 11×100 m gelijkmatig (15 s rust) · 300 uit.",
-      "zone": "Z2",
-      "key": false
+      "title": "Zwemtest",
+      "min": 50,
+      "detail": "Inzwemmen · 400 m zo snel als gelijkmatig kan · 5 min rust · 200 m zo snel mogelijk. Druk na elk stuk op de rondeknop van je horloge; de tijden worden daarna automatisch uit je Garmin gehaald.",
+      "zone": "Test",
+      "key": true
      },
      {
       "sport": "kracht",
@@ -752,7 +765,10 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "aangepast": {
+    "4": "De zwemtest van vorige week is naar vandaag verschoven, omdat je herstel toen nog niet terug was."
+   }
   },
   {
    "nr": 4,
@@ -5222,5 +5238,5 @@ window.PLAN = {
    ]
   }
  ],
- "bijgewerkt": "2026-12-01"
+ "bijgewerkt": "2026-12-02"
 };
