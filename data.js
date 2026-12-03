@@ -421,7 +421,7 @@ window.PLAN = {
    "fase": "basis1",
    "label": "Opbouwweek",
    "focus": "Aerobe basis. Vrijdag een zwemtest: daarmee bepalen we je zwemtempo's.",
-   "totaal": 325,
+   "totaal": 295,
    "dagen": [
     [
      {
@@ -569,8 +569,8 @@ window.PLAN = {
      {
       "sport": "fietsen",
       "title": "Duurrit rustig (korter)",
-      "min": 60,
-      "detail": "60 min rustig en gelijkmatig, Tacx of buiten. Hartslag onder 135. Na 45 min iets eten/drinken.",
+      "min": 45,
+      "detail": "45 min rustig en gelijkmatig, Tacx of buiten. Hartslag onder 135.",
       "zone": "Z1–Z2",
       "key": false
      }
@@ -579,8 +579,8 @@ window.PLAN = {
      {
       "sport": "lopen",
       "title": "Duurloop rustig (korter)",
-      "min": 55,
-      "detail": "55 min rustig: hartslag onder 145, ongeveer 7:00–7:30/km. Wandelen mag als je erboven komt.",
+      "min": 40,
+      "detail": "40 min rustig: hartslag onder 145. Wandelen mag als je erboven komt.",
       "zone": "Z1–Z2",
       "key": false
      }
@@ -591,8 +591,8 @@ window.PLAN = {
     "1": "Je HRV zit al vier nachten onder je normale bereik (vannacht 24 ms, normaal 34–48) en je Readiness zakte naar 25. Daarom begin je deze week rustig; als je herstel terug is, pakken we vanaf vrijdag het gewone schema weer op.",
     "2": "Je HRV zit al vier nachten onder je normale bereik (vannacht 24 ms, normaal 34–48) en je Readiness zakte naar 25. Daarom begin je deze week rustig; als je herstel terug is, pakken we vanaf vrijdag het gewone schema weer op.",
     "4": "Je HRV zakte vannacht weer naar 31 ms (normaal 34–47) en zat de afgelopen week bijna elke nacht onder je normale bereik. Daarom stellen we de zwemtest een week uit en is dit weekend iets korter en rustig.",
-    "5": "Je HRV zakte vannacht weer naar 31 ms (normaal 34–47) en zat de afgelopen week bijna elke nacht onder je normale bereik. Daarom stellen we de zwemtest een week uit en is dit weekend iets korter en rustig.",
-    "6": "Je HRV zakte vannacht weer naar 31 ms (normaal 34–47) en zat de afgelopen week bijna elke nacht onder je normale bereik. Daarom stellen we de zwemtest een week uit en is dit weekend iets korter en rustig."
+    "5": "Je HRV zakte vannacht verder naar 25 ms (normaal 33–47), je Readiness staat op 29 en je slaapscore was maar 46. Daarom dit weekend nog wat korter en heel rustig.",
+    "6": "Je HRV zakte vannacht verder naar 25 ms (normaal 33–47), je Readiness staat op 29 en je slaapscore was maar 46. Daarom dit weekend nog wat korter en heel rustig."
    }
   },
   {
@@ -5238,5 +5238,5 @@ window.PLAN = {
    ]
   }
  ],
- "bijgewerkt": "2026-12-02"
+ "bijgewerkt": "2026-12-03"
 };
