@@ -153,6 +153,32 @@
    }
   ]
  },
+ "2026-12-08": {
+  "reden": "Je HRV zit al zes nachten onder je normale bereik (vannacht 32 ms, normaal 33–47), al gaat je Readiness wel weer omhoog (51). Daarom bouw je deze week geleidelijker op: iets korter en minder tempowerk.",
+  "sessies": [
+   {
+    "sport": "fietsen",
+    "title": "Tacx tempo (korter)",
+    "min": 50,
+    "detail": "10 min inrijden · 3×6 min tempo, hartslag 141–152 (3 min rustig ertussen) · rest rustig.",
+    "zone": "Z3",
+    "key": true
+   }
+  ]
+ },
+ "2026-12-09": {
+  "reden": "Je HRV zit al zes nachten onder je normale bereik (vannacht 32 ms, normaal 33–47), al gaat je Readiness wel weer omhoog (51). Daarom bouw je deze week geleidelijker op: iets korter en minder tempowerk.",
+  "sessies": [
+   {
+    "sport": "lopen",
+    "title": "Hardlopen + versnellingen (korter)",
+    "min": 40,
+    "detail": "40 min rustig, hartslag onder 150. Aan het eind 4×20 s soepel versnellen.",
+    "zone": "Z2",
+    "key": true
+   }
+  ]
+ },
  "2026-12-11": {
   "reden": "De zwemtest van vorige week is naar vandaag verschoven, omdat je herstel toen nog niet terug was.",
   "sessies": [
@@ -168,6 +194,32 @@
     "ref": "krachtB",
     "fase": "basis1",
     "soort": "opbouw"
+   }
+  ]
+ },
+ "2026-12-12": {
+  "reden": "Je HRV zit al zes nachten onder je normale bereik (vannacht 32 ms, normaal 33–47), al gaat je Readiness wel weer omhoog (51). Daarom bouw je deze week geleidelijker op: iets korter en minder tempowerk.",
+  "sessies": [
+   {
+    "sport": "fietsen",
+    "title": "Duurrit (korter)",
+    "min": 75,
+    "detail": "1u15 rustig en gelijkmatig, hartslag 120–140. Tacx of buiten. Na 45 min wat eten en drinken.",
+    "zone": "Z2",
+    "key": true
+   }
+  ]
+ },
+ "2026-12-13": {
+  "reden": "Je HRV zit al zes nachten onder je normale bereik (vannacht 32 ms, normaal 33–47), al gaat je Readiness wel weer omhoog (51). Daarom bouw je deze week geleidelijker op: iets korter en minder tempowerk.",
+  "sessies": [
+   {
+    "sport": "lopen",
+    "title": "Duurloop (korter)",
+    "min": 60,
+    "detail": "1 uur rustig: hartslag 135–150, ongeveer 7:00–7:15/km. Wandelen mag als je erboven komt.",
+    "zone": "Z2",
+    "key": true
    }
   ]
  }

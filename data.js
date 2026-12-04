@@ -145,6 +145,20 @@ window.PLAN = {
    ],
    "oordeel": "goed",
    "feedback": "Mooi rustig: 35 min met een gemiddelde hartslag van 117 en nooit boven de 137, ruim onder de grens van 145. De eerste 3 km liep je op 6:44–7:10/km en daarna wandelde je verder; prima keuze nu je HRV vannacht weer zakte naar 31 ms (normaal 34–47). Morgen rust."
+  },
+  "2026-12-04": {
+   "gedaan": [
+    {
+     "sport": "zwemmen",
+     "tekst": "600 m geregistreerd · 16 min zwemmen (40 min totaal) · ±2:44/100 m · hartslag gem. 125"
+    },
+    {
+     "sport": "kracht",
+     "tekst": "Kracht B · 30 min · hartslag gem. 73"
+    }
+   ],
+   "oordeel": "goed",
+   "feedback": "Rustig gezwommen met een gemiddelde hartslag van 125, en 's middags kracht B (30 min) erbij: netjes. Je horloge registreerde maar 600 m (±2:44/100 m) van de geplande 1300 m in bijna 40 minuten; druk bij drills en pauzes gerust op de rondeknop, dan telt hij beter mee. Je HRV (32 ms) kruipt weer richting je normale bereik en je Readiness staat op 51, dus morgen gewoon rustig 45 min fietsen met je hartslag onder 135."
   }
  },
  "race": {
@@ -601,7 +615,7 @@ window.PLAN = {
    "fase": "basis1",
    "label": "Opbouwweek",
    "focus": "",
-   "totaal": 440,
+   "totaal": 400,
    "dagen": [
     [
      {
@@ -662,9 +676,9 @@ window.PLAN = {
     [
      {
       "sport": "fietsen",
-      "title": "Tacx tempo",
-      "min": 55,
-      "detail": "10 min inrijden · 4×6 min tempo (3 min rustig ertussen) · rest rustig.",
+      "title": "Tacx tempo (korter)",
+      "min": 50,
+      "detail": "10 min inrijden · 3×6 min tempo, hartslag 141–152 (3 min rustig ertussen) · rest rustig.",
       "zone": "Z3",
       "key": true
      }
@@ -672,9 +686,9 @@ window.PLAN = {
     [
      {
       "sport": "lopen",
-      "title": "Hardlopen + versnellingen",
-      "min": 45,
-      "detail": "45 min rustig, aan het eind 6×20 s soepel versnellen.",
+      "title": "Hardlopen + versnellingen (korter)",
+      "min": 40,
+      "detail": "40 min rustig, hartslag onder 150. Aan het eind 4×20 s soepel versnellen.",
       "zone": "Z2",
       "key": true
      }
@@ -748,9 +762,9 @@ window.PLAN = {
     [
      {
       "sport": "fietsen",
-      "title": "Duurrit",
-      "min": 90,
-      "detail": "1u30 rustig en gelijkmatig. Tacx of buiten. Na 45 min elke 20 min eten/drinken.",
+      "title": "Duurrit (korter)",
+      "min": 75,
+      "detail": "1u15 rustig en gelijkmatig, hartslag 120–140. Tacx of buiten. Na 45 min wat eten en drinken.",
       "zone": "Z2",
       "key": true
      }
@@ -758,16 +772,20 @@ window.PLAN = {
     [
      {
       "sport": "lopen",
-      "title": "Duurloop",
-      "min": 75,
-      "detail": "1u15 rustig: hartslag 135–150, ongeveer 6:45–7:15/km. Liever te langzaam dan te snel.",
+      "title": "Duurloop (korter)",
+      "min": 60,
+      "detail": "1 uur rustig: hartslag 135–150, ongeveer 7:00–7:15/km. Wandelen mag als je erboven komt.",
       "zone": "Z2",
       "key": true
      }
     ]
    ],
    "aangepast": {
-    "4": "De zwemtest van vorige week is naar vandaag verschoven, omdat je herstel toen nog niet terug was."
+    "1": "Je HRV zit al zes nachten onder je normale bereik (vannacht 32 ms, normaal 33–47), al gaat je Readiness wel weer omhoog (51). Daarom bouw je deze week geleidelijker op: iets korter en minder tempowerk.",
+    "2": "Je HRV zit al zes nachten onder je normale bereik (vannacht 32 ms, normaal 33–47), al gaat je Readiness wel weer omhoog (51). Daarom bouw je deze week geleidelijker op: iets korter en minder tempowerk.",
+    "4": "De zwemtest van vorige week is naar vandaag verschoven, omdat je herstel toen nog niet terug was.",
+    "5": "Je HRV zit al zes nachten onder je normale bereik (vannacht 32 ms, normaal 33–47), al gaat je Readiness wel weer omhoog (51). Daarom bouw je deze week geleidelijker op: iets korter en minder tempowerk.",
+    "6": "Je HRV zit al zes nachten onder je normale bereik (vannacht 32 ms, normaal 33–47), al gaat je Readiness wel weer omhoog (51). Daarom bouw je deze week geleidelijker op: iets korter en minder tempowerk."
    }
   },
   {
@@ -5238,5 +5256,5 @@ window.PLAN = {
    ]
   }
  ],
- "bijgewerkt": "2026-12-03"
+ "bijgewerkt": "2026-12-04"
 };
