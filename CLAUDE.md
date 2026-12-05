@@ -22,7 +22,7 @@ Na elke wijziging: `python3 tools/generate.py`, commit en push naar `main`.
 }
 ```
 - `sport`: zwemmen, fietsen, lopen, kracht, of iets anders.
-- `goed` = volgens plan / juiste intensiteit. `aandacht` = gedaan, maar te hard, te lang of op een rustdag. `gemist` = geplande training niet gedaan (geen `gedaan`-items). `advies` = advies voor vandaag op basis van readiness/HRV/slaap/hersteltijd, gezet door de ochtendupdate van 05:00 (geen `gedaan`-items nodig). De ochtendupdate van de dag erna vervangt de advies-entry door de gewone entry (goed/aandacht/gemist).
+- `goed` = volgens plan / juiste intensiteit. `aandacht` = gedaan, maar te hard, te lang of op een rustdag. `gemist` = geplande training niet gedaan (geen `gedaan`-items). `advies` = advies op basis van readiness/HRV/slaap/hersteltijd (geen `gedaan`-items nodig). De avondupdate (19:00) zet advies voor morgen, de ochtendupdate (05:00) zet of controleert advies voor vandaag met de verse nachtdata. Zodra er voor die dag activiteiten zijn, of de dag voorbij is, wordt de advies-entry vervangen door de gewone entry (goed/aandacht/gemist).
 - Eén entry per datum. Bestaat de datum al, vul dan aan (niet dubbel).
 
 ## Trainingen aanpassen
