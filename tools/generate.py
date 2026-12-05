@@ -142,12 +142,12 @@ W = [
     ("basis1", "test",    1600, 1500, 60, 50, 75, 60, 0, "Testweek: di fietsen, wo lopen, vr zwemmen."),
     ("basis2", "opbouw",  2000, 2000, 60, 50, 120, 90, 0, "Blok 2: meer tempo."),
     ("basis2", "opbouw",  2100, 2100, 70, 55, 135, 95, 0, ""),
-    ("basis2", "opbouw",  2200, 2200, 75, 55, 150, 100, 0, ""),
+    ("basis2", "opbouw",  2200, 2200, 75, 55, 150, 105, 0, "Je duurloop groeit richting de halve marathon van Alphen."),
     ("basis2", "herstel", 1700, 1600, 50, 40, 80, 60, 0, "Herstelweek."),
-    ("basis2", "opbouw",  2200, 2200, 75, 55, 150, 100, 0, ""),
-    ("basis2", "opbouw",  2300, 2300, 75, 60, 165, 105, 0, ""),
-    ("basis2", "opbouw",  2400, 2400, 80, 60, 180, 105, 0, "Eerste rit van 3 uur."),
-    ("basis2", "test",    1800, 1500, 60, 50, 90, 65, 0, "Testweek: vergelijk met week 9."),
+    ("basis2", "opbouw",  2200, 2200, 75, 55, 150, 110, 0, "Laatste lange duurloop voor Alphen: ±1u50."),
+    ("basis2", "hm",      1800, 1500, 60, 40, 45, 0, 0, "Raceweek: zondag de halve marathon van de 20 van Alphen. Minder volume, frisse benen."),
+    ("basis2", "hmherstel", 1500, 1500, 45, 30, 90, 60, 0, "Herstel na de halve marathon: rustig aan, vrijdag de zwemtest."),
+    ("basis2", "opbouwtest", 2400, 2400, 80, 60, 180, 105, 0, "Weer opbouwen. Dinsdag de fietstest; je looptest was de halve marathon."),
     ("opbouw", "opbouw",  2300, 2300, 75, 60, 165, 100, 15, "Racetempo en bricks (lopen direct na het fietsen)."),
     ("opbouw", "opbouw",  2400, 2400, 80, 60, 180, 105, 20, ""),
     ("opbouw", "opbouw",  2500, 2500, 85, 65, 195, 110, 20, ""),
@@ -186,6 +186,33 @@ def build(i, c):
         d[4] = [S("zwemmen", "Los zwemmen", 20, "20 min heel rustig, of rust als je reist.", "Z1")]
         d[5] = [S("fietsen", "Activeren + inchecken", 30, "15 min fietsen + 10 min lopen, kort en rustig. Fiets inchecken, vroeg naar bed.", "Z1–Z2")]
         d[6] = [S("race", "IRONMAN 70.3 Hoorn", 0, "Start 07:00. 1,9 km zwemmen · 90 km fietsen · 21,1 km lopen. Zie raceplan onderaan.", "", True)]
+    elif kind == "hm":
+        d[0] = [zwem_ma(zma, "opbouw"), kracht(phase, 0, "herstel")]
+        d[1] = [S("fietsen", "Tacx tempo kort", fdi, "10 min inrijden · 3×8 min tempo (3 min rustig) · rest rustig. Niet harder dan Z3.", "Z2–Z3")]
+        d[2] = [S("lopen", "Hardlopen + racetempo", lwo, "15 min inlopen · 4×3 min op je halve-marathontempo (±6:15–6:25/km), 2 min dribbel · uitlopen.", "Z2–Z3", True)]
+        d[3] = [REST]
+        d[4] = [zwem_vr(zvr, phase, "herstel", wk)]
+        d[5] = [S("fietsen", "Tacx losfietsen", fza, f"{fza} min rustig met 3×1 min iets sneller. Benen los, niet moe maken.", "Z1–Z2")]
+        d[6] = [S("race", "20 van Alphen: halve marathon", 0,
+                  "21,1 km. Raceplan: eerste 5 km rustig (±6:30/km, hartslag onder 160), daarna gelijkmatig rond 6:15–6:25/km, en vanaf km 16 wat er nog in zit. "
+                  "Oefen je 70.3-voeding: een gel rond km 8 en km 15, en drinken bij de posten. Je finishtijd geeft ons ook je nieuwe loopzones.",
+                  "Race", True)]
+    elif kind == "hmherstel":
+        d[0] = [zwem_ma(zma, "herstel"), {**S("kracht", "Mobiliteit", 20, "Rekken en losmaken na de halve marathon. Geen krachttraining."), "lichaam": "Heupen, kuiten, rug"}]
+        d[1] = [S("fietsen", "Tacx herstel", fdi, f"{fdi} min heel rustig, hoge cadans. Benen losmaken.", "Z1")]
+        d[2] = [S("lopen", "Hardlopen heel rustig", lwo, f"{lwo} min heel rustig, alleen als je benen goed voelen. Anders wandelen of fietsen.", "Z1")]
+        d[3] = [REST]
+        d[4] = [zwem_vr(zvr, phase, "test", wk), kracht(phase, 4, "herstel")]
+        d[5] = [fiets_za(fza, phase, "herstel", wk)]
+        d[6] = [loop_zo(lzo, phase, "herstel", wk)]
+    elif kind == "opbouwtest":
+        d[0] = [zwem_ma(zma, "opbouw"), kracht(phase, 0, "opbouw")]
+        d[1] = [fiets_di(fdi, phase, "test", wk)]
+        d[2] = [S("lopen", "Hardlopen tempo", lwo, "15 min inlopen · 2×10 min tempo (3 min dribbel) · rustig uitlopen.", "Z3", True)]
+        d[3] = [REST]
+        d[4] = [zwem_vr(zvr, phase, "opbouw", wk), kracht(phase, 4, "opbouw")]
+        d[5] = [fiets_za(fza, phase, "opbouw", wk)]
+        d[6] = [loop_zo(lzo, phase, "opbouw", wk)]
     elif kind == "generale":
         d[0] = [zwem_ma(zma, "opbouw"), kracht("taper", 0)]
         d[1] = [fiets_di(fdi, "specifiek", "opbouw", wk)]
@@ -211,7 +238,7 @@ def build(i, c):
         d[5] = [fiets_za(fza, phase, kind, wk)] + ([brick(br)] if br else [])
         d[6] = [loop_zo(lzo, phase, kind, wk)]
     if kind == "zwemtest": kind = "opbouw"
-    label = {"herstel": "Herstelweek", "test": "Testweek", "opbouw": "Opbouwweek",
+    label = {"hm": "Raceweek Alphen", "hmherstel": "Herstelweek", "opbouwtest": "Opbouw + fietstest", "herstel": "Herstelweek", "test": "Testweek", "opbouw": "Opbouwweek",
              "generale": "Generale repetitie", "taper": "Taper", "race": "Raceweek"}[kind]
     if phase == "reset": label = "Rustig starten"
     if phase == "specifiek" and kind == "opbouw": label = "Piekweek" if wk == 27 else "Specifieke week"

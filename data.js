@@ -2169,8 +2169,8 @@ window.PLAN = {
    "start": "2027-02-08",
    "fase": "basis2",
    "label": "Opbouwweek",
-   "focus": "",
-   "totaal": 600,
+   "focus": "Je duurloop groeit richting de halve marathon van Alphen.",
+   "totaal": 605,
    "dagen": [
     [
      {
@@ -2328,8 +2328,8 @@ window.PLAN = {
      {
       "sport": "lopen",
       "title": "Duurloop",
-      "min": 100,
-      "detail": "1u40 rustig: hartslag 135–150, ongeveer 6:45–7:15/km. Liever te langzaam dan te snel.",
+      "min": 105,
+      "detail": "1u45 rustig: hartslag 135–150, ongeveer 6:45–7:15/km. Liever te langzaam dan te snel.",
       "zone": "Z2",
       "key": true
      }
@@ -2513,8 +2513,8 @@ window.PLAN = {
    "start": "2027-02-22",
    "fase": "basis2",
    "label": "Opbouwweek",
-   "focus": "",
-   "totaal": 600,
+   "focus": "Laatste lange duurloop voor Alphen: ±1u50.",
+   "totaal": 610,
    "dagen": [
     [
      {
@@ -2672,8 +2672,8 @@ window.PLAN = {
      {
       "sport": "lopen",
       "title": "Duurloop",
-      "min": 100,
-      "detail": "1u40 rustig: hartslag 135–150, ongeveer 6:45–7:15/km. Liever te langzaam dan te snel.",
+      "min": 110,
+      "detail": "1u50 rustig: hartslag 135–150, ongeveer 6:45–7:15/km. Liever te langzaam dan te snel.",
       "zone": "Z2",
       "key": true
      }
@@ -2684,24 +2684,24 @@ window.PLAN = {
    "nr": 15,
    "start": "2027-03-01",
    "fase": "basis2",
-   "label": "Opbouwweek",
-   "focus": "",
-   "totaal": 625,
+   "label": "Raceweek Alphen",
+   "focus": "Raceweek: zondag de halve marathon van de 20 van Alphen. Minder volume, frisse benen.",
+   "totaal": 280,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemmen techniek + duur",
-      "min": 75,
-      "detail": "2300 m: 300 inzwemmen · 6×50 drills · 1600 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
+      "min": 60,
+      "detail": "1800 m: 300 inzwemmen · 6×50 drills · 1100 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
       "zone": "Z2",
       "key": false
      },
      {
       "sport": "kracht",
       "title": "Kracht A: Benen, billen, heupen & buik",
-      "min": 35,
-      "detail": "Gewicht zo kiezen dat de laatste 2 herhalingen zwaar zijn, maar de techniek goed blijft. Sterke benen en billen geven kracht op de fiets en beschermen knieën en heupen bij het lopen.",
+      "min": 25,
+      "detail": "Herstelweek: 2 sets per oefening, licht gewicht. Sterke benen en billen geven kracht op de fiets en beschermen knieën en heupen bij het lopen.",
       "zone": "",
       "key": false,
       "lichaam": "Benen, billen, heupen & buik",
@@ -2747,20 +2747,20 @@ window.PLAN = {
     [
      {
       "sport": "fietsen",
-      "title": "Tacx sweet spot",
-      "min": 75,
-      "detail": "10 min inrijden · 3×12 min zwaar-maar-vol-te-houden (4 min rustig) · rest rustig.",
-      "zone": "Z3–Z4",
-      "key": true
+      "title": "Tacx tempo kort",
+      "min": 60,
+      "detail": "10 min inrijden · 3×8 min tempo (3 min rustig) · rest rustig. Niet harder dan Z3.",
+      "zone": "Z2–Z3",
+      "key": false
      }
     ],
     [
      {
       "sport": "lopen",
-      "title": "Hardlopen tempo",
-      "min": 60,
-      "detail": "15 min inlopen · 2×10 min tempo (3 min dribbel) · rustig uitlopen.",
-      "zone": "Z3",
+      "title": "Hardlopen + racetempo",
+      "min": 40,
+      "detail": "15 min inlopen · 4×3 min op je halve-marathontempo (±6:15–6:25/km), 2 min dribbel · uitlopen.",
+      "zone": "Z2–Z3",
       "key": true
      }
     ],
@@ -2777,17 +2777,106 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen tempo",
-      "min": 75,
-      "detail": "2300 m: 400 in · 8×200 m stevig (20 s rust) · 300 uit.",
-      "zone": "Z3",
+      "title": "Zwemmen rustig",
+      "min": 50,
+      "detail": "1500 m rustig doorzwemmen.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "fietsen",
+      "title": "Tacx losfietsen",
+      "min": 45,
+      "detail": "45 min rustig met 3×1 min iets sneller. Benen los, niet moe maken.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "race",
+      "title": "20 van Alphen: halve marathon",
+      "min": 0,
+      "detail": "21,1 km. Raceplan: eerste 5 km rustig (±6:30/km, hartslag onder 160), daarna gelijkmatig rond 6:15–6:25/km, en vanaf km 16 wat er nog in zit. Oefen je 70.3-voeding: een gel rond km 8 en km 15, en drinken bij de posten. Je finishtijd geeft ons ook je nieuwe loopzones.",
+      "zone": "Race",
+      "key": true
+     }
+    ]
+   ]
+  },
+  {
+   "nr": 16,
+   "start": "2027-03-08",
+   "fase": "basis2",
+   "label": "Herstelweek",
+   "focus": "Herstel na de halve marathon: rustig aan, vrijdag de zwemtest.",
+   "totaal": 370,
+   "dagen": [
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemmen rustig",
+      "min": 50,
+      "detail": "1500 m: 300 inzwemmen · 8×50 drills · rest rustig.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
       "sport": "kracht",
+      "title": "Mobiliteit",
+      "min": 20,
+      "detail": "Rekken en losmaken na de halve marathon. Geen krachttraining.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Heupen, kuiten, rug"
+     }
+    ],
+    [
+     {
+      "sport": "fietsen",
+      "title": "Tacx herstel",
+      "min": 45,
+      "detail": "45 min heel rustig, hoge cadans. Benen losmaken.",
+      "zone": "Z1",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen heel rustig",
+      "min": 30,
+      "detail": "30 min heel rustig, alleen als je benen goed voelen. Anders wandelen of fietsen.",
+      "zone": "Z1",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemtest",
+      "min": 50,
+      "detail": "Inzwemmen · 400 m zo snel als gelijkmatig kan · 5 min rust · 200 m zo snel mogelijk. Druk na elk stuk op de rondeknop van je horloge; de tijden worden daarna automatisch uit je Garmin gehaald.",
+      "zone": "Test",
+      "key": true
+     },
+     {
+      "sport": "kracht",
       "title": "Kracht B: Rug, schouders, armen & romp",
-      "min": 35,
-      "detail": "Gewicht zo kiezen dat de laatste 2 herhalingen zwaar zijn, maar de techniek goed blijft. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
+      "min": 25,
+      "detail": "Herstelweek: 2 sets per oefening, licht gewicht. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
       "zone": "",
       "key": false,
       "lichaam": "Rug, schouders, armen & romp",
@@ -2833,32 +2922,32 @@ window.PLAN = {
     [
      {
       "sport": "fietsen",
-      "title": "Duurrit",
-      "min": 165,
-      "detail": "2u45 rustig en gelijkmatig. Tacx of buiten. Na 45 min elke 20 min eten/drinken.",
+      "title": "Duurrit rustig",
+      "min": 90,
+      "detail": "1u30 rustig, Tacx of buiten.",
       "zone": "Z2",
-      "key": true
+      "key": false
      }
     ],
     [
      {
       "sport": "lopen",
-      "title": "Duurloop",
-      "min": 105,
-      "detail": "1u45 rustig: hartslag 135–150, ongeveer 6:45–7:15/km. Liever te langzaam dan te snel.",
-      "zone": "Z2",
-      "key": true
+      "title": "Duurloop rustig",
+      "min": 60,
+      "detail": "60 min rustig, hartslag onder 150.",
+      "zone": "Z1–Z2",
+      "key": false
      }
     ]
    ]
   },
   {
-   "nr": 16,
-   "start": "2027-03-08",
+   "nr": 17,
+   "start": "2027-03-15",
    "fase": "basis2",
-   "label": "Opbouwweek",
-   "focus": "Eerste rit van 3 uur.",
-   "totaal": 655,
+   "label": "Opbouw + fietstest",
+   "focus": "Weer opbouwen. Dinsdag de fietstest; je looptest was de halve marathon.",
+   "totaal": 635,
    "dagen": [
     [
      {
@@ -2919,20 +3008,20 @@ window.PLAN = {
     [
      {
       "sport": "fietsen",
-      "title": "Tacx sweet spot",
-      "min": 80,
-      "detail": "10 min inrijden · 3×12 min zwaar-maar-vol-te-houden (4 min rustig) · rest rustig.",
-      "zone": "Z3–Z4",
+      "title": "Fietstest (Tacx)",
+      "min": 60,
+      "detail": "15 min inrijden · 20 min zo hard als gelijkmatig kan · uitrijden. Druk aan het begin en eind van de 20 min op de rondeknop; de uitslag wordt automatisch uit je Garmin gehaald.",
+      "zone": "Test",
       "key": true
      }
     ],
     [
      {
       "sport": "lopen",
-      "title": "Hardlopen heuvels",
+      "title": "Hardlopen tempo",
       "min": 60,
-      "detail": "15 min inlopen · 6×1,5 min heuvel/brug op, terug wandelen · rustig uitlopen.",
-      "zone": "Z2 + Z4",
+      "detail": "15 min inlopen · 2×10 min tempo (3 min dribbel) · rustig uitlopen.",
+      "zone": "Z3",
       "key": true
      }
     ],
@@ -3018,178 +3107,6 @@ window.PLAN = {
       "title": "Duurloop",
       "min": 105,
       "detail": "1u45 rustig: hartslag 135–150, ongeveer 6:45–7:15/km. Liever te langzaam dan te snel.",
-      "zone": "Z2",
-      "key": true
-     }
-    ]
-   ]
-  },
-  {
-   "nr": 17,
-   "start": "2027-03-15",
-   "fase": "basis2",
-   "label": "Testweek",
-   "focus": "Testweek: vergelijk met week 9.",
-   "totaal": 425,
-   "dagen": [
-    [
-     {
-      "sport": "zwemmen",
-      "title": "Zwemmen rustig",
-      "min": 60,
-      "detail": "1800 m: 300 inzwemmen · 8×50 drills · rest rustig.",
-      "zone": "Z1–Z2",
-      "key": false
-     },
-     {
-      "sport": "kracht",
-      "title": "Kracht A: Benen, billen, heupen & buik",
-      "min": 25,
-      "detail": "Herstelweek: 2 sets per oefening, licht gewicht. Sterke benen en billen geven kracht op de fiets en beschermen knieën en heupen bij het lopen.",
-      "zone": "",
-      "key": false,
-      "lichaam": "Benen, billen, heupen & buik",
-      "oefeningen": [
-       {
-        "naam": "Goblet squat (dumbbell voor de borst)",
-        "spieren": "Voorkant bovenbenen, billen",
-        "sets": "3×10"
-       },
-       {
-        "naam": "Roemeense deadlift met dumbbells",
-        "spieren": "Achterkant bovenbenen (hamstrings), billen, onderrug",
-        "sets": "3×10"
-       },
-       {
-        "naam": "Step-up op een bankje",
-        "spieren": "Bovenbenen, billen, balans",
-        "sets": "3×8 per been"
-       },
-       {
-        "naam": "Bruggetje op één been",
-        "spieren": "Billen, hamstrings",
-        "sets": "3×10 per been"
-       },
-       {
-        "naam": "Kuitheffen op één been (langzaam zakken)",
-        "spieren": "Kuiten, achillespees",
-        "sets": "3×12 per been"
-       },
-       {
-        "naam": "Zijplank met bovenste been heffen",
-        "spieren": "Zijkant heup/bil, schuine buikspieren",
-        "sets": "3×8 per kant"
-       },
-       {
-        "naam": "Dead bug",
-        "spieren": "Diepe buikspieren",
-        "sets": "3×8 per kant"
-       }
-      ]
-     }
-    ],
-    [
-     {
-      "sport": "fietsen",
-      "title": "Fietstest (Tacx)",
-      "min": 60,
-      "detail": "15 min inrijden · 20 min zo hard als gelijkmatig kan · uitrijden. Druk aan het begin en eind van de 20 min op de rondeknop; de uitslag wordt automatisch uit je Garmin gehaald.",
-      "zone": "Test",
-      "key": true
-     }
-    ],
-    [
-     {
-      "sport": "lopen",
-      "title": "Looptest",
-      "min": 50,
-      "detail": "15 min inlopen · 20 min zo hard als gelijkmatig kan · uitlopen. Druk aan het begin en eind van de 20 min op de rondeknop; de uitslag wordt automatisch uit je Garmin gehaald.",
-      "zone": "Test",
-      "key": true
-     }
-    ],
-    [
-     {
-      "sport": "rust",
-      "title": "Rust",
-      "min": 0,
-      "detail": "",
-      "zone": "",
-      "key": false
-     }
-    ],
-    [
-     {
-      "sport": "zwemmen",
-      "title": "Zwemtest",
-      "min": 50,
-      "detail": "Inzwemmen · 400 m zo snel als gelijkmatig kan · 5 min rust · 200 m zo snel mogelijk. Druk na elk stuk op de rondeknop van je horloge; de tijden worden daarna automatisch uit je Garmin gehaald.",
-      "zone": "Test",
-      "key": true
-     },
-     {
-      "sport": "kracht",
-      "title": "Kracht B: Rug, schouders, armen & romp",
-      "min": 25,
-      "detail": "Herstelweek: 2 sets per oefening, licht gewicht. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
-      "zone": "",
-      "key": false,
-      "lichaam": "Rug, schouders, armen & romp",
-      "oefeningen": [
-       {
-        "naam": "Roeien met dumbbell (één arm, steunend op bank)",
-        "spieren": "Brede rugspier, achterkant schouder",
-        "sets": "3×10 per arm"
-       },
-       {
-        "naam": "Lat pulldown of naar beneden trekken met elastiek",
-        "spieren": "Brede rugspier: de trekfase van de zwemslag",
-        "sets": "3×12"
-       },
-       {
-        "naam": "Push-ups (op knieën mag)",
-        "spieren": "Borst, triceps, voorkant schouder",
-        "sets": "3×8–12"
-       },
-       {
-        "naam": "Face pulls of pull-aparts met elastiek",
-        "spieren": "Achterkant schouders, bovenrug, houding",
-        "sets": "3×15"
-       },
-       {
-        "naam": "Buitenwaartse rotatie met elastiek (elleboog tegen de zij)",
-        "spieren": "Rotatorcuff: beschermt de schouder bij zwemmen",
-        "sets": "2×15 per arm"
-       },
-       {
-        "naam": "Plank",
-        "spieren": "Hele romp",
-        "sets": "3×30–45 s"
-       },
-       {
-        "naam": "Bird dog (op handen en knieën, arm en been strekken)",
-        "spieren": "Onderrug, billen, stabiliteit",
-        "sets": "3×8 per kant"
-       }
-      ]
-     }
-    ],
-    [
-     {
-      "sport": "fietsen",
-      "title": "Duurrit",
-      "min": 90,
-      "detail": "1u30 rustig en gelijkmatig. Tacx of buiten. Na 45 min elke 20 min eten/drinken.",
-      "zone": "Z2",
-      "key": true
-     }
-    ],
-    [
-     {
-      "sport": "lopen",
-      "title": "Duurloop",
-      "min": 65,
-      "detail": "1u05 rustig: hartslag 135–150, ongeveer 6:45–7:15/km. Liever te langzaam dan te snel.",
       "zone": "Z2",
       "key": true
      }
@@ -5256,5 +5173,5 @@ window.PLAN = {
    ]
   }
  ],
- "bijgewerkt": "2026-12-04"
+ "bijgewerkt": "2026-12-05"
 };

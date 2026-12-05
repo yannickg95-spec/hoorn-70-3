@@ -2,6 +2,8 @@
 
 Statische GitHub Pages-site (branch `main`, root) met een 30-weken trainingsschema richting IRONMAN 70.3 Westfriesland (Hoorn, zo 20 juni 2027).
 
+Tussendoel: **20 van Alphen, halve marathon**, gepland op zo 7 maart 2027 (week 15). Week 15 is een raceweek (lichter), week 16 een herstelweek, week 17 weer opbouw. Dit is een B-race: goed lopen, maar het hoofddoel blijft Hoorn.
+
 ## Bestanden
 - `index.html`: de site (vanilla HTML/JS, leest `data.js`).
 - `data.js`: **gegenereerd**, niet met de hand aanpassen.
@@ -43,7 +45,7 @@ Wanneer aanpassen (richtlijnen):
 - Gemiste trainingen: niet inhalen. Bij 3+ gemiste trainingen in een week: de volgende week ~15% lichter maken.
 - Signalen van overbelasting (meerdere dagen lage readiness/HRV onder baseline, pijn): volume verlagen of een herstelweek naar voren halen.
 - Gaat het structureel makkelijker dan gepland (zones goed, readiness hoog): lichte verzwaring mag (max ~10% per week).
-- Testresultaten (week 2, 9, 17): zones/tempo's in teksten, `CLAUDE.md` en `index.html` bijwerken.
+- Testresultaten (week 2 zwemtest, week 9 tests, halve marathon Alphen = looptest, week 16 zwemtest, week 17 fietstest): zones/tempo's in teksten, `CLAUDE.md` en `index.html` bijwerken.
 - Structurele wijzigingen voor meerdere weken mogen in `tools/generate.py`, maar alleen met duidelijke reden in commit en samenvatting aan Yannick.
 - De racedatum, de weekindeling (ma zwem+kracht, di fiets, wo lopen, do rust, vr zwem+kracht, za fiets, zo lopen) en het verleden (data vóór vandaag) niet wijzigen.
 
