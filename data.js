@@ -169,6 +169,16 @@ window.PLAN = {
    ],
    "oordeel": "goed",
    "feedback": "Mooi rustig: 18,0 km in 60 min op de Tacx (17,8 km/u) met een gemiddelde hartslag van 121; alleen in het laatste kwartier tikte je even 137 aan. Dat was 15 min langer dan de geplande 45, maar zo rustig is dat prima. Goed nieuws: je HRV zit met 40 ms weer midden in je normale bereik (33–47) en je sliep goed (score 82)."
+  },
+  "2026-12-06": {
+   "gedaan": [
+    {
+     "sport": "lopen",
+     "tekst": "4,4 km · 40 min · 9:15/km (eerste km 8:19/km, daarna vooral wandelen) · hartslag gem. 109 (max 134)"
+    }
+   ],
+   "oordeel": "goed",
+   "feedback": "Precies de geplande 40 minuten, met een gemiddelde hartslag van 109 en nooit boven de 134: ruim onder de grens van 145. Je herstel komt terug: je Readiness staat op 66 en je HRV (34 ms) zit weer binnen je normale bereik (34–47), dus morgen gewoon 1700 m zwemmen en kracht A volgens plan."
   }
  },
  "race": {
@@ -5183,5 +5193,5 @@ window.PLAN = {
    ]
   }
  ],
- "bijgewerkt": "2026-12-05"
+ "bijgewerkt": "2026-12-06"
 };
