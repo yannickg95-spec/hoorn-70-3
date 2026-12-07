@@ -256,6 +256,21 @@ week0 = {"nr": 0, "start": (WEEK1 - timedelta(weeks=1)).isoformat(), "fase": "re
 weeks = [week0] + [build(i, c) for i, c in enumerate(W)]
 assert date.fromisoformat(weeks[-1]["start"]) + timedelta(days=6) == RACE
 
+# Maandag: vaste zwemles om 21:00 (vanaf 7 december 2026; eerdere weken blijven zoals ze waren).
+ZWEMLES_VANAF = date(2026, 12, 7)
+for w in weeks:
+    if date.fromisoformat(w["start"]) < ZWEMLES_VANAF:
+        continue
+    for idx, s in enumerate(w["dagen"][0]):
+        if s["sport"] != "zwemmen":
+            continue
+        rustig = w["label"] in ("Herstelweek", "Raceweek")
+        detail = ("Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over."
+                  if rustig else
+                  "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.")
+        w["dagen"][0][idx] = S("zwemmen", "Zwemles", s["min"], detail, "Z1–Z2")
+    w["totaal"] = sum(x["min"] for d in w["dagen"] for x in d)
+
 # ---------- aanpassingen (overrides per datum) ----------
 ADJ_PATH = os.path.join(HERE, "aanpassingen.json")
 ADJ = json.load(open(ADJ_PATH, encoding="utf-8")) if os.path.exists(ADJ_PATH) else {}

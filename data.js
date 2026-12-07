@@ -650,10 +650,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 55,
-      "detail": "1700 m: 300 inzwemmen · 6×50 drills · 1000 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -829,10 +829,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 60,
-      "detail": "1800 m: 300 inzwemmen · 6×50 drills · 1100 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -1001,9 +1001,9 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen rustig",
+      "title": "Zwemles",
       "min": 45,
-      "detail": "1400 m: 300 inzwemmen · 8×50 drills · rest rustig.",
+      "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
       "zone": "Z1–Z2",
       "key": false
      },
@@ -1173,10 +1173,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 60,
-      "detail": "1800 m: 300 inzwemmen · 6×50 drills · 1100 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -1345,10 +1345,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 65,
-      "detail": "1900 m: 300 inzwemmen · 6×50 drills · 1200 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -1517,10 +1517,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 65,
-      "detail": "2000 m: 300 inzwemmen · 6×50 drills · 1300 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -1689,9 +1689,9 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen rustig",
+      "title": "Zwemles",
       "min": 55,
-      "detail": "1600 m: 300 inzwemmen · 8×50 drills · rest rustig.",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
      },
@@ -1861,10 +1861,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 65,
-      "detail": "2000 m: 300 inzwemmen · 6×50 drills · 1300 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -2033,10 +2033,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 70,
-      "detail": "2100 m: 300 inzwemmen · 6×50 drills · 1400 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -2205,10 +2205,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 75,
-      "detail": "2200 m: 300 inzwemmen · 6×50 drills · 1500 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -2377,9 +2377,9 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen rustig",
+      "title": "Zwemles",
       "min": 55,
-      "detail": "1700 m: 300 inzwemmen · 8×50 drills · rest rustig.",
+      "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
       "zone": "Z1–Z2",
       "key": false
      },
@@ -2549,10 +2549,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 75,
-      "detail": "2200 m: 300 inzwemmen · 6×50 drills · 1500 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -2721,10 +2721,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 60,
-      "detail": "1800 m: 300 inzwemmen · 6×50 drills · 1100 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -2847,9 +2847,9 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen rustig",
+      "title": "Zwemles",
       "min": 50,
-      "detail": "1500 m: 300 inzwemmen · 8×50 drills · rest rustig.",
+      "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
       "zone": "Z1–Z2",
       "key": false
      },
@@ -2982,10 +2982,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 80,
-      "detail": "2400 m: 300 inzwemmen · 6×50 drills · 1700 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -3154,10 +3154,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 75,
-      "detail": "2300 m: 300 inzwemmen · 6×50 drills · 1600 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -3334,10 +3334,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 80,
-      "detail": "2400 m: 300 inzwemmen · 6×50 drills · 1700 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -3514,10 +3514,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 80,
-      "detail": "2500 m: 300 inzwemmen · 6×50 drills · 1800 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -3694,9 +3694,9 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen rustig",
+      "title": "Zwemles",
       "min": 60,
-      "detail": "1800 m: 300 inzwemmen · 8×50 drills · rest rustig.",
+      "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
       "zone": "Z1–Z2",
       "key": false
      },
@@ -3866,10 +3866,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 80,
-      "detail": "2500 m: 300 inzwemmen · 6×50 drills · 1800 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -4046,10 +4046,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 85,
-      "detail": "2600 m: 300 inzwemmen · 6×50 drills · 1900 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -4226,10 +4226,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 85,
-      "detail": "2600 m: 300 inzwemmen · 6×50 drills · 1900 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -4406,9 +4406,9 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen rustig",
+      "title": "Zwemles",
       "min": 60,
-      "detail": "1800 m: 300 inzwemmen · 8×50 drills · rest rustig.",
+      "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
       "zone": "Z1–Z2",
       "key": false
      },
@@ -4578,10 +4578,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 80,
-      "detail": "2500 m: 300 inzwemmen · 6×50 drills · 1800 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -4758,10 +4758,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 85,
-      "detail": "2600 m: 300 inzwemmen · 6×50 drills · 1900 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -4938,10 +4938,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 80,
-      "detail": "2400 m: 300 inzwemmen · 6×50 drills · 1700 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -5027,10 +5027,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen techniek + duur",
+      "title": "Zwemles",
       "min": 65,
-      "detail": "2000 m: 300 inzwemmen · 6×50 drills · 1300 m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.",
-      "zone": "Z2",
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
@@ -5133,10 +5133,10 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen kort",
+      "title": "Zwemles",
       "min": 35,
-      "detail": "1500 m met 4×100 op racetempo.",
-      "zone": "Z2–Z3",
+      "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
+      "zone": "Z1–Z2",
       "key": false
      }
     ],
