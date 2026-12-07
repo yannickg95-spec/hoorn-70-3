@@ -4,6 +4,8 @@ Statische GitHub Pages-site (branch `main`, root) met een 30-weken trainingssche
 
 Tussendoel: **20 van Alphen, halve marathon**, gepland op zo 7 maart 2027 (week 15). Week 15 is een raceweek (lichter), week 16 een herstelweek, week 17 weer opbouw. Dit is een B-race: goed lopen, maar het hoofddoel blijft Hoorn.
 
+Vaste afspraak: **elke maandag om 21:00 zwemles**. De avondupdate (19:00) ziet het maandagzwemmen dus nog niet: schrijf op maandagavond niet dat het zwemmen nog niet gedaan is, maar dat de zwemles vanavond nog komt. De ochtendupdate van dinsdag logt de zwemles bij maandag.
+
 ## Bestanden
 - `index.html`: de site (vanilla HTML/JS, leest `data.js`).
 - `data.js`: **gegenereerd**, niet met de hand aanpassen.
