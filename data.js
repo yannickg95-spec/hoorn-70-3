@@ -179,6 +179,16 @@ window.PLAN = {
    ],
    "oordeel": "goed",
    "feedback": "Precies de geplande 40 minuten, met een gemiddelde hartslag van 109 en nooit boven de 134: ruim onder de grens van 145. Je herstel komt terug: je Readiness staat op 66 en je HRV (34 ms) zit weer binnen je normale bereik (34–47), dus morgen gewoon 1700 m zwemmen en kracht A volgens plan."
+  },
+  "2026-12-07": {
+   "gedaan": [
+    {
+     "sport": "kracht",
+     "tekst": "Kracht A · 35 min · hartslag gem. 91 (max 147)"
+    }
+   ],
+   "oordeel": "goed",
+   "feedback": "Kracht A vanochtend gedaan: precies de geplande 35 min, met een gemiddelde hartslag van 91. Het zwemmen (1700 m) heb je nog niet gedaan; lukt dat vandaag niet meer, dan niet inhalen. Je herstel is helemaal terug: je HRV zat vannacht op 53 ms (normaal 33–47) en je Readiness staat op 88, dus morgen gewoon de tempotraining op de Tacx."
   }
  },
  "race": {
@@ -801,11 +811,11 @@ window.PLAN = {
     ]
    ],
    "aangepast": {
-    "1": "Je HRV zit al zes nachten onder je normale bereik (vannacht 32 ms, normaal 33–47), al gaat je Readiness wel weer omhoog (51). Daarom bouw je deze week geleidelijker op: iets korter en minder tempowerk.",
-    "2": "Je HRV zit al zes nachten onder je normale bereik (vannacht 32 ms, normaal 33–47), al gaat je Readiness wel weer omhoog (51). Daarom bouw je deze week geleidelijker op: iets korter en minder tempowerk.",
+    "1": "Je herstel is terug (HRV vannacht 53 ms, normaal 33–47; Readiness 88), maar na twee weken met een lage HRV bouw je deze week nog geleidelijk op: iets korter en minder tempowerk.",
+    "2": "Je herstel is terug (HRV vannacht 53 ms, normaal 33–47; Readiness 88), maar na twee weken met een lage HRV bouw je deze week nog geleidelijk op: iets korter en minder tempowerk.",
     "4": "De zwemtest van vorige week is naar vandaag verschoven, omdat je herstel toen nog niet terug was.",
-    "5": "Je HRV zit al zes nachten onder je normale bereik (vannacht 32 ms, normaal 33–47), al gaat je Readiness wel weer omhoog (51). Daarom bouw je deze week geleidelijker op: iets korter en minder tempowerk.",
-    "6": "Je HRV zit al zes nachten onder je normale bereik (vannacht 32 ms, normaal 33–47), al gaat je Readiness wel weer omhoog (51). Daarom bouw je deze week geleidelijker op: iets korter en minder tempowerk."
+    "5": "Je herstel is terug (HRV vannacht 53 ms, normaal 33–47; Readiness 88), maar na twee weken met een lage HRV bouw je deze week nog geleidelijk op: iets korter en minder tempowerk.",
+    "6": "Je herstel is terug (HRV vannacht 53 ms, normaal 33–47; Readiness 88), maar na twee weken met een lage HRV bouw je deze week nog geleidelijk op: iets korter en minder tempowerk."
    }
   },
   {
@@ -5193,5 +5203,5 @@ window.PLAN = {
    ]
   }
  ],
- "bijgewerkt": "2026-12-06"
+ "bijgewerkt": "2026-12-07"
 };
