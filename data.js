@@ -213,6 +213,20 @@ window.PLAN = {
    ],
    "oordeel": "goed",
    "feedback": "Precies 40 minuten (5,1 km, 7:13–8:14/km) met een gemiddelde hartslag van 144: na de eerste km zat je steeds op 147–149, net onder de grens van 150, en de piek van 159 komt van de versnellingen. Je HRV staat met 37 ms mooi binnen je normale bereik (33–46), dus morgen rust en vrijdag fris naar de zwemtest."
+  },
+  "2026-12-11": {
+   "gedaan": [
+    {
+     "sport": "kracht",
+     "tekst": "Kracht B · 36 min · hartslag gem. 91 (max 140)"
+    },
+    {
+     "sport": "zwemmen",
+     "tekst": "Zwemtest · 3:30/100 m (horloge registreerde het niet goed: 850 m in 36 min zwemtijd) · hartslag gem. 129 (max 149)"
+    }
+   ],
+   "oordeel": "goed",
+   "feedback": "Zwemtest gedaan: 3:30 per 100 m, en 's ochtends ook nog kracht B (36 min). Dat is je nieuwe uitgangspunt: rustig zwem je voortaan rond 3:55/100 m, gelijkmatig rond 3:45 en stevig rond 3:30–3:35. Je zwemtrainingen staan vanaf volgende week op die tempo's en duren daardoor iets langer."
   }
  },
  "race": {
@@ -848,13 +862,13 @@ window.PLAN = {
    "fase": "basis1",
    "label": "Opbouwweek",
    "focus": "",
-   "totaal": 480,
+   "totaal": 485,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 60,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -940,8 +954,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen duur",
-      "min": 60,
-      "detail": "1800 m: 300 in · 12×100 m gelijkmatig (15 s rust) · 300 uit.",
+      "min": 70,
+      "detail": "1800 m: 300 in · 12×100 m gelijkmatig op ±3:45/100 m (15 s rust) · 300 uit.",
       "zone": "Z2",
       "key": false
      },
@@ -1020,13 +1034,13 @@ window.PLAN = {
    "fase": "basis1",
    "label": "Herstelweek",
    "focus": "Kerstweek = herstelweek. Dagen schuiven mag.",
-   "totaal": 335,
+   "totaal": 355,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 45,
+      "min": 55,
       "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
       "zone": "Z1–Z2",
       "key": false
@@ -1112,8 +1126,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen rustig",
-      "min": 45,
-      "detail": "1400 m rustig doorzwemmen.",
+      "min": 55,
+      "detail": "1400 m rustig doorzwemmen op ±3:55/100 m.",
       "zone": "Z1–Z2",
       "key": false
      },
@@ -1192,13 +1206,13 @@ window.PLAN = {
    "fase": "basis1",
    "label": "Opbouwweek",
    "focus": "",
-   "totaal": 480,
+   "totaal": 485,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 60,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -1284,8 +1298,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen duur",
-      "min": 60,
-      "detail": "1800 m: 300 in · 12×100 m gelijkmatig (15 s rust) · 300 uit.",
+      "min": 70,
+      "detail": "1800 m: 300 in · 12×100 m gelijkmatig op ±3:45/100 m (15 s rust) · 300 uit.",
       "zone": "Z2",
       "key": false
      },
@@ -1370,7 +1384,7 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 65,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -1456,8 +1470,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen duur",
-      "min": 65,
-      "detail": "1900 m: 300 in · 13×100 m gelijkmatig (15 s rust) · 300 uit.",
+      "min": 75,
+      "detail": "1900 m: 300 in · 13×100 m gelijkmatig op ±3:45/100 m (15 s rust) · 300 uit.",
       "zone": "Z2",
       "key": false
      },
@@ -1536,13 +1550,13 @@ window.PLAN = {
    "fase": "basis1",
    "label": "Opbouwweek",
    "focus": "",
-   "totaal": 525,
+   "totaal": 530,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 65,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -1628,8 +1642,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen duur",
-      "min": 65,
-      "detail": "2000 m: 300 in · 14×100 m gelijkmatig (15 s rust) · 300 uit.",
+      "min": 80,
+      "detail": "2000 m: 300 in · 14×100 m gelijkmatig op ±3:45/100 m (15 s rust) · 300 uit.",
       "zone": "Z2",
       "key": false
      },
@@ -1708,7 +1722,7 @@ window.PLAN = {
    "fase": "basis1",
    "label": "Testweek",
    "focus": "Testweek: di fietsen, wo lopen, vr zwemmen.",
-   "totaal": 400,
+   "totaal": 410,
    "dagen": [
     [
      {
@@ -1800,7 +1814,7 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemtest",
-      "min": 50,
+      "min": 60,
       "detail": "Inzwemmen · 400 m zo snel als gelijkmatig kan · 5 min rust · 200 m zo snel mogelijk. Druk na elk stuk op de rondeknop van je horloge; de tijden worden daarna automatisch uit je Garmin gehaald.",
       "zone": "Test",
       "key": true
@@ -1880,13 +1894,13 @@ window.PLAN = {
    "fase": "basis2",
    "label": "Opbouwweek",
    "focus": "Blok 2: meer tempo.",
-   "totaal": 520,
+   "totaal": 525,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 65,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -1972,8 +1986,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen tempo",
-      "min": 65,
-      "detail": "2000 m: 400 in · 6×200 m stevig (20 s rust) · 300 uit.",
+      "min": 80,
+      "detail": "2000 m: 400 in · 6×200 m stevig op ±3:30–3:35/100 m (20 s rust) · 300 uit.",
       "zone": "Z3",
       "key": false
      },
@@ -2058,7 +2072,7 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 70,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -2144,8 +2158,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen tempo",
-      "min": 70,
-      "detail": "2100 m: 400 in · 7×200 m stevig (20 s rust) · 300 uit.",
+      "min": 85,
+      "detail": "2100 m: 400 in · 7×200 m stevig op ±3:30–3:35/100 m (20 s rust) · 300 uit.",
       "zone": "Z3",
       "key": false
      },
@@ -2224,13 +2238,13 @@ window.PLAN = {
    "fase": "basis2",
    "label": "Opbouwweek",
    "focus": "Je duurloop groeit richting de halve marathon van Alphen.",
-   "totaal": 605,
+   "totaal": 600,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 75,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -2316,8 +2330,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen tempo",
-      "min": 75,
-      "detail": "2200 m: 400 in · 7×200 m stevig (20 s rust) · 300 uit.",
+      "min": 90,
+      "detail": "2200 m: 400 in · 7×200 m stevig op ±3:30–3:35/100 m (20 s rust) · 300 uit.",
       "zone": "Z3",
       "key": false
      },
@@ -2396,7 +2410,7 @@ window.PLAN = {
    "fase": "basis2",
    "label": "Herstelweek",
    "focus": "Herstelweek.",
-   "totaal": 390,
+   "totaal": 400,
    "dagen": [
     [
      {
@@ -2488,8 +2502,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen rustig",
-      "min": 55,
-      "detail": "1600 m rustig doorzwemmen.",
+      "min": 65,
+      "detail": "1600 m rustig doorzwemmen op ±3:55/100 m.",
       "zone": "Z1–Z2",
       "key": false
      },
@@ -2568,13 +2582,13 @@ window.PLAN = {
    "fase": "basis2",
    "label": "Opbouwweek",
    "focus": "Laatste lange duurloop voor Alphen: ±1u50.",
-   "totaal": 610,
+   "totaal": 605,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 75,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -2660,8 +2674,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen tempo",
-      "min": 75,
-      "detail": "2200 m: 400 in · 7×200 m stevig (20 s rust) · 300 uit.",
+      "min": 90,
+      "detail": "2200 m: 400 in · 7×200 m stevig op ±3:30–3:35/100 m (20 s rust) · 300 uit.",
       "zone": "Z3",
       "key": false
      },
@@ -2740,13 +2754,13 @@ window.PLAN = {
    "fase": "basis2",
    "label": "Raceweek Alphen",
    "focus": "Raceweek: zondag de halve marathon van de 20 van Alphen. Minder volume, frisse benen.",
-   "totaal": 280,
+   "totaal": 285,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 60,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -2832,8 +2846,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen rustig",
-      "min": 50,
-      "detail": "1500 m rustig doorzwemmen.",
+      "min": 60,
+      "detail": "1500 m rustig doorzwemmen op ±3:55/100 m.",
       "zone": "Z1–Z2",
       "key": false
      }
@@ -2866,13 +2880,13 @@ window.PLAN = {
    "fase": "basis2",
    "label": "Herstelweek",
    "focus": "Herstel na de halve marathon: rustig aan, vrijdag de zwemtest.",
-   "totaal": 370,
+   "totaal": 385,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 50,
+      "min": 55,
       "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
       "zone": "Z1–Z2",
       "key": false
@@ -2921,7 +2935,7 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemtest",
-      "min": 50,
+      "min": 60,
       "detail": "Inzwemmen · 400 m zo snel als gelijkmatig kan · 5 min rust · 200 m zo snel mogelijk. Druk na elk stuk op de rondeknop van je horloge; de tijden worden daarna automatisch uit je Garmin gehaald.",
       "zone": "Test",
       "key": true
@@ -3001,13 +3015,13 @@ window.PLAN = {
    "fase": "basis2",
    "label": "Opbouw + fietstest",
    "focus": "Weer opbouwen. Dinsdag de fietstest; je looptest was de halve marathon.",
-   "totaal": 635,
+   "totaal": 625,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 80,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -3093,8 +3107,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen tempo",
-      "min": 80,
-      "detail": "2400 m: 400 in · 8×200 m stevig (20 s rust) · 300 uit.",
+      "min": 95,
+      "detail": "2400 m: 400 in · 8×200 m stevig op ±3:30–3:35/100 m (20 s rust) · 300 uit.",
       "zone": "Z3",
       "key": false
      },
@@ -3173,13 +3187,13 @@ window.PLAN = {
    "fase": "opbouw",
    "label": "Opbouwweek",
    "focus": "Racetempo en bricks (lopen direct na het fietsen).",
-   "totaal": 615,
+   "totaal": 610,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 75,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -3265,8 +3279,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
-      "min": 75,
-      "detail": "2300 m: 300 in · 1900 m aan één stuk, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "min": 90,
+      "detail": "2300 m: 300 in · 1900 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -3353,13 +3367,13 @@ window.PLAN = {
    "fase": "opbouw",
    "label": "Opbouwweek",
    "focus": "",
-   "totaal": 655,
+   "totaal": 645,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 80,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -3445,8 +3459,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
-      "min": 80,
-      "detail": "2400 m: 300 in · 1200 m aan één stuk, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "min": 95,
+      "detail": "2400 m: 300 in · 1200 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -3533,13 +3547,13 @@ window.PLAN = {
    "fase": "opbouw",
    "label": "Opbouwweek",
    "focus": "",
-   "totaal": 685,
+   "totaal": 680,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 80,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -3625,8 +3639,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
-      "min": 80,
-      "detail": "2500 m: 300 in · 1900 m aan één stuk, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "min": 100,
+      "detail": "2500 m: 300 in · 1900 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -3713,13 +3727,13 @@ window.PLAN = {
    "fase": "opbouw",
    "label": "Herstelweek",
    "focus": "Herstelweek.",
-   "totaal": 440,
+   "totaal": 450,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 60,
+      "min": 55,
       "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
       "zone": "Z1–Z2",
       "key": false
@@ -3805,8 +3819,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen rustig",
-      "min": 55,
-      "detail": "1700 m rustig doorzwemmen.",
+      "min": 70,
+      "detail": "1700 m rustig doorzwemmen op ±3:55/100 m.",
       "zone": "Z1–Z2",
       "key": false
      },
@@ -3885,13 +3899,13 @@ window.PLAN = {
    "fase": "opbouw",
    "label": "Opbouwweek",
    "focus": "",
-   "totaal": 685,
+   "totaal": 680,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 80,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -3977,8 +3991,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
-      "min": 80,
-      "detail": "2500 m: 300 in · 1900 m aan één stuk, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "min": 100,
+      "detail": "2500 m: 300 in · 1900 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -4065,13 +4079,13 @@ window.PLAN = {
    "fase": "opbouw",
    "label": "Opbouwweek",
    "focus": "Openwater zodra het water warm genoeg is (wetsuit, nooit alleen).",
-   "totaal": 715,
+   "totaal": 705,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 85,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -4157,8 +4171,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
-      "min": 85,
-      "detail": "2600 m: 300 in · 1200 m aan één stuk, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "min": 105,
+      "detail": "2600 m: 300 in · 1200 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -4245,13 +4259,13 @@ window.PLAN = {
    "fase": "opbouw",
    "label": "Opbouwweek",
    "focus": "",
-   "totaal": 745,
+   "totaal": 735,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 85,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -4337,8 +4351,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
-      "min": 85,
-      "detail": "2600 m: 300 in · 1900 m aan één stuk, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "min": 105,
+      "detail": "2600 m: 300 in · 1900 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -4425,13 +4439,13 @@ window.PLAN = {
    "fase": "opbouw",
    "label": "Herstelweek",
    "focus": "Herstelweek. Check of al je wedstrijdspullen er zijn en goed zitten.",
-   "totaal": 445,
+   "totaal": 450,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 60,
+      "min": 55,
       "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
       "zone": "Z1–Z2",
       "key": false
@@ -4517,8 +4531,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen rustig",
-      "min": 60,
-      "detail": "1800 m rustig doorzwemmen.",
+      "min": 70,
+      "detail": "1800 m rustig doorzwemmen op ±3:55/100 m.",
       "zone": "Z1–Z2",
       "key": false
      },
@@ -4597,13 +4611,13 @@ window.PLAN = {
    "fase": "specifiek",
    "label": "Specifieke week",
    "focus": "",
-   "totaal": 695,
+   "totaal": 690,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 80,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -4689,8 +4703,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
-      "min": 80,
-      "detail": "2500 m: 300 in · 1900 m aan één stuk, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "min": 100,
+      "detail": "2500 m: 300 in · 1900 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -4777,13 +4791,13 @@ window.PLAN = {
    "fase": "specifiek",
    "label": "Piekweek",
    "focus": "Piekweek: lange rit ≈ 90 km.",
-   "totaal": 730,
+   "totaal": 720,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 85,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -4869,8 +4883,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
-      "min": 85,
-      "detail": "2600 m: 300 in · 1200 m aan één stuk, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "min": 105,
+      "detail": "2600 m: 300 in · 1200 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -4957,13 +4971,13 @@ window.PLAN = {
    "fase": "specifiek",
    "label": "Generale repetitie",
    "focus": "Generale repetitie op zaterdag 5 juni.",
-   "totaal": 545,
+   "totaal": 530,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 80,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -5012,8 +5026,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen rustig",
-      "min": 50,
-      "detail": "1500 m rustig doorzwemmen.",
+      "min": 60,
+      "detail": "1500 m rustig doorzwemmen op ±3:55/100 m.",
       "zone": "Z1–Z2",
       "key": false
      }
@@ -5052,7 +5066,7 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 65,
+      "min": 55,
       "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.",
       "zone": "Z1–Z2",
       "key": false
@@ -5101,8 +5115,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
-      "min": 60,
-      "detail": "1800 m: 300 in · 1900 m aan één stuk, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "min": 70,
+      "detail": "1800 m: 300 in · 1900 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -5152,13 +5166,13 @@ window.PLAN = {
    "fase": "taper",
    "label": "Raceweek",
    "focus": "Raceweek: rust, slapen, goed eten. Niets nieuws.",
-   "totaal": 160,
+   "totaal": 180,
    "dagen": [
     [
      {
       "sport": "zwemmen",
       "title": "Zwemles",
-      "min": 35,
+      "min": 55,
       "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
       "zone": "Z1–Z2",
       "key": false
@@ -5227,5 +5241,5 @@ window.PLAN = {
    ]
   }
  ],
- "bijgewerkt": "2026-12-09"
+ "bijgewerkt": "2026-12-11"
 };

@@ -7,8 +7,20 @@ from datetime import date, timedelta
 RACE = date(2027, 6, 20)
 WEEK1 = date(2026, 11, 23)
 
+# Zwemtempo's. Zwemtest 11 dec 2026: 3:30/100 m. Vanaf week 4 rekenen we met die tempo's;
+# eerdere weken blijven zoals ze waren.
+ZWEMTEST_WEEK = 4
+CUR_WK = 0
+
+def nieuw_tempo():
+    return CUR_WK >= ZWEMTEST_WEEK
+
 def swim_min(m):
-    return round(m / 100 * 3.3 / 5) * 5
+    per100 = 4.0 if nieuw_tempo() else 3.3  # min per 100 m, inclusief korte pauzes
+    return round(m / 100 * per100 / 5) * 5
+
+def tempo(t):
+    return f" op {t}/100 m" if nieuw_tempo() else ""
 
 def S(sport, title, minutes, detail="", zone="", key=False):
     return {"sport": sport, "title": title, "min": minutes, "detail": detail, "zone": zone, "key": key}
@@ -60,26 +72,26 @@ def kracht(phase, dag, kind="opbouw"):
 
 def zwem_ma(m, kind):
     if kind in ("herstel", "test"):
-        return S("zwemmen", "Zwemmen rustig", swim_min(m), f"{m} m: 300 inzwemmen · 8×50 drills · rest rustig.", "Z1–Z2")
+        return S("zwemmen", "Zwemmen rustig", swim_min(m), f"{m} m: 300 inzwemmen · 8×50 drills · rest rustig{tempo('±3:55')}.", "Z1–Z2")
     kern = m - 700
     return S("zwemmen", "Zwemmen techniek + duur", swim_min(m),
-             f"{m} m: 300 inzwemmen · 6×50 drills · {kern} m in blokken van 100–200 m (30 s rust) · 100 uitzwemmen.", "Z2")
+             f"{m} m: 300 inzwemmen · 6×50 drills · {kern} m in blokken van 100–200 m{tempo('±3:45')} (30 s rust) · 100 uitzwemmen.", "Z2")
 
 def zwem_vr(m, phase, kind, wk):
     if kind in ("test", "zwemtest"):
         return S("zwemmen", "Zwemtest", swim_min(1500),
                  "Inzwemmen · 400 m zo snel als gelijkmatig kan · 5 min rust · 200 m zo snel mogelijk. Druk na elk stuk op de rondeknop van je horloge; de tijden worden daarna automatisch uit je Garmin gehaald.", "Test", True)
     if kind == "herstel":
-        return S("zwemmen", "Zwemmen rustig", swim_min(m), f"{m} m rustig doorzwemmen.", "Z1–Z2")
+        return S("zwemmen", "Zwemmen rustig", swim_min(m), f"{m} m rustig doorzwemmen{tempo('±3:55')}.", "Z1–Z2")
     if phase in ("reset", "basis1"):
         n = (m - 600) // 100
-        return S("zwemmen", "Zwemmen duur", swim_min(m), f"{m} m: 300 in · {n}×100 m gelijkmatig (15 s rust) · 300 uit.", "Z2")
+        return S("zwemmen", "Zwemmen duur", swim_min(m), f"{m} m: 300 in · {n}×100 m gelijkmatig{tempo('±3:45')} (15 s rust) · 300 uit.", "Z2")
     if phase == "basis2":
         n = (m - 700) // 200
-        return S("zwemmen", "Zwemmen tempo", swim_min(m), f"{m} m: 400 in · {n}×200 m stevig (20 s rust) · 300 uit.", "Z3")
+        return S("zwemmen", "Zwemmen tempo", swim_min(m), f"{m} m: 400 in · {n}×200 m stevig{tempo('±3:30–3:35')} (20 s rust) · 300 uit.", "Z3")
     lang = 1900 if wk % 2 == 0 else 1200
     return S("zwemmen", "Zwemmen raceduur", swim_min(m),
-             f"{m} m: 300 in · {lang} m aan één stuk, elke 6–8 slagen vooruit kijken · rest rustig.", "Z2–Z3")
+             f"{m} m: 300 in · {lang} m aan één stuk{tempo('±3:40–3:45')}, elke 6–8 slagen vooruit kijken · rest rustig.", "Z2–Z3")
 
 def fiets_di(minutes, phase, kind, wk):
     if kind == "test":
@@ -177,6 +189,8 @@ def build(i, c):
     swimtest = kind == "zwemtest"
     if swimtest: kind = "opbouw"
     wk = i + 1
+    global CUR_WK
+    CUR_WK = wk
     d = [[] for _ in range(7)]
     if kind == "race":
         d[0] = [S("zwemmen", "Zwemmen kort", 35, "1500 m met 4×100 op racetempo.", "Z2–Z3")]
@@ -268,7 +282,8 @@ for w in weeks:
         detail = ("Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over."
                   if rustig else
                   "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.")
-        w["dagen"][0][idx] = S("zwemmen", "Zwemles", s["min"], detail, "Z1–Z2")
+        les_min = 55 if w["nr"] >= ZWEMTEST_WEEK else s["min"]  # vaste les, niet afhankelijk van meters
+        w["dagen"][0][idx] = S("zwemmen", "Zwemles", les_min, detail, "Z1–Z2")
     w["totaal"] = sum(x["min"] for d in w["dagen"] for x in d)
 
 # ---------- aanpassingen (overrides per datum) ----------
