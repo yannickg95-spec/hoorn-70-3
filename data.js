@@ -222,11 +222,11 @@ window.PLAN = {
     },
     {
      "sport": "zwemmen",
-     "tekst": "Zwemtest · 3:30/100 m (horloge registreerde het niet goed: 850 m in 36 min zwemtijd) · hartslag gem. 129 (max 149)"
+     "tekst": "Zwemtest · 1000 m · 36 min zwemmen (39 min totaal) · 3:37/100 m · hartslag gem. 129 (max 149)"
     }
    ],
    "oordeel": "goed",
-   "feedback": "Zwemtest gedaan: 3:30 per 100 m, en 's ochtends ook nog kracht B (36 min). Dat is je nieuwe uitgangspunt: rustig zwem je voortaan rond 3:55/100 m, gelijkmatig rond 3:45 en stevig rond 3:30–3:35. Je zwemtrainingen staan vanaf volgende week op die tempo's en duren daardoor iets langer."
+   "feedback": "Zwemtest gedaan: 1000 m in 36 minuten zwemtijd, gemiddeld 3:37 per 100 m, en 's ochtends ook nog kracht B (36 min). Dat is je nieuwe uitgangspunt: rustig zwem je voortaan rond 4:00/100 m, gelijkmatig rond 3:50 en stevig rond 3:35–3:40. Vanaf volgende week staan je zwemtrainingen op die tempo's."
   }
  },
  "race": {
@@ -862,7 +862,7 @@ window.PLAN = {
    "fase": "basis1",
    "label": "Opbouwweek",
    "focus": "",
-   "totaal": 485,
+   "totaal": 490,
    "dagen": [
     [
      {
@@ -954,8 +954,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen duur",
-      "min": 70,
-      "detail": "1800 m: 300 in · 12×100 m gelijkmatig op ±3:45/100 m (15 s rust) · 300 uit.",
+      "min": 75,
+      "detail": "1800 m: 300 in · 12×100 m gelijkmatig op ±3:50/100 m (15 s rust) · 300 uit.",
       "zone": "Z2",
       "key": false
      },
@@ -1127,7 +1127,7 @@ window.PLAN = {
       "sport": "zwemmen",
       "title": "Zwemmen rustig",
       "min": 55,
-      "detail": "1400 m rustig doorzwemmen op ±3:55/100 m.",
+      "detail": "1400 m rustig doorzwemmen op ±4:00/100 m.",
       "zone": "Z1–Z2",
       "key": false
      },
@@ -1206,7 +1206,7 @@ window.PLAN = {
    "fase": "basis1",
    "label": "Opbouwweek",
    "focus": "",
-   "totaal": 485,
+   "totaal": 490,
    "dagen": [
     [
      {
@@ -1298,8 +1298,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen duur",
-      "min": 70,
-      "detail": "1800 m: 300 in · 12×100 m gelijkmatig op ±3:45/100 m (15 s rust) · 300 uit.",
+      "min": 75,
+      "detail": "1800 m: 300 in · 12×100 m gelijkmatig op ±3:50/100 m (15 s rust) · 300 uit.",
       "zone": "Z2",
       "key": false
      },
@@ -1378,7 +1378,7 @@ window.PLAN = {
    "fase": "basis1",
    "label": "Opbouwweek",
    "focus": "",
-   "totaal": 515,
+   "totaal": 520,
    "dagen": [
     [
      {
@@ -1470,8 +1470,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen duur",
-      "min": 75,
-      "detail": "1900 m: 300 in · 13×100 m gelijkmatig op ±3:45/100 m (15 s rust) · 300 uit.",
+      "min": 80,
+      "detail": "1900 m: 300 in · 13×100 m gelijkmatig op ±3:50/100 m (15 s rust) · 300 uit.",
       "zone": "Z2",
       "key": false
      },
@@ -1643,7 +1643,7 @@ window.PLAN = {
       "sport": "zwemmen",
       "title": "Zwemmen duur",
       "min": 80,
-      "detail": "2000 m: 300 in · 14×100 m gelijkmatig op ±3:45/100 m (15 s rust) · 300 uit.",
+      "detail": "2000 m: 300 in · 14×100 m gelijkmatig op ±3:50/100 m (15 s rust) · 300 uit.",
       "zone": "Z2",
       "key": false
      },
@@ -1987,7 +1987,7 @@ window.PLAN = {
       "sport": "zwemmen",
       "title": "Zwemmen tempo",
       "min": 80,
-      "detail": "2000 m: 400 in · 6×200 m stevig op ±3:30–3:35/100 m (20 s rust) · 300 uit.",
+      "detail": "2000 m: 400 in · 6×200 m stevig op ±3:35–3:40/100 m (20 s rust) · 300 uit.",
       "zone": "Z3",
       "key": false
      },
@@ -2159,7 +2159,7 @@ window.PLAN = {
       "sport": "zwemmen",
       "title": "Zwemmen tempo",
       "min": 85,
-      "detail": "2100 m: 400 in · 7×200 m stevig op ±3:30–3:35/100 m (20 s rust) · 300 uit.",
+      "detail": "2100 m: 400 in · 7×200 m stevig op ±3:35–3:40/100 m (20 s rust) · 300 uit.",
       "zone": "Z3",
       "key": false
      },
@@ -2331,7 +2331,7 @@ window.PLAN = {
       "sport": "zwemmen",
       "title": "Zwemmen tempo",
       "min": 90,
-      "detail": "2200 m: 400 in · 7×200 m stevig op ±3:30–3:35/100 m (20 s rust) · 300 uit.",
+      "detail": "2200 m: 400 in · 7×200 m stevig op ±3:35–3:40/100 m (20 s rust) · 300 uit.",
       "zone": "Z3",
       "key": false
      },
@@ -2503,7 +2503,7 @@ window.PLAN = {
       "sport": "zwemmen",
       "title": "Zwemmen rustig",
       "min": 65,
-      "detail": "1600 m rustig doorzwemmen op ±3:55/100 m.",
+      "detail": "1600 m rustig doorzwemmen op ±4:00/100 m.",
       "zone": "Z1–Z2",
       "key": false
      },
@@ -2675,7 +2675,7 @@ window.PLAN = {
       "sport": "zwemmen",
       "title": "Zwemmen tempo",
       "min": 90,
-      "detail": "2200 m: 400 in · 7×200 m stevig op ±3:30–3:35/100 m (20 s rust) · 300 uit.",
+      "detail": "2200 m: 400 in · 7×200 m stevig op ±3:35–3:40/100 m (20 s rust) · 300 uit.",
       "zone": "Z3",
       "key": false
      },
@@ -2847,7 +2847,7 @@ window.PLAN = {
       "sport": "zwemmen",
       "title": "Zwemmen rustig",
       "min": 60,
-      "detail": "1500 m rustig doorzwemmen op ±3:55/100 m.",
+      "detail": "1500 m rustig doorzwemmen op ±4:00/100 m.",
       "zone": "Z1–Z2",
       "key": false
      }
@@ -3015,7 +3015,7 @@ window.PLAN = {
    "fase": "basis2",
    "label": "Opbouw + fietstest",
    "focus": "Weer opbouwen. Dinsdag de fietstest; je looptest was de halve marathon.",
-   "totaal": 625,
+   "totaal": 630,
    "dagen": [
     [
      {
@@ -3107,8 +3107,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen tempo",
-      "min": 95,
-      "detail": "2400 m: 400 in · 8×200 m stevig op ±3:30–3:35/100 m (20 s rust) · 300 uit.",
+      "min": 100,
+      "detail": "2400 m: 400 in · 8×200 m stevig op ±3:35–3:40/100 m (20 s rust) · 300 uit.",
       "zone": "Z3",
       "key": false
      },
@@ -3187,7 +3187,7 @@ window.PLAN = {
    "fase": "opbouw",
    "label": "Opbouwweek",
    "focus": "Racetempo en bricks (lopen direct na het fietsen).",
-   "totaal": 610,
+   "totaal": 615,
    "dagen": [
     [
      {
@@ -3279,8 +3279,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
-      "min": 90,
-      "detail": "2300 m: 300 in · 1900 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "min": 95,
+      "detail": "2300 m: 300 in · 1900 m aan één stuk op ±3:45–3:50/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -3367,7 +3367,7 @@ window.PLAN = {
    "fase": "opbouw",
    "label": "Opbouwweek",
    "focus": "",
-   "totaal": 645,
+   "totaal": 650,
    "dagen": [
     [
      {
@@ -3459,8 +3459,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
-      "min": 95,
-      "detail": "2400 m: 300 in · 1200 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "min": 100,
+      "detail": "2400 m: 300 in · 1200 m aan één stuk op ±3:45–3:50/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -3640,7 +3640,7 @@ window.PLAN = {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
       "min": 100,
-      "detail": "2500 m: 300 in · 1900 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "detail": "2500 m: 300 in · 1900 m aan één stuk op ±3:45–3:50/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -3820,7 +3820,7 @@ window.PLAN = {
       "sport": "zwemmen",
       "title": "Zwemmen rustig",
       "min": 70,
-      "detail": "1700 m rustig doorzwemmen op ±3:55/100 m.",
+      "detail": "1700 m rustig doorzwemmen op ±4:00/100 m.",
       "zone": "Z1–Z2",
       "key": false
      },
@@ -3992,7 +3992,7 @@ window.PLAN = {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
       "min": 100,
-      "detail": "2500 m: 300 in · 1900 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "detail": "2500 m: 300 in · 1900 m aan één stuk op ±3:45–3:50/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -4172,7 +4172,7 @@ window.PLAN = {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
       "min": 105,
-      "detail": "2600 m: 300 in · 1200 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "detail": "2600 m: 300 in · 1200 m aan één stuk op ±3:45–3:50/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -4352,7 +4352,7 @@ window.PLAN = {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
       "min": 105,
-      "detail": "2600 m: 300 in · 1900 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "detail": "2600 m: 300 in · 1900 m aan één stuk op ±3:45–3:50/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -4439,7 +4439,7 @@ window.PLAN = {
    "fase": "opbouw",
    "label": "Herstelweek",
    "focus": "Herstelweek. Check of al je wedstrijdspullen er zijn en goed zitten.",
-   "totaal": 450,
+   "totaal": 455,
    "dagen": [
     [
      {
@@ -4531,8 +4531,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen rustig",
-      "min": 70,
-      "detail": "1800 m rustig doorzwemmen op ±3:55/100 m.",
+      "min": 75,
+      "detail": "1800 m rustig doorzwemmen op ±4:00/100 m.",
       "zone": "Z1–Z2",
       "key": false
      },
@@ -4704,7 +4704,7 @@ window.PLAN = {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
       "min": 100,
-      "detail": "2500 m: 300 in · 1900 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "detail": "2500 m: 300 in · 1900 m aan één stuk op ±3:45–3:50/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -4884,7 +4884,7 @@ window.PLAN = {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
       "min": 105,
-      "detail": "2600 m: 300 in · 1200 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "detail": "2600 m: 300 in · 1200 m aan één stuk op ±3:45–3:50/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },
@@ -5027,7 +5027,7 @@ window.PLAN = {
       "sport": "zwemmen",
       "title": "Zwemmen rustig",
       "min": 60,
-      "detail": "1500 m rustig doorzwemmen op ±3:55/100 m.",
+      "detail": "1500 m rustig doorzwemmen op ±4:00/100 m.",
       "zone": "Z1–Z2",
       "key": false
      }
@@ -5060,7 +5060,7 @@ window.PLAN = {
    "fase": "taper",
    "label": "Taper",
    "focus": "Minder volume, wel scherp blijven.",
-   "totaal": 465,
+   "totaal": 470,
    "dagen": [
     [
      {
@@ -5115,8 +5115,8 @@ window.PLAN = {
      {
       "sport": "zwemmen",
       "title": "Zwemmen raceduur",
-      "min": 70,
-      "detail": "1800 m: 300 in · 1900 m aan één stuk op ±3:40–3:45/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
+      "min": 75,
+      "detail": "1800 m: 300 in · 1900 m aan één stuk op ±3:45–3:50/100 m, elke 6–8 slagen vooruit kijken · rest rustig.",
       "zone": "Z2–Z3",
       "key": false
      },

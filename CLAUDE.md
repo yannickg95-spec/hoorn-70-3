@@ -66,7 +66,7 @@ Wanneer aanpassen (richtlijnen):
 | Z4 | 161–172 | 153–166 |
 | Z5 | > 172 | > 166 |
 
-Zwemmen (zwemtest 11 dec 2026: 3:30/100 m): rustig ±3:55/100 m, duur/gelijkmatig ±3:45, stevig/tempo ±3:30–3:35, raceduur ±3:40–3:45. Vanaf week 4 rekent `generate.py` met ±4:00/100 m inclusief pauzes. Bij Garmin Training Readiness < 25 of hersteltijd > 48 u: ★-training vervangen door rustig of rust.
+Zwemmen (zwemtest 11 dec 2026: 1000 m in 36:08 zwemtijd = ±3:37/100 m): rustig ±4:00/100 m, duur/gelijkmatig ±3:50, stevig/tempo ±3:35–3:40, raceduur ±3:45–3:50. Vanaf week 4 rekent `generate.py` met ±4:06/100 m inclusief pauzes. Bij Garmin Training Readiness < 25 of hersteltijd > 48 u: ★-training vervangen door rustig of rust.
 
 ## Garmin
 Alleen de connector **Garmin Moeder** (`garmin-moeder` tools) gebruiken. De connector **Garmin** (zonder "Moeder") is van iemand anders: nooit aanroepen.
