@@ -227,6 +227,16 @@ window.PLAN = {
    ],
    "oordeel": "goed",
    "feedback": "Zwemtest gedaan: 1000 m in 36 minuten zwemtijd, gemiddeld 3:37 per 100 m, en 's ochtends ook nog kracht B (36 min). Dat is je nieuwe uitgangspunt: rustig zwem je voortaan rond 4:00/100 m, gelijkmatig rond 3:50 en stevig rond 3:35–3:40. Vanaf volgende week staan je zwemtrainingen op die tempo's."
+  },
+  "2026-12-12": {
+   "gedaan": [
+    {
+     "sport": "fietsen",
+     "tekst": "Tacx · 22,8 km · 75 min · 18,2 km/u · hartslag gem. 132 (max 150)"
+    }
+   ],
+   "oordeel": "goed",
+   "feedback": "Precies de geplande 1u15 op de Tacx: 22,8 km met 18,2 km/u en een gemiddelde hartslag van 132, mooi midden in de 120–140. Je Readiness staat op 60 en je HRV (33 ms) zit binnen je normale bereik (32–46), dus morgen gewoon je duurloop van een uur, rustig met je hartslag onder 150."
   }
  },
  "race": {
@@ -5241,5 +5251,5 @@ window.PLAN = {
    ]
   }
  ],
- "bijgewerkt": "2026-12-11"
+ "bijgewerkt": "2026-12-12"
 };
