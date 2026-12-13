@@ -222,5 +222,31 @@
     "key": true
    }
   ]
+ },
+ "2026-12-19": {
+  "reden": "Na twee weken met een lagere HRV en een kortere week 3 bouw je je lange trainingen in stapjes op: dit weekend iets korter dan gepland, na de herstelweek gaan we verder.",
+  "sessies": [
+   {
+    "sport": "fietsen",
+    "title": "Duurrit (iets korter)",
+    "min": 90,
+    "detail": "1u30 rustig en gelijkmatig, hartslag 120–140. Tacx of buiten. Na 45 min elke 20 min eten/drinken.",
+    "zone": "Z2",
+    "key": true
+   }
+  ]
+ },
+ "2026-12-20": {
+  "reden": "Na twee weken met een lagere HRV en een kortere week 3 bouw je je lange trainingen in stapjes op: dit weekend iets korter dan gepland, na de herstelweek gaan we verder.",
+  "sessies": [
+   {
+    "sport": "lopen",
+    "title": "Duurloop (iets korter)",
+    "min": 70,
+    "detail": "1u10 rustig: hartslag 135–150, ongeveer 7:15–8:00/km. Je hartslag is leidend, niet het tempo: loopt hij boven 150, ga dan even wandelen.",
+    "zone": "Z2",
+    "key": true
+   }
+  ]
  }
 }

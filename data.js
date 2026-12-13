@@ -237,6 +237,16 @@ window.PLAN = {
    ],
    "oordeel": "goed",
    "feedback": "Precies de geplande 1u15 op de Tacx: 22,8 km met 18,2 km/u en een gemiddelde hartslag van 132, mooi midden in de 120–140. Je Readiness staat op 60 en je HRV (33 ms) zit binnen je normale bereik (32–46), dus morgen gewoon je duurloop van een uur, rustig met je hartslag onder 150."
+  },
+  "2026-12-13": {
+   "gedaan": [
+    {
+     "sport": "lopen",
+     "tekst": "7,84 km · 60 min · 7:39/km · hartslag gem. 145 (max 156)"
+    }
+   ],
+   "oordeel": "goed",
+   "feedback": "Precies een uur: 7,84 km met gemiddeld 7:39/km en een gemiddelde hartslag van 145, netjes binnen de 135–150. Vanaf km 3 zat je wel steeds op 148–149 en zakte het tempo van 7:04 naar 8:02/km; dat is normaal bij een langere loop, dus blijf op je hartslag letten en niet op het tempo. Morgen gewoon kracht A en 's avonds je zwemles."
   }
  },
  "race": {
@@ -872,7 +882,7 @@ window.PLAN = {
    "fase": "basis1",
    "label": "Opbouwweek",
    "focus": "",
-   "totaal": 490,
+   "totaal": 465,
    "dagen": [
     [
      {
@@ -1019,9 +1029,9 @@ window.PLAN = {
     [
      {
       "sport": "fietsen",
-      "title": "Duurrit",
-      "min": 105,
-      "detail": "1u45 rustig en gelijkmatig. Tacx of buiten. Na 45 min elke 20 min eten/drinken.",
+      "title": "Duurrit (iets korter)",
+      "min": 90,
+      "detail": "1u30 rustig en gelijkmatig, hartslag 120–140. Tacx of buiten. Na 45 min elke 20 min eten/drinken.",
       "zone": "Z2",
       "key": true
      }
@@ -1029,14 +1039,18 @@ window.PLAN = {
     [
      {
       "sport": "lopen",
-      "title": "Duurloop",
-      "min": 80,
-      "detail": "1u20 rustig: hartslag 135–150, ongeveer 6:45–7:15/km. Liever te langzaam dan te snel.",
+      "title": "Duurloop (iets korter)",
+      "min": 70,
+      "detail": "1u10 rustig: hartslag 135–150, ongeveer 7:15–8:00/km. Je hartslag is leidend, niet het tempo: loopt hij boven 150, ga dan even wandelen.",
       "zone": "Z2",
       "key": true
      }
     ]
-   ]
+   ],
+   "aangepast": {
+    "5": "Na twee weken met een lagere HRV en een kortere week 3 bouw je je lange trainingen in stapjes op: dit weekend iets korter dan gepland, na de herstelweek gaan we verder.",
+    "6": "Na twee weken met een lagere HRV en een kortere week 3 bouw je je lange trainingen in stapjes op: dit weekend iets korter dan gepland, na de herstelweek gaan we verder."
+   }
   },
   {
    "nr": 5,
@@ -5251,5 +5265,5 @@ window.PLAN = {
    ]
   }
  ],
- "bijgewerkt": "2026-12-12"
+ "bijgewerkt": "2026-12-13"
 };
