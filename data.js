@@ -247,6 +247,16 @@ window.PLAN = {
    ],
    "oordeel": "goed",
    "feedback": "Precies een uur: 7,84 km met gemiddeld 7:39/km en een gemiddelde hartslag van 145, netjes binnen de 135–150. Vanaf km 3 zat je wel steeds op 148–149 en zakte het tempo van 7:04 naar 8:02/km; dat is normaal bij een langere loop, dus blijf op je hartslag letten en niet op het tempo. Morgen gewoon kracht A en 's avonds je zwemles."
+  },
+  "2026-12-14": {
+   "gedaan": [
+    {
+     "sport": "kracht",
+     "tekst": "Kracht A · 35 min · hartslag gem. 88 (max 117)"
+    }
+   ],
+   "oordeel": "goed",
+   "feedback": "Kracht A vanochtend vroeg gedaan: 35 minuten met een gemiddelde hartslag van 88, netjes volgens plan. Vanavond om 21:00 komt je zwemles nog: lekker ontspannen zwemmen en op je techniek letten. Je Readiness staat op 75 en je HRV (32 ms) zit nog binnen je normale bereik, dus morgen gewoon de tempotraining op de Tacx: 4×6 min met je hartslag tussen 141 en 152."
   }
  },
  "race": {
@@ -5265,5 +5275,5 @@ window.PLAN = {
    ]
   }
  ],
- "bijgewerkt": "2026-12-13"
+ "bijgewerkt": "2026-12-14"
 };
