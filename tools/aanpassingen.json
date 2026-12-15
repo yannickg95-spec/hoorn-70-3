@@ -248,5 +248,147 @@
     "key": true
    }
   ]
+ },
+ "2026-12-24": {
+  "reden": "Je zwem- en krachttraining is van vrijdag 25 december naar vandaag verschoven, zodat eerste kerstdag een rustdag is.",
+  "sessies": [
+   {
+    "sport": "zwemmen",
+    "title": "Zwemmen rustig",
+    "min": 55,
+    "detail": "1400 m rustig doorzwemmen op ±4:00/100 m.",
+    "zone": "Z1–Z2",
+    "key": false
+   },
+   {
+    "ref": "krachtB",
+    "fase": "basis1",
+    "soort": "herstel"
+   }
+  ]
+ },
+ "2026-12-25": {
+  "reden": "Eerste kerstdag is een rustdag; je zwem- en krachttraining heb je op donderdag 24 december gedaan.",
+  "sessies": [
+   {
+    "ref": "rust",
+    "detail": "Rust. Fijne kerst!"
+   }
+  ]
+ },
+ "2027-02-08": {
+  "reden": "Je zit deze week in de UK en hebt minder tijd, daarom een herstelweek met een aangepaste indeling: alles rustig en korter.",
+  "sessies": [
+   {
+    "sport": "fietsen",
+    "title": "Tacx rustig",
+    "min": 50,
+    "detail": "50 min rustig, cadans 85–95.",
+    "zone": "Z1–Z2",
+    "key": false
+   }
+  ]
+ },
+ "2027-02-09": {
+  "reden": "Je zit deze week in de UK en hebt minder tijd, daarom een herstelweek met een aangepaste indeling: alles rustig en korter.",
+  "sessies": [
+   {
+    "ref": "krachtA",
+    "fase": "basis2",
+    "soort": "herstel"
+   }
+  ]
+ },
+ "2027-02-10": {
+  "reden": "Je zit deze week in de UK en hebt minder tijd, daarom een herstelweek met een aangepaste indeling: alles rustig en korter.",
+  "sessies": [
+   {
+    "ref": "rust",
+    "detail": "Rust."
+   }
+  ]
+ },
+ "2027-02-11": {
+  "reden": "Je zit deze week in de UK en hebt minder tijd, daarom een herstelweek met een aangepaste indeling: alles rustig en korter.",
+  "sessies": [
+   {
+    "sport": "lopen",
+    "title": "Hardlopen rustig",
+    "min": 40,
+    "detail": "40 min rustig, hartslag onder 150.",
+    "zone": "Z1–Z2",
+    "key": false
+   }
+  ]
+ },
+ "2027-02-12": {
+  "reden": "Je zit deze week in de UK en hebt minder tijd, daarom een herstelweek met een aangepaste indeling: alles rustig en korter.",
+  "sessies": [
+   {
+    "sport": "zwemmen",
+    "title": "Zwemmen rustig",
+    "min": 65,
+    "detail": "1600 m rustig doorzwemmen op ±4:00/100 m.",
+    "zone": "Z1–Z2",
+    "key": false
+   },
+   {
+    "ref": "krachtB",
+    "fase": "basis2",
+    "soort": "herstel"
+   }
+  ]
+ },
+ "2027-02-13": {
+  "reden": "Je zit deze week in de UK en hebt minder tijd, daarom een herstelweek met een aangepaste indeling: alles rustig en korter.",
+  "sessies": [
+   {
+    "sport": "fietsen",
+    "title": "Duurrit rustig",
+    "min": 80,
+    "detail": "1u20 rustig, Tacx of buiten.",
+    "zone": "Z2",
+    "key": false
+   }
+  ]
+ },
+ "2027-02-14": {
+  "reden": "Je zit deze week in de UK en hebt minder tijd, daarom een herstelweek met een aangepaste indeling: alles rustig en korter.",
+  "sessies": [
+   {
+    "sport": "lopen",
+    "title": "Duurloop rustig",
+    "min": 60,
+    "detail": "60 min rustig, hartslag onder 150.",
+    "zone": "Z1–Z2",
+    "key": false
+   },
+   {
+    "sport": "zwemmen",
+    "title": "Zwemmen rustig",
+    "min": 50,
+    "detail": "1200 m: 300 inzwemmen · 6×50 drills · rest rustig op ±4:00/100 m. Mag ook op een ander moment van de dag dan het lopen.",
+    "zone": "Z1–Z2",
+    "key": false
+   }
+  ]
+ },
+ "2027-04-26": {
+  "reden": "Je zit deze week in de US: herstelweek met je gewone indeling, alles korter en rustig. Ben je vandaag nog thuis, ga dan gewoon naar je zwemles.",
+  "sessies": [
+   {
+    "sport": "zwemmen",
+    "title": "Zwemmen rustig (geen zwemles)",
+    "min": 60,
+    "detail": "Geen zwemles, want je zit in de US. Is er een zwembad: 1500 m rustig, met 300 inzwemmen en 8×50 drills, op ±4:00/100 m. Anders sla je het zwemmen over.",
+    "zone": "Z1–Z2",
+    "key": false
+   },
+   {
+    "ref": "krachtA",
+    "fase": "opbouw",
+    "soort": "herstel"
+   }
+  ]
  }
 }

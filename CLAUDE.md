@@ -6,6 +6,8 @@ Tussendoel: **20 van Alphen, halve marathon**, gepland op zo 7 maart 2027 (week 
 
 Vaste afspraak: **elke maandag om 21:00 zwemles**. Dat is haar maandagse zwemtraining (in `generate.py` vanaf 7 dec 2026 als "Zwemles"): beoordeel die op rustig en ontspannen zwemmen, niet op afstand of tempo. De avondupdate (19:00) ziet het maandagzwemmen dus nog niet: schrijf op maandagavond niet dat het zwemmen nog niet gedaan is, maar dat de zwemles vanavond nog komt. De ochtendupdate van dinsdag logt de zwemles bij maandag.
 
+Reizen (op haar verzoek herstelweken): **8–14 feb 2027 UK** (week 12, eigen indeling via `aanpassingen.json`: ma Tacx, di kracht, wo rust, do lopen, vr zwem+kracht, za duurrit, zo duurloop+zwemmen; geen zwemles) en **26 apr–2 mei 2027 US** (week 23, gewone indeling maar korter; geen zwemles). Om het ritme te houden is de herstelweek van week 13 naar 12 verschoven en die van week 25 naar 23. Kerst: do 24 dec zwemmen+kracht, vr 25 dec rust.
+
 ## Bestanden
 - `index.html`: de site (vanilla HTML/JS, leest `data.js`).
 - `data.js`: **gegenereerd**, niet met de hand aanpassen.
