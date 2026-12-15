@@ -261,6 +261,16 @@ window.PLAN = {
    ],
    "oordeel": "goed",
    "feedback": "Kracht A 's ochtends (35 min, hartslag gem. 88) en 's avonds je zwemles: 1150 m in 32 minuten zwemtijd met een gemiddelde hartslag van 101, lekker ontspannen en 250 m meer dan vorige week. Vandaag de tempotraining op de Tacx: 4×6 min met je hartslag tussen 141 en 152, en houd de pieken onder de 152."
+  },
+  "2026-12-15": {
+   "gedaan": [
+    {
+     "sport": "fietsen",
+     "tekst": "Tacx tempo · 18,6 km · 60 min · 18,6 km/u · hartslag gem. 142 (max 157)"
+    }
+   ],
+   "oordeel": "goed",
+   "feedback": "Tempotraining gedaan: 18,6 km in een uur met 18,6 km/u en een gemiddelde hartslag van 142; in het middenstuk met de tempoblokken zat je op 147–149, mooi in de 141–152. De piek van 157 was net iets te hoog, dus houd de blokken volgende keer onder 152. Je sliep maar 5u14 en je Readiness staat op 31: ga vanavond op tijd naar bed, loop morgen de 45 minuten rustig met je hartslag onder 150 en doe de versnellingen alleen als je benen fris voelen."
   }
  },
  "race": {
