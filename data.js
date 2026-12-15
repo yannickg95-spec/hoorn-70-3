@@ -253,10 +253,14 @@ window.PLAN = {
     {
      "sport": "kracht",
      "tekst": "Kracht A · 35 min · hartslag gem. 88 (max 117)"
+    },
+    {
+     "sport": "zwemmen",
+     "tekst": "Zwemles · 1150 m · 32 min zwemmen (1u03 totaal) · hartslag gem. 101"
     }
    ],
    "oordeel": "goed",
-   "feedback": "Kracht A vanochtend vroeg gedaan: 35 minuten met een gemiddelde hartslag van 88, netjes volgens plan. Vanavond om 21:00 komt je zwemles nog: lekker ontspannen zwemmen en op je techniek letten. Je Readiness staat op 75 en je HRV (32 ms) zit nog binnen je normale bereik, dus morgen gewoon de tempotraining op de Tacx: 4×6 min met je hartslag tussen 141 en 152."
+   "feedback": "Kracht A 's ochtends (35 min, hartslag gem. 88) en 's avonds je zwemles: 1150 m in 32 minuten zwemtijd met een gemiddelde hartslag van 101, lekker ontspannen en 250 m meer dan vorige week. Vandaag de tempotraining op de Tacx: 4×6 min met je hartslag tussen 141 en 152, en houd de pieken onder de 152."
   }
  },
  "race": {
@@ -5275,5 +5279,5 @@ window.PLAN = {
    ]
   }
  ],
- "bijgewerkt": "2026-12-14"
+ "bijgewerkt": "2026-12-15"
 };
