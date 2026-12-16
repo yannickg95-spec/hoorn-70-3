@@ -271,6 +271,16 @@ window.PLAN = {
    ],
    "oordeel": "goed",
    "feedback": "Tempotraining gedaan: 18,6 km in een uur met 18,6 km/u en een gemiddelde hartslag van 142; in het middenstuk met de tempoblokken zat je op 147–149, mooi in de 141–152. De piek van 157 was net iets te hoog, dus houd de blokken volgende keer onder 152. Je sliep maar 5u14 en je Readiness staat op 31: ga vanavond op tijd naar bed, loop morgen de 45 minuten rustig met je hartslag onder 150 en doe de versnellingen alleen als je benen fris voelen."
+  },
+  "2026-12-16": {
+   "gedaan": [
+    {
+     "sport": "lopen",
+     "tekst": "6,0 km · 46 min · 7:38/km · hartslag gem. 146 (max 160)"
+    }
+   ],
+   "oordeel": "goed",
+   "feedback": "Mooie rustige loop: 6,0 km in 46 minuten met een gemiddelde hartslag van 146, en vanaf km 2 netjes op 146–150 terwijl het tempo van 7:08 naar 8:07/km zakte, precies zoals het hoort: op hartslag lopen, niet op tempo. Je sliep weer beter (7u28) en je HRV is met 37 ms normaal, maar je Readiness staat nog op 35: geniet morgen van je rustdag, dan ben je vrijdag fris voor 1800 m zwemmen en kracht B."
   }
  },
  "race": {
