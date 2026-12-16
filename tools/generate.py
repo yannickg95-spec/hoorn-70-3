@@ -270,6 +270,96 @@ week0 = {"nr": 0, "start": (WEEK1 - timedelta(weeks=1)).isoformat(), "fase": "re
 weeks = [week0] + [build(i, c) for i, c in enumerate(W)]
 assert date.fromisoformat(weeks[-1]["start"]) + timedelta(days=6) == RACE
 
+# ---------- na Hoorn: marathon van Oslo (za 18 september 2027) ----------
+# 2 herstelweken, 9 weken opbouw (3:1), 2 weken taper. Doel: ontspannen uitlopen (±4u45–5u15).
+# Op haar verzoek 3× lopen per week: de zaterdagse fietstraining wordt een korte rustige loop.
+# Ma zwemles + kracht A · Di Tacx · Wo kwaliteitsloop · Do rust · Vr zwemmen + kracht B · Za korte loop · Zo lange duurloop.
+MARATHON = date(2027, 9, 18)
+MT = "marathontempo (hartslag ±145–152; het tempo stellen we bij na de halve marathon van Alphen)"
+
+def loop_wo_m(minutes, soort):
+    if soort == "rustig":
+        return S("lopen", "Hardlopen rustig", minutes, f"{minutes} min rustig, hartslag onder 150.", "Z1–Z2")
+    if soort == "versnellingen":
+        return S("lopen", "Hardlopen + versnellingen", minutes, f"{minutes} min rustig, aan het eind 6×20 s soepel versnellen.", "Z2", True)
+    if soort == "tempo":
+        return S("lopen", "Hardlopen tempo", minutes, "15 min inlopen · 3×8 min tempo (2 min dribbel) · rustig uitlopen.", "Z3", True)
+    if soort == "heuvels":
+        return S("lopen", "Hardlopen heuvels", minutes, "15 min inlopen · 8×1 min heuvel/brug op, terug wandelen · rustig uitlopen.", "Z2 + Z4", True)
+    # soort = "mt:<blokken>", bv. "mt:3×10"
+    blok = soort.split(":")[1]
+    return S("lopen", "Hardlopen marathontempo", minutes, f"15 min inlopen · {blok} min op {MT}, 3 min rustig ertussen · uitlopen.", "Z2–Z3", True)
+
+def loop_zo_m(minutes, extra=""):
+    km = f" (±{round(minutes / 7.4)} km)" if minutes >= 90 else ""
+    tekst = f"{u(minutes)}{km} rustig: hartslag 135–150. Je hartslag is leidend, niet het tempo."
+    if minutes >= 120:
+        tekst += " Oefen je marathonvoeding: elke 30–40 min een gel of iets zoets, en drinken."
+    return S("lopen", "Lange duurloop", minutes, tekst + (" " + extra if extra else ""), "Z2", True)
+
+# (fase, soort, tacxDi, loopWo, soortWo, loopZa, loopZo, zwemVr, extraZo, focus)
+M = [
+    ("nahoorn", "herstel", 40, 30, "rustig", 0, 40, 1200, "", "Herstel na Hoorn: gefeliciteerd! Deze week alles rustig en kort, wandelen mag ook. Zaterdag rust."),
+    ("nahoorn", "herstel", 45, 40, "rustig", 30, 60, 1400, "", "Nog een rustige week. Vanaf zaterdag loop je drie keer per week: zo bouw je op richting de marathon van Oslo."),
+    ("marathon", "opbouw", 50, 45, "versnellingen", 35, 80, 1500, "", "Marathonopbouw: de lange duurloop op zondag is je belangrijkste training."),
+    ("marathon", "opbouw", 50, 50, "tempo", 35, 100, 1500, "", ""),
+    ("marathon", "opbouw", 55, 55, "mt:3×10", 40, 120, 1600, "", ""),
+    ("marathon", "herstel", 45, 40, "rustig", 30, 80, 1400, "", "Herstelweek."),
+    ("marathon", "opbouw", 55, 60, "mt:2×15", 40, 140, 1600, "", ""),
+    ("marathon", "opbouw", 55, 60, "heuvels", 45, 160, 1600, "", ""),
+    ("marathon", "herstel", 45, 50, "mt:2×12", 30, 100, 1400, "De laatste 20 min op marathontempo.", "Herstelweek, met op zondag een stuk op marathontempo."),
+    ("marathon", "opbouw", 50, 60, "mt:2×15", 40, 180, 1500, "Je langste loop: ±3 uur. Loop precies zoals op de marathon: zelfde schoenen, kleding, ontbijt en voeding.", "Piekweek: je langste duurloop van ±3 uur."),
+    ("mtaper", "taper", 45, 55, "mt:3×10", 35, 120, 1400, "", "Taper: minder volume, wel scherp blijven."),
+    ("mtaper", "taper", 40, 45, "mt:3×5", 30, 70, 1200, "", "Laatste week voor de marathonweek: rustig aan, goed slapen."),
+    ("mtaper", "race", 0, 0, "", 0, 0, 0, "", "Raceweek Oslo: kort en fris. Zaterdag de marathon!"),
+]
+
+PHASES.update({
+    "nahoorn": {"naam": "Herstel", "kleur": "#94a3b8"},
+    "marathon": {"naam": "Marathon", "kleur": "#16a34a"},
+    "mtaper": {"naam": "Taper Oslo", "kleur": "#a855f7"},
+})
+
+def build_m(i, c):
+    phase, kind, tdi, lwo, swo, lza, lzo, zvr, extra, focus = c
+    wk = len(W) + 1 + i
+    global CUR_WK
+    CUR_WK = wk
+    d = [[] for _ in range(7)]
+    if kind == "race":
+        d[0] = [S("zwemmen", "Zwemmen los", 30, "Rustig losszwemmen.", "Z1"), {**S("kracht", "Mobiliteit", 20, "Rekken en lichte core. Geen gewichten."), "lichaam": "Heupen, kuiten, rug"}]
+        d[1] = [S("fietsen", "Tacx los", 30, "30 min rustig, benen los.", "Z1–Z2")]
+        d[2] = [S("lopen", "Hardlopen kort", 30, f"20 min rustig met 3×2 min op {MT}.", "Z2")]
+        d[3] = [REST]
+        d[4] = [S("rust", "Rust of reizen", 0, "Rust. Hooguit 15 min heel rustig lopen om de benen los te maken.")]
+        d[5] = [S("race", "Marathon Oslo", 0,
+                  "42,2 km, start 09:00. Raceplan: de eerste 10 km bewust rustig (hartslag onder 145), daarna gelijkmatig op je marathontempo. "
+                  "Elke 30–40 min een gel en bij elke post drinken. Vanaf km 32 wat er nog in zit. Limiet 6 uur, halverwege binnen 3 uur: ruim haalbaar als je rustig start.",
+                  "Race", True)]
+        d[6] = [S("rust", "Rust", 0, "Genieten. Wandelen mag.")]
+    else:
+        herstel = kind == "herstel"
+        krachtsoort = "herstel" if (herstel or phase == "mtaper") else "opbouw"
+        kfase = "opbouw"
+        if phase == "nahoorn" and i == 0:
+            d[0] = [S("zwemmen", "Zwemmen los", 30, "Heel rustig losszwemmen.", "Z1"), {**S("kracht", "Mobiliteit", 20, "Rekken en losmaken na Hoorn. Geen krachttraining."), "lichaam": "Heupen, kuiten, rug"}]
+        else:
+            d[0] = [S("zwemmen", "Zwemmen", 45, "", "Z1–Z2"), kracht(kfase, 0, krachtsoort)]
+        d[1] = [S("fietsen", "Tacx rustig", tdi, f"{tdi} min rustig, cadans 85–95. Goed voor je conditie zonder je benen extra te belasten.", "Z1–Z2" if herstel else "Z2")]
+        d[2] = [loop_wo_m(lwo, swo)]
+        d[3] = [REST]
+        zv = S("zwemmen", "Zwemmen rustig", swim_min(zvr), f"{zvr} m rustig doorzwemmen op ±4:00/100 m.", "Z1–Z2")
+        d[4] = [zv] + ([] if (phase == "nahoorn" and i == 0) else [kracht(kfase, 4, krachtsoort)])
+        d[5] = [S("lopen", "Hardlopen kort", lza, f"{lza} min rustig, hartslag onder 145. Echt rustig: morgen is je lange loop.", "Z1–Z2")] if lza else [REST]
+        d[6] = [loop_zo_m(lzo, extra)] if phase != "nahoorn" else [S("lopen", "Hardlopen rustig", lzo, f"{lzo} min rustig, hartslag onder 145. Voelt het zwaar? Dan wandelen.", "Z1–Z2")]
+    label = {"herstel": "Herstelweek", "opbouw": "Marathonopbouw", "taper": "Taper", "race": "Raceweek Oslo"}[kind]
+    if wk == len(W) + 10: label = "Piekweek"
+    return {"nr": wk, "start": (WEEK1 + timedelta(weeks=wk - 1)).isoformat(), "fase": phase, "label": label,
+            "focus": focus, "totaal": sum(s["min"] for x in d for s in x), "dagen": d}
+
+weeks += [build_m(i, c) for i, c in enumerate(M)]
+assert date.fromisoformat(weeks[-1]["start"]) + timedelta(days=5) == MARATHON
+
 # Maandag: vaste zwemles om 21:00 (vanaf 7 december 2026; eerdere weken blijven zoals ze waren).
 ZWEMLES_VANAF = date(2026, 12, 7)
 for w in weeks:
@@ -278,10 +368,12 @@ for w in weeks:
     for idx, s in enumerate(w["dagen"][0]):
         if s["sport"] != "zwemmen":
             continue
-        rustig = w["label"] in ("Herstelweek", "Raceweek")
+        rustig = w["label"] in ("Herstelweek", "Raceweek", "Raceweek Oslo") or (w["fase"] == "mtaper")
         detail = ("Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over."
                   if rustig else
-                  "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag.")
+                  ("Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek: zo houd je je zwemmen bij naast de marathonopbouw."
+                   if w["nr"] > len(W) else
+                   "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek; de zwaardere stukken doe je op vrijdag."))
         les_min = 55 if w["nr"] >= ZWEMTEST_WEEK else s["min"]  # vaste les, niet afhankelijk van meters
         w["dagen"][0][idx] = S("zwemmen", "Zwemles", les_min, detail, "Z1–Z2")
     w["totaal"] = sum(x["min"] for d in w["dagen"] for x in d)
@@ -314,6 +406,11 @@ for ds, adj in ADJ.items():
 
 LOG = json.load(open(os.path.join(HERE, "logboek.json"), encoding="utf-8"))
 data = {"logboek": LOG, "race": {"naam": "IRONMAN 70.3 Westfriesland", "plaats": "Hoorn", "datum": RACE.isoformat(), "start": "07:00"},
+        "races": [
+            {"naam": "20 van Alphen", "afstand": "halve marathon", "datum": "2027-03-07", "ico": "🏃"},
+            {"naam": "IRONMAN 70.3 Westfriesland", "afstand": "70.3", "datum": RACE.isoformat(), "ico": "🏁"},
+            {"naam": "Marathon Oslo", "afstand": "42,2 km", "datum": MARATHON.isoformat(), "ico": "🏃"},
+        ],
         "fases": PHASES, "weken": weeks, "bijgewerkt": date.today().isoformat()}
 with open(os.path.join(HERE, "..", "data.js"), "w", encoding="utf-8") as f:
     f.write("window.PLAN = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n")

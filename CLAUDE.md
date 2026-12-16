@@ -2,6 +2,8 @@
 
 Statische GitHub Pages-site (branch `main`, root) met een 30-weken trainingsschema richting IRONMAN 70.3 Westfriesland (Hoorn, zo 20 juni 2027).
 
+Na Hoorn: **marathon van Oslo, za 18 september 2027** (start 09:00, limiet 6 uur, halverwege binnen 3 uur). Doel: ontspannen uitlopen (±4u45–5u15). In `generate.py` (lijst `M`) staan weken 31–43: 2 herstelweken, 9 weken marathonopbouw (3:1, lange duurloop op zondag tot ±3 uur in week 40), 2 weken taper, raceweek 43 (marathon op zaterdag). Op haar verzoek loopt ze dan 3× per week, met een aangepaste weekindeling na Hoorn: ma zwemles+kracht A, di Tacx rustig, wo kwaliteitsloop, do rust, vr zwemmen rustig+kracht B, **za korte rustige loop** (in plaats van fietsen), zo lange duurloop. Marathontempo wordt vastgesteld na de halve marathon van Alphen.
+
 Tussendoel: **20 van Alphen, halve marathon**, gepland op zo 7 maart 2027 (week 15). Week 15 is een raceweek (lichter), week 16 een herstelweek, week 17 weer opbouw. Dit is een B-race: goed lopen, maar het hoofddoel blijft Hoorn.
 
 Vaste afspraak: **elke maandag om 21:00 zwemles**. Dat is haar maandagse zwemtraining (in `generate.py` vanaf 7 dec 2026 als "Zwemles"): beoordeel die op rustig en ontspannen zwemmen, niet op afstand of tempo. De avondupdate (19:00) ziet het maandagzwemmen dus nog niet: schrijf op maandagavond niet dat het zwemmen nog niet gedaan is, maar dat de zwemles vanavond nog komt. De ochtendupdate van dinsdag logt de zwemles bij maandag.
@@ -51,7 +53,8 @@ Wanneer aanpassen (richtlijnen):
 - Gaat het structureel makkelijker dan gepland (zones goed, readiness hoog): lichte verzwaring mag (max ~10% per week).
 - Testresultaten (week 2 zwemtest, week 9 tests, halve marathon Alphen = looptest, week 16 zwemtest, week 17 fietstest): zones/tempo's in teksten, `CLAUDE.md` en `index.html` bijwerken.
 - Structurele wijzigingen voor meerdere weken mogen in `tools/generate.py`, maar alleen met duidelijke reden in commit en samenvatting aan Yannick.
-- De racedatum, de weekindeling (ma zwem+kracht, di fiets, wo lopen, do rust, vr zwem+kracht, za fiets, zo lopen) en het verleden (data vóór vandaag) niet wijzigen.
+- De racedata (Hoorn 20 juni, Oslo 18 sep), de weekindeling (t/m Hoorn: ma zwem+kracht, di fiets, wo lopen, do rust, vr zwem+kracht, za fiets, zo lopen; na Hoorn za korte loop in plaats van fietsen) en het verleden (data vóór vandaag) niet wijzigen.
+- Na de halve marathon van Alphen: ook het marathontempo (`MT` in `generate.py`) en de verwachte finishtijd voor Oslo bijwerken.
 
 ## Schrijfstijl
 - Vraag de atleet nooit om iets door te sturen: alle data komt uit Garmin Moeder.

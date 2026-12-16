@@ -41,6 +41,10 @@ h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .clock b{display:block;font-family:var(--cond);font-weight:800;font-size:23px;line-height:1;font-variant-numeric:tabular-nums;color:#fff}
 .clock span{font-family:var(--cond);font-weight:700;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
 .dist{display:flex;gap:5px;flex-wrap:wrap}
+.cal{position:relative;display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 0;font-size:13px;color:#cfd8e3}
+.cal span{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:3px 9px}
+.cal span.done{opacity:.5;text-decoration:line-through}
+.cal b{font-family:var(--cond);font-weight:700;letter-spacing:.04em;color:#fff}
 .dist span{font-family:var(--cond);font-weight:700;font-size:14px;letter-spacing:.04em;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);border-radius:99px;padding:2px 10px}
 
 .course{position:relative;margin:14px 0 0}
@@ -130,6 +134,7 @@ footer b{font-family:var(--cond);font-size:18px;letter-spacing:.12em;color:#fff;
     <div class="clock" id="clock"></div>
     <div class="dist"><span>🏊 1,9</span><span>🚴 90</span><span>🏃 21,1 km</span></div>
   </div>
+  <div class="cal" id="cal"></div>
   <div class="course">
     <div class="bar" id="bar"></div>
     <div class="lab"><span>Start</span><em id="courseTxt"></em><span>Finish 🏁</span></div>
@@ -213,6 +218,16 @@ footer b{font-family:var(--cond);font-size:18px;letter-spacing:.12em;color:#fff;
   </details>
 
   <details>
+    <summary>Na Hoorn: marathon van Oslo · za 18 september</summary>
+    <ul>
+      <li><b>Opbouw:</b> na Hoorn 2 rustige herstelweken, dan 9 weken marathonopbouw en 2 weken taper. Je loopt dan 3× per week: woensdag een kwaliteitsloop, zaterdag kort en rustig, zondag de lange duurloop (op naar ±3 uur, ±24 km, eind augustus).</li>
+      <li><b>Erbij:</b> maandag je zwemles en kracht A, dinsdag rustig op de Tacx, vrijdag rustig zwemmen en kracht B. Donderdag rust.</li>
+      <li><b>Doel:</b> ontspannen uitlopen, ongeveer 4u45–5u15. De limiet is 6 uur (halverwege binnen 3 uur). Je marathontempo stellen we vast na de halve marathon van Alphen.</li>
+      <li><b>Racedag:</b> start 09:00. De eerste 10 km bewust rustig (hartslag onder 145), daarna gelijkmatig. Elke 30–40 min een gel en bij elke post drinken.</li>
+    </ul>
+  </details>
+
+  <details>
     <summary>Raceplan · zondag 20 juni</summary>
     <ul>
       <li><b>Ochtend:</b> ontbijt ±3 uur voor de start. Niets nieuws: geen nieuwe kleding, schoenen of voeding.</li>
@@ -243,13 +258,16 @@ footer b{font-family:var(--cond);font-size:18px;letter-spacing:.12em;color:#fff;
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const today=new Date();today.setHours(0,0,0,0);
   const race=pd(P.race.datum);
+  const oslo=(P.races||[]).find(r=>r.naam==="Marathon Oslo");
+  const doel=(today>race&&oslo)?pd(oslo.datum):race;
+  document.getElementById("cal").innerHTML=(P.races||[]).map(r=>{const d=pd(r.datum);return `<span class="${d<today?"done":""}">${r.ico} <b>${esc(r.naam)}</b> · ${DAG[(d.getDay()+6)%7].toLowerCase()} ${fmt(d)}</span>`}).join("");
 
   let cur=W.findIndex(w=>{const s=pd(w.start);return today>=s&&today<add(s,7)});
   if(cur<0)cur=today<pd(W[0].start)?0:W.length-1;
 
-  const n=Math.round((race-today)/864e5);
+  const n=Math.round((doel-today)/864e5);
   const clk=document.getElementById("clock");
-  if(n>0){clk.innerHTML=`<div><b>${n}</b><span>dagen</span></div><div><b>${Math.floor(n/7)}</b><span>weken</span></div><div><b>${W[cur].nr}</b><span>${W[cur].nr?"week /"+(W.length-1):"startweek"}</span></div>`;}
+  if(n>0){clk.innerHTML=`<div><b>${n}</b><span>dagen</span></div><div><b>${Math.floor(n/7)}</b><span>weken</span></div><div><b>${W[cur].nr}</b><span>${W[cur].nr?"week /"+(W.length-1):"startweek"}</span></div>${doel!==race?'<div><b>🇳🇴</b><span>tot Oslo</span></div>':""}`;}
   else clk.innerHTML=`<div style="min-width:0"><b>${n===0?"RACEDAG 🏁":"FINISHER 🏅"}</b><span>${n===0?"zet hem op!":"gefeliciteerd"}</span></div>`;
   // seizoen als parcours: segmenten naar verwachte racetijd (zwem 1u08, fiets 3u45, loop 2u35)
   const SEG=[["zwemmen",68,"var(--zwemmen)","🏊 Je zwemt: basis leggen"],["fietsen",225,"var(--fietsen)","🚴 Je fietst: kilometers maken"],["lopen",155,"var(--lopen)","🏃 Je loopt: op naar de finish"]];

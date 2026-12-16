@@ -279,6 +279,26 @@ window.PLAN = {
   "datum": "2027-06-20",
   "start": "07:00"
  },
+ "races": [
+  {
+   "naam": "20 van Alphen",
+   "afstand": "halve marathon",
+   "datum": "2027-03-07",
+   "ico": "🏃"
+  },
+  {
+   "naam": "IRONMAN 70.3 Westfriesland",
+   "afstand": "70.3",
+   "datum": "2027-06-20",
+   "ico": "🏁"
+  },
+  {
+   "naam": "Marathon Oslo",
+   "afstand": "42,2 km",
+   "datum": "2027-09-18",
+   "ico": "🏃"
+  }
+ ],
  "fases": {
   "reset": {
    "naam": "Reset",
@@ -302,6 +322,18 @@ window.PLAN = {
   },
   "taper": {
    "naam": "Taper",
+   "kleur": "#a855f7"
+  },
+  "nahoorn": {
+   "naam": "Herstel",
+   "kleur": "#94a3b8"
+  },
+  "marathon": {
+   "naam": "Marathon",
+   "kleur": "#16a34a"
+  },
+  "mtaper": {
+   "naam": "Taper Oslo",
    "kleur": "#a855f7"
   }
  },
@@ -5303,7 +5335,2077 @@ window.PLAN = {
      }
     ]
    ]
+  },
+  {
+   "nr": 31,
+   "start": "2027-06-21",
+   "fase": "nahoorn",
+   "label": "Herstelweek",
+   "focus": "Herstel na Hoorn: gefeliciteerd! Deze week alles rustig en kort, wandelen mag ook. Zaterdag rust.",
+   "totaal": 235,
+   "dagen": [
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemles",
+      "min": 55,
+      "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Mobiliteit",
+      "min": 20,
+      "detail": "Rekken en losmaken na Hoorn. Geen krachttraining.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Heupen, kuiten, rug"
+     }
+    ],
+    [
+     {
+      "sport": "fietsen",
+      "title": "Tacx rustig",
+      "min": 40,
+      "detail": "40 min rustig, cadans 85–95. Goed voor je conditie zonder je benen extra te belasten.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen rustig",
+      "min": 30,
+      "detail": "30 min rustig, hartslag onder 150.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemmen rustig",
+      "min": 50,
+      "detail": "1200 m rustig doorzwemmen op ±4:00/100 m.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen rustig",
+      "min": 40,
+      "detail": "40 min rustig, hartslag onder 145. Voelt het zwaar? Dan wandelen.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ]
+   ]
+  },
+  {
+   "nr": 32,
+   "start": "2027-06-28",
+   "fase": "nahoorn",
+   "label": "Herstelweek",
+   "focus": "Nog een rustige week. Vanaf zaterdag loop je drie keer per week: zo bouw je op richting de marathon van Oslo.",
+   "totaal": 335,
+   "dagen": [
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemles",
+      "min": 55,
+      "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht A: Benen, billen, heupen & buik",
+      "min": 25,
+      "detail": "Herstelweek: 2 sets per oefening, licht gewicht. Sterke benen en billen geven kracht op de fiets en beschermen knieën en heupen bij het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Benen, billen, heupen & buik",
+      "oefeningen": [
+       {
+        "naam": "Goblet squat (dumbbell voor de borst)",
+        "spieren": "Voorkant bovenbenen, billen",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Roemeense deadlift met dumbbells",
+        "spieren": "Achterkant bovenbenen (hamstrings), billen, onderrug",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Step-up op een bankje",
+        "spieren": "Bovenbenen, billen, balans",
+        "sets": "3×8 per been"
+       },
+       {
+        "naam": "Bruggetje op één been",
+        "spieren": "Billen, hamstrings",
+        "sets": "3×10 per been"
+       },
+       {
+        "naam": "Kuitheffen op één been (langzaam zakken)",
+        "spieren": "Kuiten, achillespees",
+        "sets": "3×12 per been"
+       },
+       {
+        "naam": "Zijplank met bovenste been heffen",
+        "spieren": "Zijkant heup/bil, schuine buikspieren",
+        "sets": "3×8 per kant"
+       },
+       {
+        "naam": "Dead bug",
+        "spieren": "Diepe buikspieren",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "fietsen",
+      "title": "Tacx rustig",
+      "min": 45,
+      "detail": "45 min rustig, cadans 85–95. Goed voor je conditie zonder je benen extra te belasten.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen rustig",
+      "min": 40,
+      "detail": "40 min rustig, hartslag onder 150.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemmen rustig",
+      "min": 55,
+      "detail": "1400 m rustig doorzwemmen op ±4:00/100 m.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht B: Rug, schouders, armen & romp",
+      "min": 25,
+      "detail": "Herstelweek: 2 sets per oefening, licht gewicht. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Rug, schouders, armen & romp",
+      "oefeningen": [
+       {
+        "naam": "Roeien met dumbbell (één arm, steunend op bank)",
+        "spieren": "Brede rugspier, achterkant schouder",
+        "sets": "3×10 per arm"
+       },
+       {
+        "naam": "Lat pulldown of naar beneden trekken met elastiek",
+        "spieren": "Brede rugspier: de trekfase van de zwemslag",
+        "sets": "3×12"
+       },
+       {
+        "naam": "Push-ups (op knieën mag)",
+        "spieren": "Borst, triceps, voorkant schouder",
+        "sets": "3×8–12"
+       },
+       {
+        "naam": "Face pulls of pull-aparts met elastiek",
+        "spieren": "Achterkant schouders, bovenrug, houding",
+        "sets": "3×15"
+       },
+       {
+        "naam": "Buitenwaartse rotatie met elastiek (elleboog tegen de zij)",
+        "spieren": "Rotatorcuff: beschermt de schouder bij zwemmen",
+        "sets": "2×15 per arm"
+       },
+       {
+        "naam": "Plank",
+        "spieren": "Hele romp",
+        "sets": "3×30–45 s"
+       },
+       {
+        "naam": "Bird dog (op handen en knieën, arm en been strekken)",
+        "spieren": "Onderrug, billen, stabiliteit",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen kort",
+      "min": 30,
+      "detail": "30 min rustig, hartslag onder 145. Echt rustig: morgen is je lange loop.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen rustig",
+      "min": 60,
+      "detail": "60 min rustig, hartslag onder 145. Voelt het zwaar? Dan wandelen.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ]
+   ]
+  },
+  {
+   "nr": 33,
+   "start": "2027-07-05",
+   "fase": "marathon",
+   "label": "Marathonopbouw",
+   "focus": "Marathonopbouw: de lange duurloop op zondag is je belangrijkste training.",
+   "totaal": 375,
+   "dagen": [
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemles",
+      "min": 55,
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek: zo houd je je zwemmen bij naast de marathonopbouw.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht A: Benen, billen, heupen & buik",
+      "min": 25,
+      "detail": "Onderhoud: 2 sets per oefening, iets zwaarder gewicht en wat minder herhalingen. Sterke benen en billen geven kracht op de fiets en beschermen knieën en heupen bij het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Benen, billen, heupen & buik",
+      "oefeningen": [
+       {
+        "naam": "Goblet squat (dumbbell voor de borst)",
+        "spieren": "Voorkant bovenbenen, billen",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Roemeense deadlift met dumbbells",
+        "spieren": "Achterkant bovenbenen (hamstrings), billen, onderrug",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Step-up op een bankje",
+        "spieren": "Bovenbenen, billen, balans",
+        "sets": "3×8 per been"
+       },
+       {
+        "naam": "Bruggetje op één been",
+        "spieren": "Billen, hamstrings",
+        "sets": "3×10 per been"
+       },
+       {
+        "naam": "Kuitheffen op één been (langzaam zakken)",
+        "spieren": "Kuiten, achillespees",
+        "sets": "3×12 per been"
+       },
+       {
+        "naam": "Zijplank met bovenste been heffen",
+        "spieren": "Zijkant heup/bil, schuine buikspieren",
+        "sets": "3×8 per kant"
+       },
+       {
+        "naam": "Dead bug",
+        "spieren": "Diepe buikspieren",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "fietsen",
+      "title": "Tacx rustig",
+      "min": 50,
+      "detail": "50 min rustig, cadans 85–95. Goed voor je conditie zonder je benen extra te belasten.",
+      "zone": "Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen + versnellingen",
+      "min": 45,
+      "detail": "45 min rustig, aan het eind 6×20 s soepel versnellen.",
+      "zone": "Z2",
+      "key": true
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemmen rustig",
+      "min": 60,
+      "detail": "1500 m rustig doorzwemmen op ±4:00/100 m.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht B: Rug, schouders, armen & romp",
+      "min": 25,
+      "detail": "Onderhoud: 2 sets per oefening, iets zwaarder gewicht en wat minder herhalingen. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Rug, schouders, armen & romp",
+      "oefeningen": [
+       {
+        "naam": "Roeien met dumbbell (één arm, steunend op bank)",
+        "spieren": "Brede rugspier, achterkant schouder",
+        "sets": "3×10 per arm"
+       },
+       {
+        "naam": "Lat pulldown of naar beneden trekken met elastiek",
+        "spieren": "Brede rugspier: de trekfase van de zwemslag",
+        "sets": "3×12"
+       },
+       {
+        "naam": "Push-ups (op knieën mag)",
+        "spieren": "Borst, triceps, voorkant schouder",
+        "sets": "3×8–12"
+       },
+       {
+        "naam": "Face pulls of pull-aparts met elastiek",
+        "spieren": "Achterkant schouders, bovenrug, houding",
+        "sets": "3×15"
+       },
+       {
+        "naam": "Buitenwaartse rotatie met elastiek (elleboog tegen de zij)",
+        "spieren": "Rotatorcuff: beschermt de schouder bij zwemmen",
+        "sets": "2×15 per arm"
+       },
+       {
+        "naam": "Plank",
+        "spieren": "Hele romp",
+        "sets": "3×30–45 s"
+       },
+       {
+        "naam": "Bird dog (op handen en knieën, arm en been strekken)",
+        "spieren": "Onderrug, billen, stabiliteit",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen kort",
+      "min": 35,
+      "detail": "35 min rustig, hartslag onder 145. Echt rustig: morgen is je lange loop.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Lange duurloop",
+      "min": 80,
+      "detail": "1u20 rustig: hartslag 135–150. Je hartslag is leidend, niet het tempo.",
+      "zone": "Z2",
+      "key": true
+     }
+    ]
+   ]
+  },
+  {
+   "nr": 34,
+   "start": "2027-07-12",
+   "fase": "marathon",
+   "label": "Marathonopbouw",
+   "focus": "",
+   "totaal": 400,
+   "dagen": [
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemles",
+      "min": 55,
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek: zo houd je je zwemmen bij naast de marathonopbouw.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht A: Benen, billen, heupen & buik",
+      "min": 25,
+      "detail": "Onderhoud: 2 sets per oefening, iets zwaarder gewicht en wat minder herhalingen. Sterke benen en billen geven kracht op de fiets en beschermen knieën en heupen bij het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Benen, billen, heupen & buik",
+      "oefeningen": [
+       {
+        "naam": "Goblet squat (dumbbell voor de borst)",
+        "spieren": "Voorkant bovenbenen, billen",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Roemeense deadlift met dumbbells",
+        "spieren": "Achterkant bovenbenen (hamstrings), billen, onderrug",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Step-up op een bankje",
+        "spieren": "Bovenbenen, billen, balans",
+        "sets": "3×8 per been"
+       },
+       {
+        "naam": "Bruggetje op één been",
+        "spieren": "Billen, hamstrings",
+        "sets": "3×10 per been"
+       },
+       {
+        "naam": "Kuitheffen op één been (langzaam zakken)",
+        "spieren": "Kuiten, achillespees",
+        "sets": "3×12 per been"
+       },
+       {
+        "naam": "Zijplank met bovenste been heffen",
+        "spieren": "Zijkant heup/bil, schuine buikspieren",
+        "sets": "3×8 per kant"
+       },
+       {
+        "naam": "Dead bug",
+        "spieren": "Diepe buikspieren",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "fietsen",
+      "title": "Tacx rustig",
+      "min": 50,
+      "detail": "50 min rustig, cadans 85–95. Goed voor je conditie zonder je benen extra te belasten.",
+      "zone": "Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen tempo",
+      "min": 50,
+      "detail": "15 min inlopen · 3×8 min tempo (2 min dribbel) · rustig uitlopen.",
+      "zone": "Z3",
+      "key": true
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemmen rustig",
+      "min": 60,
+      "detail": "1500 m rustig doorzwemmen op ±4:00/100 m.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht B: Rug, schouders, armen & romp",
+      "min": 25,
+      "detail": "Onderhoud: 2 sets per oefening, iets zwaarder gewicht en wat minder herhalingen. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Rug, schouders, armen & romp",
+      "oefeningen": [
+       {
+        "naam": "Roeien met dumbbell (één arm, steunend op bank)",
+        "spieren": "Brede rugspier, achterkant schouder",
+        "sets": "3×10 per arm"
+       },
+       {
+        "naam": "Lat pulldown of naar beneden trekken met elastiek",
+        "spieren": "Brede rugspier: de trekfase van de zwemslag",
+        "sets": "3×12"
+       },
+       {
+        "naam": "Push-ups (op knieën mag)",
+        "spieren": "Borst, triceps, voorkant schouder",
+        "sets": "3×8–12"
+       },
+       {
+        "naam": "Face pulls of pull-aparts met elastiek",
+        "spieren": "Achterkant schouders, bovenrug, houding",
+        "sets": "3×15"
+       },
+       {
+        "naam": "Buitenwaartse rotatie met elastiek (elleboog tegen de zij)",
+        "spieren": "Rotatorcuff: beschermt de schouder bij zwemmen",
+        "sets": "2×15 per arm"
+       },
+       {
+        "naam": "Plank",
+        "spieren": "Hele romp",
+        "sets": "3×30–45 s"
+       },
+       {
+        "naam": "Bird dog (op handen en knieën, arm en been strekken)",
+        "spieren": "Onderrug, billen, stabiliteit",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen kort",
+      "min": 35,
+      "detail": "35 min rustig, hartslag onder 145. Echt rustig: morgen is je lange loop.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Lange duurloop",
+      "min": 100,
+      "detail": "1u40 (±14 km) rustig: hartslag 135–150. Je hartslag is leidend, niet het tempo.",
+      "zone": "Z2",
+      "key": true
+     }
+    ]
+   ]
+  },
+  {
+   "nr": 35,
+   "start": "2027-07-19",
+   "fase": "marathon",
+   "label": "Marathonopbouw",
+   "focus": "",
+   "totaal": 440,
+   "dagen": [
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemles",
+      "min": 55,
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek: zo houd je je zwemmen bij naast de marathonopbouw.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht A: Benen, billen, heupen & buik",
+      "min": 25,
+      "detail": "Onderhoud: 2 sets per oefening, iets zwaarder gewicht en wat minder herhalingen. Sterke benen en billen geven kracht op de fiets en beschermen knieën en heupen bij het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Benen, billen, heupen & buik",
+      "oefeningen": [
+       {
+        "naam": "Goblet squat (dumbbell voor de borst)",
+        "spieren": "Voorkant bovenbenen, billen",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Roemeense deadlift met dumbbells",
+        "spieren": "Achterkant bovenbenen (hamstrings), billen, onderrug",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Step-up op een bankje",
+        "spieren": "Bovenbenen, billen, balans",
+        "sets": "3×8 per been"
+       },
+       {
+        "naam": "Bruggetje op één been",
+        "spieren": "Billen, hamstrings",
+        "sets": "3×10 per been"
+       },
+       {
+        "naam": "Kuitheffen op één been (langzaam zakken)",
+        "spieren": "Kuiten, achillespees",
+        "sets": "3×12 per been"
+       },
+       {
+        "naam": "Zijplank met bovenste been heffen",
+        "spieren": "Zijkant heup/bil, schuine buikspieren",
+        "sets": "3×8 per kant"
+       },
+       {
+        "naam": "Dead bug",
+        "spieren": "Diepe buikspieren",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "fietsen",
+      "title": "Tacx rustig",
+      "min": 55,
+      "detail": "55 min rustig, cadans 85–95. Goed voor je conditie zonder je benen extra te belasten.",
+      "zone": "Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen marathontempo",
+      "min": 55,
+      "detail": "15 min inlopen · 3×10 min op marathontempo (hartslag ±145–152; het tempo stellen we bij na de halve marathon van Alphen), 3 min rustig ertussen · uitlopen.",
+      "zone": "Z2–Z3",
+      "key": true
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemmen rustig",
+      "min": 65,
+      "detail": "1600 m rustig doorzwemmen op ±4:00/100 m.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht B: Rug, schouders, armen & romp",
+      "min": 25,
+      "detail": "Onderhoud: 2 sets per oefening, iets zwaarder gewicht en wat minder herhalingen. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Rug, schouders, armen & romp",
+      "oefeningen": [
+       {
+        "naam": "Roeien met dumbbell (één arm, steunend op bank)",
+        "spieren": "Brede rugspier, achterkant schouder",
+        "sets": "3×10 per arm"
+       },
+       {
+        "naam": "Lat pulldown of naar beneden trekken met elastiek",
+        "spieren": "Brede rugspier: de trekfase van de zwemslag",
+        "sets": "3×12"
+       },
+       {
+        "naam": "Push-ups (op knieën mag)",
+        "spieren": "Borst, triceps, voorkant schouder",
+        "sets": "3×8–12"
+       },
+       {
+        "naam": "Face pulls of pull-aparts met elastiek",
+        "spieren": "Achterkant schouders, bovenrug, houding",
+        "sets": "3×15"
+       },
+       {
+        "naam": "Buitenwaartse rotatie met elastiek (elleboog tegen de zij)",
+        "spieren": "Rotatorcuff: beschermt de schouder bij zwemmen",
+        "sets": "2×15 per arm"
+       },
+       {
+        "naam": "Plank",
+        "spieren": "Hele romp",
+        "sets": "3×30–45 s"
+       },
+       {
+        "naam": "Bird dog (op handen en knieën, arm en been strekken)",
+        "spieren": "Onderrug, billen, stabiliteit",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen kort",
+      "min": 40,
+      "detail": "40 min rustig, hartslag onder 145. Echt rustig: morgen is je lange loop.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Lange duurloop",
+      "min": 120,
+      "detail": "2 uur (±16 km) rustig: hartslag 135–150. Je hartslag is leidend, niet het tempo. Oefen je marathonvoeding: elke 30–40 min een gel of iets zoets, en drinken.",
+      "zone": "Z2",
+      "key": true
+     }
+    ]
+   ]
+  },
+  {
+   "nr": 36,
+   "start": "2027-07-26",
+   "fase": "marathon",
+   "label": "Herstelweek",
+   "focus": "Herstelweek.",
+   "totaal": 355,
+   "dagen": [
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemles",
+      "min": 55,
+      "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht A: Benen, billen, heupen & buik",
+      "min": 25,
+      "detail": "Herstelweek: 2 sets per oefening, licht gewicht. Sterke benen en billen geven kracht op de fiets en beschermen knieën en heupen bij het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Benen, billen, heupen & buik",
+      "oefeningen": [
+       {
+        "naam": "Goblet squat (dumbbell voor de borst)",
+        "spieren": "Voorkant bovenbenen, billen",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Roemeense deadlift met dumbbells",
+        "spieren": "Achterkant bovenbenen (hamstrings), billen, onderrug",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Step-up op een bankje",
+        "spieren": "Bovenbenen, billen, balans",
+        "sets": "3×8 per been"
+       },
+       {
+        "naam": "Bruggetje op één been",
+        "spieren": "Billen, hamstrings",
+        "sets": "3×10 per been"
+       },
+       {
+        "naam": "Kuitheffen op één been (langzaam zakken)",
+        "spieren": "Kuiten, achillespees",
+        "sets": "3×12 per been"
+       },
+       {
+        "naam": "Zijplank met bovenste been heffen",
+        "spieren": "Zijkant heup/bil, schuine buikspieren",
+        "sets": "3×8 per kant"
+       },
+       {
+        "naam": "Dead bug",
+        "spieren": "Diepe buikspieren",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "fietsen",
+      "title": "Tacx rustig",
+      "min": 45,
+      "detail": "45 min rustig, cadans 85–95. Goed voor je conditie zonder je benen extra te belasten.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen rustig",
+      "min": 40,
+      "detail": "40 min rustig, hartslag onder 150.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemmen rustig",
+      "min": 55,
+      "detail": "1400 m rustig doorzwemmen op ±4:00/100 m.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht B: Rug, schouders, armen & romp",
+      "min": 25,
+      "detail": "Herstelweek: 2 sets per oefening, licht gewicht. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Rug, schouders, armen & romp",
+      "oefeningen": [
+       {
+        "naam": "Roeien met dumbbell (één arm, steunend op bank)",
+        "spieren": "Brede rugspier, achterkant schouder",
+        "sets": "3×10 per arm"
+       },
+       {
+        "naam": "Lat pulldown of naar beneden trekken met elastiek",
+        "spieren": "Brede rugspier: de trekfase van de zwemslag",
+        "sets": "3×12"
+       },
+       {
+        "naam": "Push-ups (op knieën mag)",
+        "spieren": "Borst, triceps, voorkant schouder",
+        "sets": "3×8–12"
+       },
+       {
+        "naam": "Face pulls of pull-aparts met elastiek",
+        "spieren": "Achterkant schouders, bovenrug, houding",
+        "sets": "3×15"
+       },
+       {
+        "naam": "Buitenwaartse rotatie met elastiek (elleboog tegen de zij)",
+        "spieren": "Rotatorcuff: beschermt de schouder bij zwemmen",
+        "sets": "2×15 per arm"
+       },
+       {
+        "naam": "Plank",
+        "spieren": "Hele romp",
+        "sets": "3×30–45 s"
+       },
+       {
+        "naam": "Bird dog (op handen en knieën, arm en been strekken)",
+        "spieren": "Onderrug, billen, stabiliteit",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen kort",
+      "min": 30,
+      "detail": "30 min rustig, hartslag onder 145. Echt rustig: morgen is je lange loop.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Lange duurloop",
+      "min": 80,
+      "detail": "1u20 rustig: hartslag 135–150. Je hartslag is leidend, niet het tempo.",
+      "zone": "Z2",
+      "key": true
+     }
+    ]
+   ]
+  },
+  {
+   "nr": 37,
+   "start": "2027-08-02",
+   "fase": "marathon",
+   "label": "Marathonopbouw",
+   "focus": "",
+   "totaal": 465,
+   "dagen": [
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemles",
+      "min": 55,
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek: zo houd je je zwemmen bij naast de marathonopbouw.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht A: Benen, billen, heupen & buik",
+      "min": 25,
+      "detail": "Onderhoud: 2 sets per oefening, iets zwaarder gewicht en wat minder herhalingen. Sterke benen en billen geven kracht op de fiets en beschermen knieën en heupen bij het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Benen, billen, heupen & buik",
+      "oefeningen": [
+       {
+        "naam": "Goblet squat (dumbbell voor de borst)",
+        "spieren": "Voorkant bovenbenen, billen",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Roemeense deadlift met dumbbells",
+        "spieren": "Achterkant bovenbenen (hamstrings), billen, onderrug",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Step-up op een bankje",
+        "spieren": "Bovenbenen, billen, balans",
+        "sets": "3×8 per been"
+       },
+       {
+        "naam": "Bruggetje op één been",
+        "spieren": "Billen, hamstrings",
+        "sets": "3×10 per been"
+       },
+       {
+        "naam": "Kuitheffen op één been (langzaam zakken)",
+        "spieren": "Kuiten, achillespees",
+        "sets": "3×12 per been"
+       },
+       {
+        "naam": "Zijplank met bovenste been heffen",
+        "spieren": "Zijkant heup/bil, schuine buikspieren",
+        "sets": "3×8 per kant"
+       },
+       {
+        "naam": "Dead bug",
+        "spieren": "Diepe buikspieren",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "fietsen",
+      "title": "Tacx rustig",
+      "min": 55,
+      "detail": "55 min rustig, cadans 85–95. Goed voor je conditie zonder je benen extra te belasten.",
+      "zone": "Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen marathontempo",
+      "min": 60,
+      "detail": "15 min inlopen · 2×15 min op marathontempo (hartslag ±145–152; het tempo stellen we bij na de halve marathon van Alphen), 3 min rustig ertussen · uitlopen.",
+      "zone": "Z2–Z3",
+      "key": true
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemmen rustig",
+      "min": 65,
+      "detail": "1600 m rustig doorzwemmen op ±4:00/100 m.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht B: Rug, schouders, armen & romp",
+      "min": 25,
+      "detail": "Onderhoud: 2 sets per oefening, iets zwaarder gewicht en wat minder herhalingen. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Rug, schouders, armen & romp",
+      "oefeningen": [
+       {
+        "naam": "Roeien met dumbbell (één arm, steunend op bank)",
+        "spieren": "Brede rugspier, achterkant schouder",
+        "sets": "3×10 per arm"
+       },
+       {
+        "naam": "Lat pulldown of naar beneden trekken met elastiek",
+        "spieren": "Brede rugspier: de trekfase van de zwemslag",
+        "sets": "3×12"
+       },
+       {
+        "naam": "Push-ups (op knieën mag)",
+        "spieren": "Borst, triceps, voorkant schouder",
+        "sets": "3×8–12"
+       },
+       {
+        "naam": "Face pulls of pull-aparts met elastiek",
+        "spieren": "Achterkant schouders, bovenrug, houding",
+        "sets": "3×15"
+       },
+       {
+        "naam": "Buitenwaartse rotatie met elastiek (elleboog tegen de zij)",
+        "spieren": "Rotatorcuff: beschermt de schouder bij zwemmen",
+        "sets": "2×15 per arm"
+       },
+       {
+        "naam": "Plank",
+        "spieren": "Hele romp",
+        "sets": "3×30–45 s"
+       },
+       {
+        "naam": "Bird dog (op handen en knieën, arm en been strekken)",
+        "spieren": "Onderrug, billen, stabiliteit",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen kort",
+      "min": 40,
+      "detail": "40 min rustig, hartslag onder 145. Echt rustig: morgen is je lange loop.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Lange duurloop",
+      "min": 140,
+      "detail": "2u20 (±19 km) rustig: hartslag 135–150. Je hartslag is leidend, niet het tempo. Oefen je marathonvoeding: elke 30–40 min een gel of iets zoets, en drinken.",
+      "zone": "Z2",
+      "key": true
+     }
+    ]
+   ]
+  },
+  {
+   "nr": 38,
+   "start": "2027-08-09",
+   "fase": "marathon",
+   "label": "Marathonopbouw",
+   "focus": "",
+   "totaal": 490,
+   "dagen": [
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemles",
+      "min": 55,
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek: zo houd je je zwemmen bij naast de marathonopbouw.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht A: Benen, billen, heupen & buik",
+      "min": 25,
+      "detail": "Onderhoud: 2 sets per oefening, iets zwaarder gewicht en wat minder herhalingen. Sterke benen en billen geven kracht op de fiets en beschermen knieën en heupen bij het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Benen, billen, heupen & buik",
+      "oefeningen": [
+       {
+        "naam": "Goblet squat (dumbbell voor de borst)",
+        "spieren": "Voorkant bovenbenen, billen",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Roemeense deadlift met dumbbells",
+        "spieren": "Achterkant bovenbenen (hamstrings), billen, onderrug",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Step-up op een bankje",
+        "spieren": "Bovenbenen, billen, balans",
+        "sets": "3×8 per been"
+       },
+       {
+        "naam": "Bruggetje op één been",
+        "spieren": "Billen, hamstrings",
+        "sets": "3×10 per been"
+       },
+       {
+        "naam": "Kuitheffen op één been (langzaam zakken)",
+        "spieren": "Kuiten, achillespees",
+        "sets": "3×12 per been"
+       },
+       {
+        "naam": "Zijplank met bovenste been heffen",
+        "spieren": "Zijkant heup/bil, schuine buikspieren",
+        "sets": "3×8 per kant"
+       },
+       {
+        "naam": "Dead bug",
+        "spieren": "Diepe buikspieren",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "fietsen",
+      "title": "Tacx rustig",
+      "min": 55,
+      "detail": "55 min rustig, cadans 85–95. Goed voor je conditie zonder je benen extra te belasten.",
+      "zone": "Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen heuvels",
+      "min": 60,
+      "detail": "15 min inlopen · 8×1 min heuvel/brug op, terug wandelen · rustig uitlopen.",
+      "zone": "Z2 + Z4",
+      "key": true
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemmen rustig",
+      "min": 65,
+      "detail": "1600 m rustig doorzwemmen op ±4:00/100 m.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht B: Rug, schouders, armen & romp",
+      "min": 25,
+      "detail": "Onderhoud: 2 sets per oefening, iets zwaarder gewicht en wat minder herhalingen. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Rug, schouders, armen & romp",
+      "oefeningen": [
+       {
+        "naam": "Roeien met dumbbell (één arm, steunend op bank)",
+        "spieren": "Brede rugspier, achterkant schouder",
+        "sets": "3×10 per arm"
+       },
+       {
+        "naam": "Lat pulldown of naar beneden trekken met elastiek",
+        "spieren": "Brede rugspier: de trekfase van de zwemslag",
+        "sets": "3×12"
+       },
+       {
+        "naam": "Push-ups (op knieën mag)",
+        "spieren": "Borst, triceps, voorkant schouder",
+        "sets": "3×8–12"
+       },
+       {
+        "naam": "Face pulls of pull-aparts met elastiek",
+        "spieren": "Achterkant schouders, bovenrug, houding",
+        "sets": "3×15"
+       },
+       {
+        "naam": "Buitenwaartse rotatie met elastiek (elleboog tegen de zij)",
+        "spieren": "Rotatorcuff: beschermt de schouder bij zwemmen",
+        "sets": "2×15 per arm"
+       },
+       {
+        "naam": "Plank",
+        "spieren": "Hele romp",
+        "sets": "3×30–45 s"
+       },
+       {
+        "naam": "Bird dog (op handen en knieën, arm en been strekken)",
+        "spieren": "Onderrug, billen, stabiliteit",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen kort",
+      "min": 45,
+      "detail": "45 min rustig, hartslag onder 145. Echt rustig: morgen is je lange loop.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Lange duurloop",
+      "min": 160,
+      "detail": "2u40 (±22 km) rustig: hartslag 135–150. Je hartslag is leidend, niet het tempo. Oefen je marathonvoeding: elke 30–40 min een gel of iets zoets, en drinken.",
+      "zone": "Z2",
+      "key": true
+     }
+    ]
+   ]
+  },
+  {
+   "nr": 39,
+   "start": "2027-08-16",
+   "fase": "marathon",
+   "label": "Herstelweek",
+   "focus": "Herstelweek, met op zondag een stuk op marathontempo.",
+   "totaal": 385,
+   "dagen": [
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemles",
+      "min": 55,
+      "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht A: Benen, billen, heupen & buik",
+      "min": 25,
+      "detail": "Herstelweek: 2 sets per oefening, licht gewicht. Sterke benen en billen geven kracht op de fiets en beschermen knieën en heupen bij het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Benen, billen, heupen & buik",
+      "oefeningen": [
+       {
+        "naam": "Goblet squat (dumbbell voor de borst)",
+        "spieren": "Voorkant bovenbenen, billen",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Roemeense deadlift met dumbbells",
+        "spieren": "Achterkant bovenbenen (hamstrings), billen, onderrug",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Step-up op een bankje",
+        "spieren": "Bovenbenen, billen, balans",
+        "sets": "3×8 per been"
+       },
+       {
+        "naam": "Bruggetje op één been",
+        "spieren": "Billen, hamstrings",
+        "sets": "3×10 per been"
+       },
+       {
+        "naam": "Kuitheffen op één been (langzaam zakken)",
+        "spieren": "Kuiten, achillespees",
+        "sets": "3×12 per been"
+       },
+       {
+        "naam": "Zijplank met bovenste been heffen",
+        "spieren": "Zijkant heup/bil, schuine buikspieren",
+        "sets": "3×8 per kant"
+       },
+       {
+        "naam": "Dead bug",
+        "spieren": "Diepe buikspieren",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "fietsen",
+      "title": "Tacx rustig",
+      "min": 45,
+      "detail": "45 min rustig, cadans 85–95. Goed voor je conditie zonder je benen extra te belasten.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen marathontempo",
+      "min": 50,
+      "detail": "15 min inlopen · 2×12 min op marathontempo (hartslag ±145–152; het tempo stellen we bij na de halve marathon van Alphen), 3 min rustig ertussen · uitlopen.",
+      "zone": "Z2–Z3",
+      "key": true
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemmen rustig",
+      "min": 55,
+      "detail": "1400 m rustig doorzwemmen op ±4:00/100 m.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht B: Rug, schouders, armen & romp",
+      "min": 25,
+      "detail": "Herstelweek: 2 sets per oefening, licht gewicht. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Rug, schouders, armen & romp",
+      "oefeningen": [
+       {
+        "naam": "Roeien met dumbbell (één arm, steunend op bank)",
+        "spieren": "Brede rugspier, achterkant schouder",
+        "sets": "3×10 per arm"
+       },
+       {
+        "naam": "Lat pulldown of naar beneden trekken met elastiek",
+        "spieren": "Brede rugspier: de trekfase van de zwemslag",
+        "sets": "3×12"
+       },
+       {
+        "naam": "Push-ups (op knieën mag)",
+        "spieren": "Borst, triceps, voorkant schouder",
+        "sets": "3×8–12"
+       },
+       {
+        "naam": "Face pulls of pull-aparts met elastiek",
+        "spieren": "Achterkant schouders, bovenrug, houding",
+        "sets": "3×15"
+       },
+       {
+        "naam": "Buitenwaartse rotatie met elastiek (elleboog tegen de zij)",
+        "spieren": "Rotatorcuff: beschermt de schouder bij zwemmen",
+        "sets": "2×15 per arm"
+       },
+       {
+        "naam": "Plank",
+        "spieren": "Hele romp",
+        "sets": "3×30–45 s"
+       },
+       {
+        "naam": "Bird dog (op handen en knieën, arm en been strekken)",
+        "spieren": "Onderrug, billen, stabiliteit",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen kort",
+      "min": 30,
+      "detail": "30 min rustig, hartslag onder 145. Echt rustig: morgen is je lange loop.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Lange duurloop",
+      "min": 100,
+      "detail": "1u40 (±14 km) rustig: hartslag 135–150. Je hartslag is leidend, niet het tempo. De laatste 20 min op marathontempo.",
+      "zone": "Z2",
+      "key": true
+     }
+    ]
+   ]
+  },
+  {
+   "nr": 40,
+   "start": "2027-08-23",
+   "fase": "marathon",
+   "label": "Piekweek",
+   "focus": "Piekweek: je langste duurloop van ±3 uur.",
+   "totaal": 495,
+   "dagen": [
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemles",
+      "min": 55,
+      "detail": "Zwemles om 21:00. Zwem ontspannen mee en let vooral op je techniek: zo houd je je zwemmen bij naast de marathonopbouw.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht A: Benen, billen, heupen & buik",
+      "min": 25,
+      "detail": "Onderhoud: 2 sets per oefening, iets zwaarder gewicht en wat minder herhalingen. Sterke benen en billen geven kracht op de fiets en beschermen knieën en heupen bij het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Benen, billen, heupen & buik",
+      "oefeningen": [
+       {
+        "naam": "Goblet squat (dumbbell voor de borst)",
+        "spieren": "Voorkant bovenbenen, billen",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Roemeense deadlift met dumbbells",
+        "spieren": "Achterkant bovenbenen (hamstrings), billen, onderrug",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Step-up op een bankje",
+        "spieren": "Bovenbenen, billen, balans",
+        "sets": "3×8 per been"
+       },
+       {
+        "naam": "Bruggetje op één been",
+        "spieren": "Billen, hamstrings",
+        "sets": "3×10 per been"
+       },
+       {
+        "naam": "Kuitheffen op één been (langzaam zakken)",
+        "spieren": "Kuiten, achillespees",
+        "sets": "3×12 per been"
+       },
+       {
+        "naam": "Zijplank met bovenste been heffen",
+        "spieren": "Zijkant heup/bil, schuine buikspieren",
+        "sets": "3×8 per kant"
+       },
+       {
+        "naam": "Dead bug",
+        "spieren": "Diepe buikspieren",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "fietsen",
+      "title": "Tacx rustig",
+      "min": 50,
+      "detail": "50 min rustig, cadans 85–95. Goed voor je conditie zonder je benen extra te belasten.",
+      "zone": "Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen marathontempo",
+      "min": 60,
+      "detail": "15 min inlopen · 2×15 min op marathontempo (hartslag ±145–152; het tempo stellen we bij na de halve marathon van Alphen), 3 min rustig ertussen · uitlopen.",
+      "zone": "Z2–Z3",
+      "key": true
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemmen rustig",
+      "min": 60,
+      "detail": "1500 m rustig doorzwemmen op ±4:00/100 m.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht B: Rug, schouders, armen & romp",
+      "min": 25,
+      "detail": "Onderhoud: 2 sets per oefening, iets zwaarder gewicht en wat minder herhalingen. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Rug, schouders, armen & romp",
+      "oefeningen": [
+       {
+        "naam": "Roeien met dumbbell (één arm, steunend op bank)",
+        "spieren": "Brede rugspier, achterkant schouder",
+        "sets": "3×10 per arm"
+       },
+       {
+        "naam": "Lat pulldown of naar beneden trekken met elastiek",
+        "spieren": "Brede rugspier: de trekfase van de zwemslag",
+        "sets": "3×12"
+       },
+       {
+        "naam": "Push-ups (op knieën mag)",
+        "spieren": "Borst, triceps, voorkant schouder",
+        "sets": "3×8–12"
+       },
+       {
+        "naam": "Face pulls of pull-aparts met elastiek",
+        "spieren": "Achterkant schouders, bovenrug, houding",
+        "sets": "3×15"
+       },
+       {
+        "naam": "Buitenwaartse rotatie met elastiek (elleboog tegen de zij)",
+        "spieren": "Rotatorcuff: beschermt de schouder bij zwemmen",
+        "sets": "2×15 per arm"
+       },
+       {
+        "naam": "Plank",
+        "spieren": "Hele romp",
+        "sets": "3×30–45 s"
+       },
+       {
+        "naam": "Bird dog (op handen en knieën, arm en been strekken)",
+        "spieren": "Onderrug, billen, stabiliteit",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen kort",
+      "min": 40,
+      "detail": "40 min rustig, hartslag onder 145. Echt rustig: morgen is je lange loop.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Lange duurloop",
+      "min": 180,
+      "detail": "3 uur (±24 km) rustig: hartslag 135–150. Je hartslag is leidend, niet het tempo. Oefen je marathonvoeding: elke 30–40 min een gel of iets zoets, en drinken. Je langste loop: ±3 uur. Loop precies zoals op de marathon: zelfde schoenen, kleding, ontbijt en voeding.",
+      "zone": "Z2",
+      "key": true
+     }
+    ]
+   ]
+  },
+  {
+   "nr": 41,
+   "start": "2027-08-30",
+   "fase": "mtaper",
+   "label": "Taper",
+   "focus": "Taper: minder volume, wel scherp blijven.",
+   "totaal": 415,
+   "dagen": [
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemles",
+      "min": 55,
+      "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht A: Benen, billen, heupen & buik",
+      "min": 25,
+      "detail": "Herstelweek: 2 sets per oefening, licht gewicht. Sterke benen en billen geven kracht op de fiets en beschermen knieën en heupen bij het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Benen, billen, heupen & buik",
+      "oefeningen": [
+       {
+        "naam": "Goblet squat (dumbbell voor de borst)",
+        "spieren": "Voorkant bovenbenen, billen",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Roemeense deadlift met dumbbells",
+        "spieren": "Achterkant bovenbenen (hamstrings), billen, onderrug",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Step-up op een bankje",
+        "spieren": "Bovenbenen, billen, balans",
+        "sets": "3×8 per been"
+       },
+       {
+        "naam": "Bruggetje op één been",
+        "spieren": "Billen, hamstrings",
+        "sets": "3×10 per been"
+       },
+       {
+        "naam": "Kuitheffen op één been (langzaam zakken)",
+        "spieren": "Kuiten, achillespees",
+        "sets": "3×12 per been"
+       },
+       {
+        "naam": "Zijplank met bovenste been heffen",
+        "spieren": "Zijkant heup/bil, schuine buikspieren",
+        "sets": "3×8 per kant"
+       },
+       {
+        "naam": "Dead bug",
+        "spieren": "Diepe buikspieren",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "fietsen",
+      "title": "Tacx rustig",
+      "min": 45,
+      "detail": "45 min rustig, cadans 85–95. Goed voor je conditie zonder je benen extra te belasten.",
+      "zone": "Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen marathontempo",
+      "min": 55,
+      "detail": "15 min inlopen · 3×10 min op marathontempo (hartslag ±145–152; het tempo stellen we bij na de halve marathon van Alphen), 3 min rustig ertussen · uitlopen.",
+      "zone": "Z2–Z3",
+      "key": true
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemmen rustig",
+      "min": 55,
+      "detail": "1400 m rustig doorzwemmen op ±4:00/100 m.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht B: Rug, schouders, armen & romp",
+      "min": 25,
+      "detail": "Herstelweek: 2 sets per oefening, licht gewicht. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Rug, schouders, armen & romp",
+      "oefeningen": [
+       {
+        "naam": "Roeien met dumbbell (één arm, steunend op bank)",
+        "spieren": "Brede rugspier, achterkant schouder",
+        "sets": "3×10 per arm"
+       },
+       {
+        "naam": "Lat pulldown of naar beneden trekken met elastiek",
+        "spieren": "Brede rugspier: de trekfase van de zwemslag",
+        "sets": "3×12"
+       },
+       {
+        "naam": "Push-ups (op knieën mag)",
+        "spieren": "Borst, triceps, voorkant schouder",
+        "sets": "3×8–12"
+       },
+       {
+        "naam": "Face pulls of pull-aparts met elastiek",
+        "spieren": "Achterkant schouders, bovenrug, houding",
+        "sets": "3×15"
+       },
+       {
+        "naam": "Buitenwaartse rotatie met elastiek (elleboog tegen de zij)",
+        "spieren": "Rotatorcuff: beschermt de schouder bij zwemmen",
+        "sets": "2×15 per arm"
+       },
+       {
+        "naam": "Plank",
+        "spieren": "Hele romp",
+        "sets": "3×30–45 s"
+       },
+       {
+        "naam": "Bird dog (op handen en knieën, arm en been strekken)",
+        "spieren": "Onderrug, billen, stabiliteit",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen kort",
+      "min": 35,
+      "detail": "35 min rustig, hartslag onder 145. Echt rustig: morgen is je lange loop.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Lange duurloop",
+      "min": 120,
+      "detail": "2 uur (±16 km) rustig: hartslag 135–150. Je hartslag is leidend, niet het tempo. Oefen je marathonvoeding: elke 30–40 min een gel of iets zoets, en drinken.",
+      "zone": "Z2",
+      "key": true
+     }
+    ]
+   ]
+  },
+  {
+   "nr": 42,
+   "start": "2027-09-06",
+   "fase": "mtaper",
+   "label": "Taper",
+   "focus": "Laatste week voor de marathonweek: rustig aan, goed slapen.",
+   "totaal": 340,
+   "dagen": [
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemles",
+      "min": 55,
+      "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht A: Benen, billen, heupen & buik",
+      "min": 25,
+      "detail": "Herstelweek: 2 sets per oefening, licht gewicht. Sterke benen en billen geven kracht op de fiets en beschermen knieën en heupen bij het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Benen, billen, heupen & buik",
+      "oefeningen": [
+       {
+        "naam": "Goblet squat (dumbbell voor de borst)",
+        "spieren": "Voorkant bovenbenen, billen",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Roemeense deadlift met dumbbells",
+        "spieren": "Achterkant bovenbenen (hamstrings), billen, onderrug",
+        "sets": "3×10"
+       },
+       {
+        "naam": "Step-up op een bankje",
+        "spieren": "Bovenbenen, billen, balans",
+        "sets": "3×8 per been"
+       },
+       {
+        "naam": "Bruggetje op één been",
+        "spieren": "Billen, hamstrings",
+        "sets": "3×10 per been"
+       },
+       {
+        "naam": "Kuitheffen op één been (langzaam zakken)",
+        "spieren": "Kuiten, achillespees",
+        "sets": "3×12 per been"
+       },
+       {
+        "naam": "Zijplank met bovenste been heffen",
+        "spieren": "Zijkant heup/bil, schuine buikspieren",
+        "sets": "3×8 per kant"
+       },
+       {
+        "naam": "Dead bug",
+        "spieren": "Diepe buikspieren",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "fietsen",
+      "title": "Tacx rustig",
+      "min": 40,
+      "detail": "40 min rustig, cadans 85–95. Goed voor je conditie zonder je benen extra te belasten.",
+      "zone": "Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen marathontempo",
+      "min": 45,
+      "detail": "15 min inlopen · 3×5 min op marathontempo (hartslag ±145–152; het tempo stellen we bij na de halve marathon van Alphen), 3 min rustig ertussen · uitlopen.",
+      "zone": "Z2–Z3",
+      "key": true
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemmen rustig",
+      "min": 50,
+      "detail": "1200 m rustig doorzwemmen op ±4:00/100 m.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Kracht B: Rug, schouders, armen & romp",
+      "min": 25,
+      "detail": "Herstelweek: 2 sets per oefening, licht gewicht. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Rug, schouders, armen & romp",
+      "oefeningen": [
+       {
+        "naam": "Roeien met dumbbell (één arm, steunend op bank)",
+        "spieren": "Brede rugspier, achterkant schouder",
+        "sets": "3×10 per arm"
+       },
+       {
+        "naam": "Lat pulldown of naar beneden trekken met elastiek",
+        "spieren": "Brede rugspier: de trekfase van de zwemslag",
+        "sets": "3×12"
+       },
+       {
+        "naam": "Push-ups (op knieën mag)",
+        "spieren": "Borst, triceps, voorkant schouder",
+        "sets": "3×8–12"
+       },
+       {
+        "naam": "Face pulls of pull-aparts met elastiek",
+        "spieren": "Achterkant schouders, bovenrug, houding",
+        "sets": "3×15"
+       },
+       {
+        "naam": "Buitenwaartse rotatie met elastiek (elleboog tegen de zij)",
+        "spieren": "Rotatorcuff: beschermt de schouder bij zwemmen",
+        "sets": "2×15 per arm"
+       },
+       {
+        "naam": "Plank",
+        "spieren": "Hele romp",
+        "sets": "3×30–45 s"
+       },
+       {
+        "naam": "Bird dog (op handen en knieën, arm en been strekken)",
+        "spieren": "Onderrug, billen, stabiliteit",
+        "sets": "3×8 per kant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen kort",
+      "min": 30,
+      "detail": "30 min rustig, hartslag onder 145. Echt rustig: morgen is je lange loop.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Lange duurloop",
+      "min": 70,
+      "detail": "1u10 rustig: hartslag 135–150. Je hartslag is leidend, niet het tempo.",
+      "zone": "Z2",
+      "key": true
+     }
+    ]
+   ]
+  },
+  {
+   "nr": 43,
+   "start": "2027-09-13",
+   "fase": "mtaper",
+   "label": "Raceweek Oslo",
+   "focus": "Raceweek Oslo: kort en fris. Zaterdag de marathon!",
+   "totaal": 135,
+   "dagen": [
+    [
+     {
+      "sport": "zwemmen",
+      "title": "Zwemles",
+      "min": 55,
+      "detail": "Zwemles om 21:00. Deze week rustig aan: zwem ontspannen mee en sla zware stukken gerust over.",
+      "zone": "Z1–Z2",
+      "key": false
+     },
+     {
+      "sport": "kracht",
+      "title": "Mobiliteit",
+      "min": 20,
+      "detail": "Rekken en lichte core. Geen gewichten.",
+      "zone": "",
+      "key": false,
+      "lichaam": "Heupen, kuiten, rug"
+     }
+    ],
+    [
+     {
+      "sport": "fietsen",
+      "title": "Tacx los",
+      "min": 30,
+      "detail": "30 min rustig, benen los.",
+      "zone": "Z1–Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "lopen",
+      "title": "Hardlopen kort",
+      "min": 30,
+      "detail": "20 min rustig met 3×2 min op marathontempo (hartslag ±145–152; het tempo stellen we bij na de halve marathon van Alphen).",
+      "zone": "Z2",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust of reizen",
+      "min": 0,
+      "detail": "Rust. Hooguit 15 min heel rustig lopen om de benen los te maken.",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
+      "sport": "race",
+      "title": "Marathon Oslo",
+      "min": 0,
+      "detail": "42,2 km, start 09:00. Raceplan: de eerste 10 km bewust rustig (hartslag onder 145), daarna gelijkmatig op je marathontempo. Elke 30–40 min een gel en bij elke post drinken. Vanaf km 32 wat er nog in zit. Limiet 6 uur, halverwege binnen 3 uur: ruim haalbaar als je rustig start.",
+      "zone": "Race",
+      "key": true
+     }
+    ],
+    [
+     {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "Genieten. Wandelen mag.",
+      "zone": "",
+      "key": false
+     }
+    ]
+   ]
   }
  ],
- "bijgewerkt": "2026-12-15"
+ "bijgewerkt": "2026-12-16"
 };
