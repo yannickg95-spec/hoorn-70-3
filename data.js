@@ -305,6 +305,20 @@ window.PLAN = {
    ],
    "oordeel": "goed",
    "feedback": "Heel mooie duurrit: precies 1u30 op de Tacx, 31,8 km met 21,2 km/u en een gemiddelde hartslag van 121, zonder één keer boven de 140 te komen. Vorige week reed je 18,2 km/u met hartslag 132, dus nu sneller én rustiger. Je HRV was vannacht met 29 ms iets lager dan normaal (32–46), maar je Readiness is prima (54): loop morgen je 1u10 echt rustig, met je hartslag onder 150, en wandel gerust even als hij erboven komt."
+  },
+  "2026-12-20": {
+   "gedaan": [
+    {
+     "sport": "lopen",
+     "tekst": "10,57 km · 80 min · 7:34/km · hartslag gem. 142 (max 154)"
+    },
+    {
+     "sport": "zwemmen",
+     "tekst": "Zwembad (extra) · 28 min zwemmen (32 min totaal) · hartslag gem. 113 (max 159) · afstand onbetrouwbaar (horloge: 1400 m)"
+    }
+   ],
+   "oordeel": "aandacht",
+   "feedback": "Heel netjes gelopen: 10,57 km met 7:34/km en een gemiddelde hartslag van 142, en geen enkele kilometer kwam gemiddeld boven de 146. Het was wel 10 minuten langer dan de geplande 1u10, en daarna zwom je ook nog 28 minuten extra; dat is samen wat veel voor één dag, dus houd je volgende keer aan de geplande duur. Je herstel ziet er goed uit (HRV 40 ms, Readiness 55) en morgen begint je herstelweek: kracht A met licht gewicht en 's avonds ontspannen je zwemles."
   }
  },
  "race": {
@@ -7441,5 +7455,5 @@ window.PLAN = {
    ]
   }
  ],
- "bijgewerkt": "2026-12-19"
+ "bijgewerkt": "2026-12-20"
 };
