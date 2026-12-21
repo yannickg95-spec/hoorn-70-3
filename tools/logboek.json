@@ -318,5 +318,19 @@
     ],
     "oordeel": "aandacht",
     "feedback": "Heel netjes gelopen: 10,57 km met 7:34/km en een gemiddelde hartslag van 142, en geen enkele kilometer kwam gemiddeld boven de 146. Het was wel 10 minuten langer dan de geplande 1u10, en daarna zwom je ook nog 28 minuten extra; dat is samen wat veel voor één dag, dus houd je volgende keer aan de geplande duur. Je herstel ziet er goed uit (HRV 40 ms, Readiness 55) en morgen begint je herstelweek: kracht A met licht gewicht en 's avonds ontspannen je zwemles."
+  },
+  "2026-12-21": {
+    "gedaan": [
+      {
+        "sport": "kracht",
+        "tekst": "Kracht A · 26 min · hartslag gem. 79 (max 109)"
+      },
+      {
+        "sport": "zwemmen",
+        "tekst": "Zwembad (ochtend, extra) · 42 min zwemmen (49 min totaal) · hartslag gem. 118 (max 153) · afstand onbetrouwbaar (horloge: 1950 m)"
+      }
+    ],
+    "oordeel": "goed",
+    "feedback": "Kracht A lekker licht gehouden (26 min, hartslag gem. 79), precies goed voor je herstelweek, en vanochtend al 42 minuten rustig gezwommen met een gemiddelde hartslag van 118. Vanavond om 21:00 komt je zwemles nog: omdat je vandaag al gezwommen hebt, zwem je daar echt ontspannen mee, of sla je hem gerust een keer over. Je herstel ziet er goed uit (Readiness 56, HRV 37 ms, normaal 32–46), dus morgen gewoon 45 minuten rustig op de Tacx."
   }
 }
