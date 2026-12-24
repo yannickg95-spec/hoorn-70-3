@@ -357,6 +357,20 @@ window.PLAN = {
    ],
    "oordeel": "goed",
    "feedback": "Precies wat er op het schema stond: 35 minuten rustig, 4,92 km met 7:07/km en een gemiddelde hartslag van 141, netjes onder de 150. Fijn ook dat je vandaag niet extra hebt gezwommen, zo krijgt je herstelweek echt de kans. Je herstel is goed (Readiness 57, HRV 39 ms, normaal 32–47), dus morgen gewoon je rustige zwemtraining van 1400 m en kracht B met licht gewicht."
+  },
+  "2026-12-24": {
+   "gedaan": [
+    {
+     "sport": "kracht",
+     "tekst": "Kracht B · 26 min · hartslag gem. 82 (max 125)"
+    },
+    {
+     "sport": "zwemmen",
+     "tekst": "Zwembad · 23 min zwemmen (29 min totaal) · hartslag gem. 119 (max 147) · afstand onbetrouwbaar (horloge: 800 m)"
+    }
+   ],
+   "oordeel": "goed",
+   "feedback": "Kracht B licht gehouden (26 min, hartslag gem. 82) en daarna 23 minuten rustig gezwommen met een gemiddelde hartslag van 119. Dat is korter dan de geplande 55 minuten, maar in je herstelweek en op kerstavond is dat helemaal prima. Je herstel is uitstekend (Readiness 75, HRV 43 ms, normaal 32–47): geniet morgen van je rustdag, zaterdag staat er een uur rustig fietsen."
   }
  },
  "race": {
@@ -7493,5 +7507,5 @@ window.PLAN = {
    ]
   }
  ],
- "bijgewerkt": "2026-12-23"
+ "bijgewerkt": "2026-12-24"
 };
