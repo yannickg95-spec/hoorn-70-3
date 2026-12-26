@@ -1470,16 +1470,6 @@ window.PLAN = {
     ],
     [
      {
-      "sport": "rust",
-      "title": "Rust",
-      "min": 0,
-      "detail": "",
-      "zone": "",
-      "key": false
-     }
-    ],
-    [
-     {
       "sport": "zwemmen",
       "title": "Zwemmen duur",
       "min": 75,
@@ -1536,6 +1526,16 @@ window.PLAN = {
     ],
     [
      {
+      "sport": "rust",
+      "title": "Rust",
+      "min": 0,
+      "detail": "Rust. Een nieuwjaarswandeling mag.",
+      "zone": "",
+      "key": false
+     }
+    ],
+    [
+     {
       "sport": "fietsen",
       "title": "Duurrit",
       "min": 105,
@@ -1554,7 +1554,11 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "aangepast": {
+    "3": "Op jouw verzoek omgewisseld met 1 januari: vandaag zwemmen en kracht, op Nieuwjaarsdag rust.",
+    "4": "Op jouw verzoek omgewisseld met 31 december: je zwem- en krachttraining is naar oudejaarsdag verschoven."
+   }
   },
   {
    "nr": 7,
@@ -7507,5 +7511,5 @@ window.PLAN = {
    ]
   }
  ],
- "bijgewerkt": "2026-12-24"
+ "bijgewerkt": "2026-12-26"
 };

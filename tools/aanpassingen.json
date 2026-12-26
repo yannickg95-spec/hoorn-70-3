@@ -276,6 +276,33 @@
    }
   ]
  },
+ "2026-12-31": {
+  "reden": "Op jouw verzoek omgewisseld met 1 januari: vandaag zwemmen en kracht, op Nieuwjaarsdag rust.",
+  "sessies": [
+   {
+    "sport": "zwemmen",
+    "title": "Zwemmen duur",
+    "min": 75,
+    "detail": "1800 m: 300 in · 12×100 m gelijkmatig op ±3:50/100 m (15 s rust) · 300 uit.",
+    "zone": "Z2",
+    "key": false
+   },
+   {
+    "ref": "krachtB",
+    "fase": "basis1",
+    "soort": "opbouw"
+   }
+  ]
+ },
+ "2027-01-01": {
+  "reden": "Op jouw verzoek omgewisseld met 31 december: je zwem- en krachttraining is naar oudejaarsdag verschoven.",
+  "sessies": [
+   {
+    "ref": "rust",
+    "detail": "Rust. Een nieuwjaarswandeling mag."
+   }
+  ]
+ },
  "2027-02-08": {
   "reden": "Je zit deze week in de UK en hebt minder tijd, daarom een herstelweek met een aangepaste indeling: alles rustig en korter.",
   "sessies": [
