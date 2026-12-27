@@ -380,5 +380,19 @@
     ],
     "oordeel": "goed",
     "feedback": "Precies het geplande uur rustig op de Tacx: 18,4 km met 18,4 km/u en een gemiddelde hartslag van 134, netjes binnen 120–140. Je hartslag lag wel wat hoger dan vorige week (121 bij 21,2 km/u) en tikte even 144 aan; zo vroeg op de ochtend is dat normaal, maar schakel gerust een tandje lichter als je boven de 140 komt. Je herstel is goed (Readiness 62, HRV 45 ms, normaal 32–47), dus morgen gewoon 55 minuten rustig lopen met je hartslag onder 150."
+  },
+  "2026-12-27": {
+    "gedaan": [
+      {
+        "sport": "lopen",
+        "tekst": "7,24 km · 55 min · 7:36/km · hartslag gem. 144 (max 159)"
+      },
+      {
+        "sport": "zwemmen",
+        "tekst": "Zwembad (extra) · 49 min zwemmen (56 min totaal) · hartslag gem. 135 (max 160) · afstand onbetrouwbaar (horloge: 1600 m)"
+      }
+    ],
+    "oordeel": "aandacht",
+    "feedback": "Je duurloop was precies volgens plan: 55 minuten, 7,24 km met 7:36/km en een gemiddelde hartslag van 144, en geen kilometer kwam gemiddeld boven de 148. Daarna zwom je nog 49 minuten extra met een gemiddelde hartslag van 135, hoger dan je normaal zwemt; dat is je vierde extra zwembeurt in acht dagen en je HRV zakte afgelopen nacht naar 29 ms (normaal 33–47), dus houd je de komende opbouwweek aan wat er op het schema staat. Morgen kracht A en om 21:00 je zwemles: zwem daar lekker ontspannen mee."
   }
 }
