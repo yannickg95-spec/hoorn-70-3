@@ -378,6 +378,21 @@ for w in weeks:
         w["dagen"][0][idx] = S("zwemmen", "Zwemles", les_min, detail, "Z1–Z2")
     w["totaal"] = sum(x["min"] for d in w["dagen"] for x in d)
 
+# Op haar verzoek (28 dec 2026): 1× per week extra zwemmen, op een dag die ze zelf kiest.
+# Staat niet als sessie op een vaste dag (telt niet mee in het weektotaal), maar als weekregel boven de dagen.
+EXTRA_ZWEM_VANAF = date(2026, 12, 28)
+for w in weeks:
+    if date.fromisoformat(w["start"]) < EXTRA_ZWEM_VANAF:
+        continue
+    if w["label"] in ("Raceweek", "Raceweek Oslo"):
+        w["extra"] = "Extra zwemmen: deze raceweek sla je de extra zwembeurt over."
+    elif w["label"] in ("Herstelweek", "Taper", "Raceweek Alphen"):
+        w["extra"] = ("Extra zwemmen (dag naar keuze): deze week kort en heel rustig, hooguit 30 min op ±4:00/100 m, of sla hem over."
+                      + (" Niet op zaterdag of zondag." if w["label"] == "Raceweek Alphen" else ""))
+    else:
+        w["extra"] = ("Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, "
+                      "ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min.")
+
 # ---------- aanpassingen (overrides per datum) ----------
 ADJ_PATH = os.path.join(HERE, "aanpassingen.json")
 ADJ = json.load(open(ADJ_PATH, encoding="utf-8")) if os.path.exists(ADJ_PATH) else {}

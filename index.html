@@ -68,6 +68,9 @@ button{appearance:none;border:1px solid var(--line);background:var(--card);borde
 button[disabled]{opacity:.25;cursor:default}
 #now{margin:2px 0 4px;border-color:var(--red);color:var(--red)}
 .focus{color:var(--muted);margin:6px 0 14px;font-size:15px}
+.focus:empty{display:none}
+.extra{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:10px 14px;margin:0 0 10px;font-size:15px}
+.extra:empty{display:none}
 
 .day{position:relative;display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px;overflow:hidden}
 .day.today{border:2px solid var(--red);box-shadow:0 6px 20px rgba(227,18,11,.12)}
@@ -168,6 +171,7 @@ footer b{font-family:var(--cond);font-size:18px;letter-spacing:.12em;color:#fff;
   </div>
   <button id="now">Naar deze week</button>
   <p class="focus" id="focus"></p>
+  <p class="extra" id="extra"></p>
   <div id="days"></div>
 
   <div class="legend">
@@ -210,7 +214,7 @@ footer b{font-family:var(--cond);font-size:18px;letter-spacing:.12em;color:#fff;
     <summary>Spelregels</summary>
     <ul>
       <li>Dagen schuiven mag. Een gemiste training niet inhalen.</li>
-      <li>Zwemmen is het onderdeel met de meeste tijdsdruk. Als er tijd is, levert een extra zwemtraining (bijvoorbeeld op woensdag) het meeste op.</li>
+      <li>Zwemmen is het onderdeel met de meeste tijdsdruk. Daarom zwem je 1× per week extra, op een dag die je zelf kiest: 30–45 min rustig (in herstelweken hooguit 30 min). Meer dan één extra zwembeurt per week is niet nodig; dan gaat het ten koste van je herstel.</li>
       <li>Garmin Readiness onder 25 of hersteltijd boven 48 uur: maak van een ★-training een rustige training, of neem rust.</li>
       <li>Koorts of iets op de borst: rust. Pijn die erger wordt tijdens het bewegen: stoppen.</li>
       <li>Controleer bij het zwemmen de baanlengte in het horloge.</li>
@@ -289,6 +293,7 @@ footer b{font-family:var(--cond);font-size:18px;letter-spacing:.12em;color:#fff;
     document.getElementById("title").innerHTML=(w.nr?"Week "+w.nr+" <span class='of'>/ "+(W.length-1)+"</span>":"Startweek")+(ph?`<span class="ph">${esc(ph)}</span>`:"")+
       "<small>"+fmt(s)+" – "+fmt(add(s,6))+(w.nr?" · "+esc(w.label):"")+tot+"</small>";
     document.getElementById("focus").textContent=w.focus||"";
+    document.getElementById("extra").textContent=w.extra?"🏊 "+w.extra:"";
     document.getElementById("prev").disabled=i===0;
     document.getElementById("next").disabled=i===W.length-1;
     document.getElementById("now").style.display=i===cur?"none":"";

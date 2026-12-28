@@ -1579,6 +1579,7 @@ window.PLAN = {
      }
     ]
    ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min.",
    "aangepast": {
     "3": "Op jouw verzoek omgewisseld met 1 januari: vandaag zwemmen en kracht, op Nieuwjaarsdag rust.",
     "4": "Op jouw verzoek omgewisseld met 31 december: je zwem- en krachttraining is naar oudejaarsdag verschoven."
@@ -1754,7 +1755,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 8,
@@ -1926,7 +1928,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 9,
@@ -2098,7 +2101,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 10,
@@ -2270,7 +2274,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 11,
@@ -2442,7 +2447,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 12,
@@ -2615,6 +2621,7 @@ window.PLAN = {
      }
     ]
    ],
+   "extra": "Extra zwemmen (dag naar keuze): deze week kort en heel rustig, hooguit 30 min op ±4:00/100 m, of sla hem over.",
    "aangepast": {
     "0": "Je zit deze week in de UK en hebt minder tijd, daarom een herstelweek met een aangepaste indeling: alles rustig en korter.",
     "1": "Je zit deze week in de UK en hebt minder tijd, daarom een herstelweek met een aangepaste indeling: alles rustig en korter.",
@@ -2795,7 +2802,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 14,
@@ -2967,7 +2975,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 15,
@@ -3093,7 +3102,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): deze week kort en heel rustig, hooguit 30 min op ±4:00/100 m, of sla hem over. Niet op zaterdag of zondag."
   },
   {
    "nr": 16,
@@ -3228,7 +3238,8 @@ window.PLAN = {
       "key": false
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): deze week kort en heel rustig, hooguit 30 min op ±4:00/100 m, of sla hem over."
   },
   {
    "nr": 17,
@@ -3400,7 +3411,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 18,
@@ -3580,7 +3592,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 19,
@@ -3760,7 +3773,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 20,
@@ -3940,7 +3954,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 21,
@@ -4112,7 +4127,8 @@ window.PLAN = {
       "key": false
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): deze week kort en heel rustig, hooguit 30 min op ±4:00/100 m, of sla hem over."
   },
   {
    "nr": 22,
@@ -4292,7 +4308,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 23,
@@ -4465,6 +4482,7 @@ window.PLAN = {
      }
     ]
    ],
+   "extra": "Extra zwemmen (dag naar keuze): deze week kort en heel rustig, hooguit 30 min op ±4:00/100 m, of sla hem over.",
    "aangepast": {
     "0": "Je zit deze week in de US: herstelweek met je gewone indeling, alles korter en rustig. Ben je vandaag nog thuis, ga dan gewoon naar je zwemles."
    }
@@ -4647,7 +4665,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 25,
@@ -4827,7 +4846,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 26,
@@ -5007,7 +5027,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 27,
@@ -5187,7 +5208,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 28,
@@ -5276,7 +5298,8 @@ window.PLAN = {
       "key": false
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 29,
@@ -5382,7 +5405,8 @@ window.PLAN = {
       "key": false
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): deze week kort en heel rustig, hooguit 30 min op ±4:00/100 m, of sla hem over."
   },
   {
    "nr": 30,
@@ -5462,7 +5486,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen: deze raceweek sla je de extra zwembeurt over."
   },
   {
    "nr": 31,
@@ -5551,7 +5576,8 @@ window.PLAN = {
       "key": false
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): deze week kort en heel rustig, hooguit 30 min op ±4:00/100 m, of sla hem over."
   },
   {
    "nr": 32,
@@ -5723,7 +5749,8 @@ window.PLAN = {
       "key": false
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): deze week kort en heel rustig, hooguit 30 min op ±4:00/100 m, of sla hem over."
   },
   {
    "nr": 33,
@@ -5895,7 +5922,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 34,
@@ -6067,7 +6095,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 35,
@@ -6239,7 +6268,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 36,
@@ -6411,7 +6441,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): deze week kort en heel rustig, hooguit 30 min op ±4:00/100 m, of sla hem over."
   },
   {
    "nr": 37,
@@ -6583,7 +6614,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 38,
@@ -6755,7 +6787,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 39,
@@ -6927,7 +6960,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): deze week kort en heel rustig, hooguit 30 min op ±4:00/100 m, of sla hem over."
   },
   {
    "nr": 40,
@@ -7099,7 +7133,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min."
   },
   {
    "nr": 41,
@@ -7271,7 +7306,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): deze week kort en heel rustig, hooguit 30 min op ±4:00/100 m, of sla hem over."
   },
   {
    "nr": 42,
@@ -7443,7 +7479,8 @@ window.PLAN = {
       "key": true
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen (dag naar keuze): deze week kort en heel rustig, hooguit 30 min op ±4:00/100 m, of sla hem over."
   },
   {
    "nr": 43,
@@ -7532,8 +7569,9 @@ window.PLAN = {
       "key": false
      }
     ]
-   ]
+   ],
+   "extra": "Extra zwemmen: deze raceweek sla je de extra zwembeurt over."
   }
  ],
- "bijgewerkt": "2026-12-27"
+ "bijgewerkt": "2026-12-28"
 };
