@@ -276,6 +276,19 @@
    }
   ]
  },
+ "2026-12-29": {
+  "reden": "Je herstel is nog niet helemaal terug (HRV twee nachten onderaan je normaal, matige slaap, rusthartslag iets hoger), daarom vandaag 3 in plaats van 4 tempoblokken.",
+  "sessies": [
+   {
+    "sport": "fietsen",
+    "title": "Tacx tempo (ingekort)",
+    "min": 50,
+    "detail": "10 min inrijden · 3×6 min tempo, hartslag 141–152 (3 min rustig ertussen) · rest rustig. Moe bij het inrijden? Dan 45 min rustig, hartslag onder 140.",
+    "zone": "Z3",
+    "key": true
+   }
+  ]
+ },
  "2026-12-31": {
   "reden": "Op jouw verzoek omgewisseld met 1 januari: vandaag zwemmen en kracht, op Nieuwjaarsdag rust.",
   "sessies": [

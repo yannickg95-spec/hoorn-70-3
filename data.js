@@ -400,15 +400,19 @@ window.PLAN = {
    "gedaan": [
     {
      "sport": "zwemmen",
-     "tekst": "Zwembad (extra, eigen keuze) · 57 min zwemmen (1u02 totaal) · hartslag gem. 98 (max 150) · afstand onbetrouwbaar (horloge: 1900 m)"
+     "tekst": "Zwembad (ochtend) · 57 min zwemmen (1u02 totaal) · hartslag gem. 98 (max 150) · afstand onbetrouwbaar (horloge: 1900 m)"
     },
     {
      "sport": "schaatsen",
      "tekst": "Schaatsen · 2,5 km · 23 min actief (46 min totaal) · hartslag gem. 114 (max 148)"
     }
    ],
-   "oordeel": "aandacht",
-   "feedback": "Vanochtend zwom je 57 minuten heel rustig (hartslag gem. 98) en daarna schaatste je nog 23 minuten (hartslag gem. 114); dat is je extra zwembeurt van deze week, maar wel langer dan de 30–45 minuten, en vanavond om 21:00 komt je zwemles nog, dus zwem daar echt ontspannen mee. Kracht A staat ook nog op het schema: lukt het vandaag niet meer, sla hem dan gewoon over. Je HRV (33 ms, normaal 33–47) en je slaap (score 57) waren afgelopen nacht aan de lage kant, dus ga op tijd naar bed: morgen staat Tacx tempo met 4×6 minuten op het schema."
+   "oordeel": "goed",
+   "feedback": "Je zwemles van 21:00 zie ik niet terug, dus je ochtendzwembeurt van 57 minuten heel rustig (hartslag gem. 98) telt als je maandagse zwemtraining, en je extra zwembeurt van deze week heb je nog tegoed. Het schaatsen (23 min actief, hartslag gem. 114) was lekker ontspannen; kracht A is er niet van gekomen, die haal je niet in. Vandaag Tacx tempo, met 3 in plaats van 4 blokken omdat je herstel nog niet helemaal terug is."
+  },
+  "2026-12-29": {
+   "oordeel": "advies",
+   "feedback": "Je HRV zat twee nachten onderaan je normaal (29 en 33 ms, normaal 33–47), je sliep matig (score 57) en je rusthartslag is 60 tegen 57 gemiddeld: rijd vandaag 3 in plaats van 4 tempoblokken van 6 minuten, met je hartslag onder 152. Voel je je bij het inrijden moe, maak er dan gewoon 45 minuten rustig van."
   }
  },
  "race": {
@@ -1428,7 +1432,7 @@ window.PLAN = {
    "fase": "basis1",
    "label": "Opbouwweek",
    "focus": "",
-   "totaal": 490,
+   "totaal": 480,
    "dagen": [
     [
      {
@@ -1489,9 +1493,9 @@ window.PLAN = {
     [
      {
       "sport": "fietsen",
-      "title": "Tacx tempo",
-      "min": 60,
-      "detail": "10 min inrijden · 4×6 min tempo (3 min rustig ertussen) · rest rustig.",
+      "title": "Tacx tempo (ingekort)",
+      "min": 50,
+      "detail": "10 min inrijden · 3×6 min tempo, hartslag 141–152 (3 min rustig ertussen) · rest rustig. Moe bij het inrijden? Dan 45 min rustig, hartslag onder 140.",
       "zone": "Z3",
       "key": true
      }
@@ -1595,6 +1599,7 @@ window.PLAN = {
    ],
    "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min.",
    "aangepast": {
+    "1": "Je herstel is nog niet helemaal terug (HRV twee nachten onderaan je normaal, matige slaap, rusthartslag iets hoger), daarom vandaag 3 in plaats van 4 tempoblokken.",
     "3": "Op jouw verzoek omgewisseld met 1 januari: vandaag zwemmen en kracht, op Nieuwjaarsdag rust.",
     "4": "Op jouw verzoek omgewisseld met 31 december: je zwem- en krachttraining is naar oudejaarsdag verschoven."
    }
@@ -7587,5 +7592,5 @@ window.PLAN = {
    "extra": "Extra zwemmen: deze raceweek sla je de extra zwembeurt over."
   }
  ],
- "bijgewerkt": "2026-12-28"
+ "bijgewerkt": "2026-12-29"
 };
