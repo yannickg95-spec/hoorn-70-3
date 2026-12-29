@@ -410,7 +410,13 @@
     "feedback": "Je zwemles van 21:00 zie ik niet terug, dus je ochtendzwembeurt van 57 minuten heel rustig (hartslag gem. 98) telt als je maandagse zwemtraining, en je extra zwembeurt van deze week heb je nog tegoed. Het schaatsen (23 min actief, hartslag gem. 114) was lekker ontspannen; kracht A is er niet van gekomen, die haal je niet in. Vandaag Tacx tempo, met 3 in plaats van 4 blokken omdat je herstel nog niet helemaal terug is."
   },
   "2026-12-29": {
-    "oordeel": "advies",
-    "feedback": "Je HRV zat twee nachten onderaan je normaal (29 en 33 ms, normaal 33–47), je sliep matig (score 57) en je rusthartslag is 60 tegen 57 gemiddeld: rijd vandaag 3 in plaats van 4 tempoblokken van 6 minuten, met je hartslag onder 152. Voel je je bij het inrijden moe, maak er dan gewoon 45 minuten rustig van."
+    "gedaan": [
+      {
+        "sport": "fietsen",
+        "tekst": "Tacx · 15,1 km · 50 min · 18,0 km/u · hartslag gem. 138 (max 158)"
+      }
+    ],
+    "oordeel": "goed",
+    "feedback": "Netjes de ingekorte tempotraining gereden: 50 minuten, 15,1 km met 18,0 km/u en een gemiddelde hartslag van 138, met in het middenstuk gemiddeld 145, mooi in je tempozone. Je tikte even 158 aan; blijf in de tempoblokken liever onder de 152. Morgen 45 minuten rustig lopen met je hartslag onder 150, en de 6 korte versnellingen aan het eind doe je soepel, niet voluit."
   }
 }
