@@ -290,20 +290,20 @@
   ]
  },
  "2026-12-31": {
-  "reden": "Op jouw verzoek omgewisseld met 1 januari: vandaag zwemmen en kracht, op Nieuwjaarsdag rust.",
+  "reden": "Op jouw verzoek omgewisseld met 1 januari (vandaag zwemmen en kracht, op Nieuwjaarsdag rust). Omdat je herstel al een paar dagen achterblijft (HRV 29–33 ms, readiness 27) zwem je vandaag rustig en korter, en doe je kracht B met licht gewicht.",
   "sessies": [
    {
     "sport": "zwemmen",
-    "title": "Zwemmen duur",
-    "min": 75,
-    "detail": "1800 m: 300 in · 12×100 m gelijkmatig op ±3:50/100 m (15 s rust) · 300 uit.",
-    "zone": "Z2",
+    "title": "Zwemmen rustig",
+    "min": 50,
+    "detail": "1200 m rustig: 300 in · 6×100 m ontspannen op ±4:00/100 m (20 s rust) · 300 uit. Hartslag rond 115–130.",
+    "zone": "Z1–Z2",
     "key": false
    },
    {
     "ref": "krachtB",
     "fase": "basis1",
-    "soort": "opbouw"
+    "soort": "herstel"
    }
   ]
  },

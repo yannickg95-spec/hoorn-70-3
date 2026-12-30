@@ -419,6 +419,20 @@ window.PLAN = {
    ],
    "oordeel": "goed",
    "feedback": "Netjes de ingekorte tempotraining gereden: 50 minuten, 15,1 km met 18,0 km/u en een gemiddelde hartslag van 138, met in het middenstuk gemiddeld 145, mooi in je tempozone. Je tikte even 158 aan; blijf in de tempoblokken liever onder de 152. Morgen 45 minuten rustig lopen met je hartslag onder 150, en de 6 korte versnellingen aan het eind doe je soepel, niet voluit."
+  },
+  "2026-12-30": {
+   "gedaan": [
+    {
+     "sport": "lopen",
+     "tekst": "6,05 km · 45 min · 7:27/km · hartslag gem. 143 (max 154)"
+    }
+   ],
+   "oordeel": "goed",
+   "feedback": "Mooi rustig gelopen: 45 minuten, 6,05 km met 7:27/km en een gemiddelde hartslag van 143, en geen kilometer kwam gemiddeld boven de 148. Je herstel blijft wel achter (Readiness 27, HRV 31 ms terwijl je normaal 33–47 zit, en maar 6 uur slaap), dus morgen een lichtere zwem- en krachttraining."
+  },
+  "2026-12-31": {
+   "oordeel": "advies",
+   "feedback": "Je HRV zit al vier nachten onderaan of net onder je normaal (29–33 ms) en je readiness zakte vandaag naar 27, dus morgen rustig 1200 m zwemmen in plaats van 1800 m duur, en kracht B met licht gewicht. Sla de extra zwembeurt deze week gerust over en probeer rond oud en nieuw een paar uur extra slaap te pakken."
   }
  },
  "race": {
@@ -1438,7 +1452,7 @@ window.PLAN = {
    "fase": "basis1",
    "label": "Opbouwweek",
    "focus": "",
-   "totaal": 480,
+   "totaal": 445,
    "dagen": [
     [
      {
@@ -1519,17 +1533,17 @@ window.PLAN = {
     [
      {
       "sport": "zwemmen",
-      "title": "Zwemmen duur",
-      "min": 75,
-      "detail": "1800 m: 300 in · 12×100 m gelijkmatig op ±3:50/100 m (15 s rust) · 300 uit.",
-      "zone": "Z2",
+      "title": "Zwemmen rustig",
+      "min": 50,
+      "detail": "1200 m rustig: 300 in · 6×100 m ontspannen op ±4:00/100 m (20 s rust) · 300 uit. Hartslag rond 115–130.",
+      "zone": "Z1–Z2",
       "key": false
      },
      {
       "sport": "kracht",
       "title": "Kracht B: Rug, schouders, armen & romp",
-      "min": 35,
-      "detail": "Gewicht zo kiezen dat de laatste 2 herhalingen zwaar zijn, maar de techniek goed blijft. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
+      "min": 25,
+      "detail": "Herstelweek: 2 sets per oefening, licht gewicht. Een sterke rug en stabiele schouders geven kracht in de zwemslag en voorkomen schouderblessures. Een sterke romp houdt je houding goed op de fiets en tijdens het lopen.",
       "zone": "",
       "key": false,
       "lichaam": "Rug, schouders, armen & romp",
@@ -1606,7 +1620,7 @@ window.PLAN = {
    "extra": "Extra zwemmen (dag naar keuze): 1× deze week 30–45 min rustig, ±4:00/100 m, ontspannen doorzwemmen en op je techniek letten. Kies je donderdag, houd het dan bij 30 min.",
    "aangepast": {
     "1": "Je herstel is nog niet helemaal terug (HRV twee nachten onderaan je normaal, matige slaap, rusthartslag iets hoger), daarom vandaag 3 in plaats van 4 tempoblokken.",
-    "3": "Op jouw verzoek omgewisseld met 1 januari: vandaag zwemmen en kracht, op Nieuwjaarsdag rust.",
+    "3": "Op jouw verzoek omgewisseld met 1 januari (vandaag zwemmen en kracht, op Nieuwjaarsdag rust). Omdat je herstel al een paar dagen achterblijft (HRV 29–33 ms, readiness 27) zwem je vandaag rustig en korter, en doe je kracht B met licht gewicht.",
     "4": "Op jouw verzoek omgewisseld met 31 december: je zwem- en krachttraining is naar oudejaarsdag verschoven."
    }
   },
@@ -7598,5 +7612,5 @@ window.PLAN = {
    "extra": "Extra zwemmen: deze raceweek sla je de extra zwembeurt over."
   }
  ],
- "bijgewerkt": "2026-12-29"
+ "bijgewerkt": "2026-12-30"
 };

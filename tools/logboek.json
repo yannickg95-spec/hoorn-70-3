@@ -418,5 +418,19 @@
     ],
     "oordeel": "goed",
     "feedback": "Netjes de ingekorte tempotraining gereden: 50 minuten, 15,1 km met 18,0 km/u en een gemiddelde hartslag van 138, met in het middenstuk gemiddeld 145, mooi in je tempozone. Je tikte even 158 aan; blijf in de tempoblokken liever onder de 152. Morgen 45 minuten rustig lopen met je hartslag onder 150, en de 6 korte versnellingen aan het eind doe je soepel, niet voluit."
+  },
+  "2026-12-30": {
+    "gedaan": [
+      {
+        "sport": "lopen",
+        "tekst": "6,05 km · 45 min · 7:27/km · hartslag gem. 143 (max 154)"
+      }
+    ],
+    "oordeel": "goed",
+    "feedback": "Mooi rustig gelopen: 45 minuten, 6,05 km met 7:27/km en een gemiddelde hartslag van 143, en geen kilometer kwam gemiddeld boven de 148. Je herstel blijft wel achter (Readiness 27, HRV 31 ms terwijl je normaal 33–47 zit, en maar 6 uur slaap), dus morgen een lichtere zwem- en krachttraining."
+  },
+  "2026-12-31": {
+    "oordeel": "advies",
+    "feedback": "Je HRV zit al vier nachten onderaan of net onder je normaal (29–33 ms) en je readiness zakte vandaag naar 27, dus morgen rustig 1200 m zwemmen in plaats van 1800 m duur, en kracht B met licht gewicht. Sla de extra zwembeurt deze week gerust over en probeer rond oud en nieuw een paar uur extra slaap te pakken."
   }
 }
