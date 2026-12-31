@@ -431,8 +431,18 @@ window.PLAN = {
    "feedback": "Mooi rustig gelopen: 45 minuten, 6,05 km met 7:27/km en een gemiddelde hartslag van 143, en geen kilometer kwam gemiddeld boven de 148. Je herstel blijft wel achter (Readiness 27, HRV 31 ms terwijl je normaal 33–47 zit, en maar 6 uur slaap), dus morgen een lichtere zwem- en krachttraining."
   },
   "2026-12-31": {
-   "oordeel": "advies",
-   "feedback": "Je readiness kroop gisteren nog op naar 50, maar je HRV bleef met 31 ms onder je normaal (33–47) en je Body Battery staat vanochtend pas op 26. Daarom vandaag rustig 1200 m zwemmen met je hartslag rond 115–130 en kracht B met licht gewicht; sla de extra zwembeurt deze week gerust over en pak vannacht zoveel mogelijk slaap."
+   "gedaan": [
+    {
+     "sport": "kracht",
+     "tekst": "Kracht B · 25 min · hartslag gem. 83 (max 125)"
+    },
+    {
+     "sport": "zwemmen",
+     "tekst": "Zwembad · 48 min zwemmen (53 min totaal) · hartslag gem. 110 (max 138) · afstand onbetrouwbaar (horloge: 1600 m)"
+    }
+   ],
+   "oordeel": "goed",
+   "feedback": "Precies wat je vandaag nodig had: kracht B in 25 minuten met licht gewicht en daarna 48 minuten heel ontspannen gezwommen met een gemiddelde hartslag van 110 (max 138). Je HRV is terug binnen je normaal (34 ms, normaal 33–47) en je readiness staat op 50, dus morgen lekker rust en zaterdag de duurrit van 1u45 rustig en gelijkmatig. Fijne jaarwisseling!"
   }
  },
  "race": {
