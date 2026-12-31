@@ -432,7 +432,7 @@ window.PLAN = {
   },
   "2026-12-31": {
    "oordeel": "advies",
-   "feedback": "Je HRV zit al vier nachten onderaan of net onder je normaal (29–33 ms) en je readiness zakte vandaag naar 27, dus morgen rustig 1200 m zwemmen in plaats van 1800 m duur, en kracht B met licht gewicht. Sla de extra zwembeurt deze week gerust over en probeer rond oud en nieuw een paar uur extra slaap te pakken."
+   "feedback": "Je readiness kroop gisteren nog op naar 50, maar je HRV bleef met 31 ms onder je normaal (33–47) en je Body Battery staat vanochtend pas op 26. Daarom vandaag rustig 1200 m zwemmen met je hartslag rond 115–130 en kracht B met licht gewicht; sla de extra zwembeurt deze week gerust over en pak vannacht zoveel mogelijk slaap."
   }
  },
  "race": {
@@ -7612,5 +7612,5 @@ window.PLAN = {
    "extra": "Extra zwemmen: deze raceweek sla je de extra zwembeurt over."
   }
  ],
- "bijgewerkt": "2026-12-30"
+ "bijgewerkt": "2026-12-31"
 };
